@@ -669,7 +669,7 @@
   <section id="privacy">
     <h2>Privacy policy</h2>
     <p class="lead">
-      Effective date: 27 November 2026 · Developer: droidactor (individual developer) ·
+      Effective date: 3 December 2026 · Developer: droidactor (individual developer) ·
       Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> ·
       Applies to every app listed in section 7 below.
       <br><a href="/ko/#privacy" hreflang="ko" lang="ko">한국어 개인정보 처리방침</a>
@@ -749,7 +749,13 @@
       In apps including Bluetooth Keyboard, PPT Remote, Bluetooth Mouse, Bluetooth Numpad, WiFi Scanner,
       SSH Terminal, LG TV Remote, Unit Converter, Receipt Scanner, Business Card Scanner, ID Photo Maker and <span class="dotori">Dotori</span> Learn Hangul, a banner slot that cannot request or fill a paid ad may instead
       show a first-party card labelled <strong>Promo</strong> for one of our other apps. This card
-      does not use the Mobile Ads SDK and does not collect or send app, network or device data. A tap
+      does not use the Mobile Ads SDK and does not collect or send app, network or device data. The list of
+      apps for this card and their icons are built into the app; to include apps released later, the app may
+      download a signed static list and icon files from <code>droidactor.github.io</code> (GitHub Pages) over
+      HTTPS at most once a week. This request does not include app content, settings, accounts, or device
+      identifiers; the downloaded list and icons are kept only in the app's private storage on your device
+      (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard
+      access metadata such as IP addresses for security purposes. A tap
       first opens an in-app description; the official product page on
       <code>droidactor.github.io</code> is handed to your default external browser only if you choose
       <strong>Learn more</strong>. A first-party card is never placed over a loaded paid ad.
@@ -820,7 +826,7 @@
           <tr>
             <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
             <td>All, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a>. These apps get these declarations through the advertising library. · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-lunar"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a></td>
-            <td>To reach the devices or sources you asked for, fetch ads, check for Google Play app updates, and fetch signed operational notices from droidactor.github.io. The HID
+            <td>To reach the devices or sources you asked for, fetch ads, check for Google Play app updates, and fetch signed operational notices and the list of our apps for Promo cards from droidactor.github.io. The HID
               remotes send your input over Bluetooth, not over the internet. <a href="#privacy-currency"><span class="dotori">Dotori</span> Currency
               Converter</a> fetches the daily exchange-rate table, and the amounts you type are not
               part of that request. Receipt Scanner also uses ML Kit diagnostics; scanner setup and cloud photo providers may need a connection, while recognition stays on the device. Business Card Scanner works the same way and also downloads optional entity-recognition models from Google over Wi-Fi only; card contents are not part of that download. ID Photo Maker also uses ML Kit diagnostics; its face-detection and background models are bundled in the app, so photos are processed on the device without downloading a model. Learn Hangul also uses ML Kit diagnostics; its Korean text recognition model is bundled, and the Korean handwriting model (about 25 MB) is downloaded from Google only when you choose to, on any network; handwriting and photos are not part of that download. Magnifier also uses ML Kit diagnostics with a bundled Korean and Latin text recognition model, so recognition runs on the device without downloading a model or uploading images. Text Scanner works the same way: ML Kit diagnostics with a bundled Korean and Latin text recognition model, and photos and recognized text are not uploaded.</td>
