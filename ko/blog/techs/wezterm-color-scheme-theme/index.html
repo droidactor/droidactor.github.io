@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WezTerm 꾸미기 - 테마 한 줄과 탭 바 색 맞추기 — droidactor</title>
+<meta name="description" content="color_scheme 한 줄로 테마를 바꾸고, 커서·탭 바·테두리 색을 그 테마에 맞추는 WezTerm 설정입니다. 많이 쓰는 테마 아홉 개와 밝은·어두운 모드 짝을 실제 화면으로 비교했습니다.">
+<link rel="canonical" href="https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="droidactor">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/">
+<meta property="og:title" content="WezTerm 꾸미기 - 테마 한 줄과 탭 바 색 맞추기">
+<meta property="og:description" content="color_scheme 한 줄로 테마를 바꾸고, 커서·탭 바·테두리 색을 그 테마에 맞추는 WezTerm 설정입니다. 많이 쓰는 테마 아홉 개와 밝은·어두운 모드 짝을 실제 화면으로 비교했습니다.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../../../assets/site.css?v=20261029-multilingual-posts">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "WezTerm 꾸미기 - 테마 한 줄과 탭 바 색 맞추기",
+      "description": "color_scheme 한 줄로 테마를 바꾸고, 커서·탭 바·테두리 색을 그 테마에 맞추는 WezTerm 설정입니다. 많이 쓰는 테마 아홉 개와 밝은·어두운 모드 짝을 실제 화면으로 비교했습니다.",
+      "url": "https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/",
+      "mainEntityOfPage": "https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
+      "author": { "@id": "https://droidactor.github.io/#publisher" },
+      "publisher": { "@id": "https://droidactor.github.io/#publisher" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "droidactor", "item": "https://droidactor.github.io/ko/" },
+        { "@type": "ListItem", "position": 2, "name": "현장 노트", "item": "https://droidactor.github.io/ko/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "WezTerm 테마", "item": "https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><a href="/ko/">droid<span>actor</span></a></div>
+  <nav class="langs" aria-label="언어">
+    <a class="lang-btn" href="/blog/techs/wezterm-color-scheme-theme/" hreflang="en" lang="en">EN</a>
+    <a class="lang-btn" href="/ko/blog/techs/wezterm-color-scheme-theme/" aria-current="page" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>WezTerm 테마</nav>
+  <div class="hero">
+    <h1>WezTerm 꾸미기 - 테마 한 줄과 탭 바 색 맞추기</h1>
+    <p class="post-meta"><time datetime="2026-12-04">2026년 12월 4일</time></p>
+  </div>
+
+  <article class="post-body">
+
+
+
+    <div class="note">
+      <p><strong>요약.</strong> WezTerm을 처음 설치하면 검은 바탕에 회색 글자, 초록색 커서로 열립니다. 탭을 대여섯 개 열어 두면 지금 보고 있는 탭이 어느 것인지 한 번 더 확인하게 됩니다. 하루 종일 켜 두는 창인데 색은 설치할 때 그대로입니다.</p>
+    </div>
+    <div class="post-banner">
+      <a href="https://play.google.com/store/apps/details?id=com.droidactor.alarm&amp;hl=ko"><img src="/assets/banner/alarm-qr.png" width="800" height="200" loading="lazy" decoding="async" alt="Google Play QR + 도토리 알람 - 알람마다 스누즈 일정을 설정하세요"></a>
+      <p>제가 만든 무료 앱입니다. 많이 써 주세요.</p>
+    </div>
+
+    <p>이 글은 WezTerm 화면을 바꾸고 싶은 Windows 사용자를 위해 썼습니다. 제가 실제로 쓰는 설정인 Catppuccin Macchiato 테마, 아래쪽 탭 바, 연보라색 테두리를 그대로 옮기고, 인터넷에서 많이 쓰는 테마와 꾸미기 방법도 함께 소개합니다. 결론부터 말하면 테마는 한 줄로 바꾸고, 탭 바와 테두리 색만 그 테마에 맞추면 충분합니다.</p>
+    <p>다루는 내용은 다섯 가지입니다. 먼저 <code>color_scheme</code> 한 줄로 테마를 고르는 법이고, 많이 쓰는 테마 아홉 개를 같은 화면으로 비교한 그림도 넣었습니다. 다음은 테마는 그대로 두고 커서 같은 몇 가지 색만 바꾸는 법입니다. 셋째는 탭 바를 아래로 내리고 창 테두리를 테마 색으로 칠하는 법입니다. 넷째는 Windows의 밝은 모드와 어두운 모드에 맞춰 테마가 저절로 바뀌게 하는 법이고, 마지막은 다른 사람들이 쓰는 반투명 배경 같은 꾸미기입니다.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/my-setup-macchiato.png" width="1600" height="890" loading="lazy" decoding="async" alt="제가 쓰는 WezTerm 화면 - Catppuccin Macchiato 테마, 아래쪽 탭 바, 연보라 테두리"></figure>
+    </div>
+    <p>제가 매일 쓰는 설정으로 띄운 화면입니다. 남색 바탕의 Catppuccin Macchiato 테마에 창 둘레는 연보라 테두리, 탭 바는 창 아래에 있습니다. 왼쪽 아래의 물결 아이콘은 접두키 Ctrl+U를 눌렀을 때 나타나는 표시입니다. 오른쪽 칸은 선택되지 않은 칸이라 WezTerm이 조금 어둡게 그립니다.</p>
+
+    <h2>테마는 설정 한 줄로 바뀝니다</h2>
+    <p>WezTerm 설정 파일은 홈 폴더의 <code>.wezterm.lua</code>입니다. Windows에서는 <code>C:\Users\&lt;사용자&gt;\.wezterm.lua</code>이고, 파일을 만드는 과정은 <a href="https://droidactor.github.io/ko/blog/techs/wezterm-windows-korean-tmux/">첫 번째 글</a>에 적었습니다. 이 파일에 테마 이름 한 줄을 넣고 저장하면 됩니다. WezTerm이 설정 파일을 지켜보고 있다가 저장하는 순간 다시 읽기 때문에 창을 껐다 켤 필요가 없습니다.</p>
+    <p>공식 문서는 내장 테마가 700개가 넘는다고 적고 있습니다. 제 PC에 설치된 버전(20260331 빌드)에서 직접 세어 보니 1,113개였습니다. iTerm2-Color-Schemes, base16, Gogh, terminal.sexy 같은 테마 모음에서 가져온 것들입니다. 전체 목록과 미리보기는 <a href="https://wezterm.org/colorschemes/index.html">공식 Color Schemes 페이지</a>에서 첫 글자별로 찾아볼 수 있습니다.</p>
+    <p>아래는 제 설정에서 색과 글꼴에 해당하는 부분만 뽑은 것입니다.</p>
+    <pre><code>local wezterm = require(&quot;wezterm&quot;)
+local config = wezterm.config_builder()
+
+config.color_scheme = &quot;Catppuccin Macchiato&quot;
+config.colors = {
+  cursor_bg = &quot;#61afef&quot;,
+  cursor_border = &quot;#61afef&quot;,
+  cursor_fg = &quot;#1e2127&quot;,
+  scrollbar_thumb = &quot;#5c6370&quot;,
+}
+config.font = wezterm.font(&quot;JetBrains Mono&quot;, { weight = &quot;Light&quot; })
+config.font_size = 13
+
+return config</code></pre>
+    <p>테마 이름은 목록에 적힌 그대로 대소문자와 공백까지 맞춰 넣습니다. 같은 테마가 여러 이름으로 들어 있는 경우도 많습니다. 예를 들어 Dracula는 <code>Dracula</code>, <code>Dracula (Official)</code>, <code>Dracula (Gogh)</code>, <code>Dracula (base16)</code>가 따로 있습니다. 괄호 안은 그 테마를 가져온 곳이고, 출처마다 색이 조금씩 다릅니다.</p>
+
+    <h2>많이 쓰는 테마는 이름만 알면 됩니다</h2>
+    <p>인터넷의 WezTerm 설정 글에서 자주 보이는 테마 아홉 개를 골라 제 PC의 WezTerm으로 하나씩 띄웠습니다. 화면에 나오는 내용은 모두 같고 테마만 다릅니다. 파일 목록, git 기록, 코드처럼 평소 터미널에서 보는 출력을 넣었습니다.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-gallery-dark.png" width="1792" height="1753" loading="lazy" decoding="async" alt="WezTerm 테마 아홉 개를 같은 화면으로 비교한 그림"></figure>
+    </div>
+    <p>각 칸 위의 이름이 설정에 넣는 값입니다. 칸 맨 위 두 줄의 색 막대는 그 테마의 기본 16색이고, 아래 출력의 글자색이 모두 이 16색에서 나옵니다. 글자가 작게 보이면 <a href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-gallery-dark.png">비교 그림을 원본 크기로 보기</a>를 누르세요.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>설정에 넣는 이름</th><th>배경색</th><th>특징</th></tr></thead>
+        <tbody>
+          <tr><td><code>Catppuccin Mocha</code></td><td><code>#1e1e2e</code></td><td>부드러운 파스텔 글자색. 같은 계열에 Latte·Frappe·Macchiato가 있음</td></tr>
+          <tr><td><code>Tokyo Night</code></td><td><code>#1a1b26</code></td><td>파랑과 보라가 두드러짐. Storm·Moon·Day 판도 있음</td></tr>
+          <tr><td><code>Dracula (Official)</code></td><td><code>#282a36</code></td><td>분홍과 초록이 선명함</td></tr>
+          <tr><td><code>Gruvbox Dark (Gogh)</code></td><td><code>#282828</code></td><td>노르스름한 글자(<code>#ebdbb2</code>)와 따뜻한 색</td></tr>
+          <tr><td><code>Nord (Gogh)</code></td><td><code>#2e3440</code></td><td>푸른 회색 바탕에 차분한 색</td></tr>
+          <tr><td><code>rose-pine</code></td><td><code>#191724</code></td><td>짙은 남보라 바탕</td></tr>
+          <tr><td><code>Kanagawa (Gogh)</code></td><td><code>#1f1f28</code></td><td>누런 빛이 도는 글자(<code>#dcd7ba</code>)</td></tr>
+          <tr><td><code>Synthwave (Gogh)</code></td><td><code>#262335</code></td><td>형광 분홍과 하늘색. 아홉 개 중 가장 화려함</td></tr>
+          <tr><td><code>Monokai Pro (Gogh)</code></td><td><code>#363537</code></td><td>짙은 회색 바탕에 주황과 노랑</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Catppuccin은 따로 설치할 것이 없습니다. <a href="https://github.com/catppuccin/wezterm">Catppuccin의 WezTerm 안내</a>에도 WezTerm에 이미 들어 있다고 적혀 있습니다. 같은 계열 네 가지는 <code>Catppuccin Frappe</code>처럼 앞에 <code>Catppuccin</code>을 붙여 씁니다. 제가 쓰는 Macchiato는 그중 두 번째로 어두운 판이고 배경색은 <code>#24273a</code>입니다.</p>
+    <p>테마를 고를 때는 한 번에 정하지 말고 표의 이름을 하나씩 바꿔 넣어 보는 편이 빠릅니다. 저장할 때마다 바로 바뀌므로 몇 분이면 서너 개를 비교할 수 있습니다.</p>
+
+    <h2>테마는 그대로 두고 몇 가지 색만 바꿉니다</h2>
+    <p>테마가 마음에 드는데 커서 색 하나만 거슬릴 때가 있습니다. 그럴 때 위 코드의 <code>config.colors</code>에 바꿀 색만 적습니다. WezTerm은 테마 색을 먼저 깔고, 그 위에 <code>colors</code>에 적은 색을 덮어씁니다. 제 설정은 Macchiato의 분홍빛 커서(<code>#f4dbd6</code>) 대신 One Dark 계열의 파란색(<code>#61afef</code>)을 쓰고, 스크롤바 손잡이 색도 회색(<code>#5c6370</code>)으로 바꿨습니다.</p>
+    <p>예전 글에서는 <code>color_scheme</code>과 <code>colors</code>를 함께 쓸 수 없다는 설명을 볼 수 있습니다. 2022년 9월 버전(20220903) 전에는 실제로 그랬습니다. 공식 문서에도 옛 설명과 바뀐 설명이 함께 남아 있는데, 지금은 덮어쓰는 방식이 맞습니다.</p>
+    <p>글꼴은 JetBrains Mono를 가는 굵기(Light), 13 크기로 씁니다. 이 글꼴은 WezTerm에 함께 들어 있어서 따로 설치하지 않아도 됩니다. 탭 바 화살표 같은 Nerd Font 기호와 컬러 이모지 글꼴도 함께 들어 있습니다. 그래서 다른 글꼴을 지정해도 기호가 깨지지 않습니다. WezTerm이 지정한 글꼴 뒤에 이 기본 글꼴들을 자동으로 붙여 쓰기 때문입니다.</p>
+
+    <h2>탭 바와 테두리는 테마의 색으로 칠합니다</h2>
+    <p>탭 바는 두 가지를 바꿨습니다. <code>use_fancy_tab_bar = false</code>로 두면 탭 바가 터미널과 같은 글꼴을 쓰는 단순한 모양이 됩니다. <code>tab_bar_at_bottom = true</code>를 더하면 탭 바가 창 아래로 내려갑니다. 명령 줄이 대개 화면 아래쪽에 있으니 탭 이름도 그 근처에 있는 편이 눈의 이동이 적습니다.</p>
+    <p>탭 색은 따로 정하지 않아도 테마를 따라갑니다. 내장 Catppuccin Macchiato를 열어 보면 탭 바 배경은 <code>#181926</code>, 현재 탭은 연보라(<code>#c6a0f6</code>) 바탕에 어두운 글자로 이미 정해져 있습니다. 제 설정이 <code>format-tab-title</code>을 쓰는 이유는 색이 아니라 탭 제목 때문입니다. 탭 번호를 1부터 붙이고, Herdr가 도는 탭에는 <code>[H]</code>를 붙입니다. 아래 코드는 그중 번호 부분만 남기고, 색은 테마와 같은 값을 적었습니다.</p>
+    <p>창 테두리는 사정이 다릅니다. 테마에는 테두리 색이 없어서 Catppuccin 공식 색표에서 라벤더(<code>#b7bdf8</code>)를 가져와 직접 적었습니다. 아래 코드를 앞의 코드의 <code>return config</code> 바로 위에 붙이면 됩니다.</p>
+    <pre><code>local palette = {
+  mauve = &quot;#c6a0f6&quot;,
+  lavender = &quot;#b7bdf8&quot;,
+  crust = &quot;#181926&quot;,
+}
+
+config.window_frame = {
+  border_left_width = &quot;0.2cell&quot;,
+  border_right_width = &quot;0.2cell&quot;,
+  border_bottom_height = &quot;0.1cell&quot;,
+  border_top_height = &quot;0.1cell&quot;,
+  border_left_color = palette.lavender,
+  border_right_color = palette.lavender,
+  border_bottom_color = palette.lavender,
+  border_top_color = palette.lavender,
+}
+
+config.use_fancy_tab_bar = false
+config.tab_bar_at_bottom = true
+
+wezterm.on(&quot;format-tab-title&quot;, function(tab, tabs, panes, cfg, hover, max_width)
+  local title = &quot; &quot; .. (tab.tab_index + 1) .. &quot;: &quot; .. tab.active_pane.title .. &quot; &quot;
+  if tab.is_active then
+    return {
+      { Background = { Color = palette.mauve } },
+      { Foreground = { Color = palette.crust } },
+      { Text = title },
+    }
+  end
+  return wezterm.truncate_right(title, max_width)
+end)</code></pre>
+    <p><code>0.2cell</code>은 글자 한 칸 너비의 5분의 1이라는 뜻입니다. 글꼴 크기를 바꾸면 테두리 두께도 함께 바뀝니다. <code>format-tab-title</code>은 설정 파일에 여러 번 적어도 처음 것 하나만 실행되므로 한 곳에만 둡니다.</p>
+    <p>맨 위 화면의 왼쪽 아래를 다시 보면, 접두키인 Ctrl+U를 눌렀을 때 탭 바 왼쪽 끝에 연보라색 칸과 물결 아이콘이 나타납니다. 다음 키를 기다리는 중이라는 표시인데, 이 칸도 테두리와 같은 라벤더 색을 씁니다. 만드는 법은 <a href="https://droidactor.github.io/ko/blog/techs/wezterm-windows-korean-tmux/">첫 번째 글의 접두키 표시</a> 부분에 있습니다. 접두키 다음에 누르는 키들은 <a href="https://droidactor.github.io/ko/blog/techs/wezterm-shortcut-menu/">단축키 메뉴 글</a>에 정리했습니다.</p>
+
+    <h2>밝은 모드와 어두운 모드에 테마를 하나씩 정해 둡니다</h2>
+    <p>Windows 설정에서 앱 모드를 밝게 바꾸면 WezTerm 테마도 밝은 판으로 따라 바뀌게 할 수 있습니다. 그러려면 같은 계열에 어두운 판과 밝은 판이 함께 있는 테마가 편합니다. Alex Plescan이 <a href="https://alexplescan.com/posts/2024/08/10/wezterm/">자신의 WezTerm 설정 글</a>에서 쓰는 <code>Tokyo Night</code>과 <code>Tokyo Night Day</code>가 한 예이고, 내장 테마에는 이런 짝이 여럿 있습니다.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-pairs-dark-light.png" width="1800" height="904" loading="lazy" decoding="async" alt="어두운 모드와 밝은 모드 테마 짝 네 개"></figure>
+    </div>
+    <p>위 줄이 어두운 판, 아래 줄이 같은 계열의 밝은 판입니다. 그림의 네 짝 말고도 아래 표의 짝이 모두 제 PC의 WezTerm에 들어 있었습니다.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>계열</th><th>어두운 모드</th><th>밝은 모드</th></tr></thead>
+        <tbody>
+          <tr><td>Catppuccin</td><td><code>Catppuccin Mocha</code></td><td><code>Catppuccin Latte</code></td></tr>
+          <tr><td>Tokyo Night</td><td><code>Tokyo Night</code></td><td><code>Tokyo Night Day</code></td></tr>
+          <tr><td>Rosé Pine</td><td><code>rose-pine</code></td><td><code>rose-pine-dawn</code></td></tr>
+          <tr><td>Solarized</td><td><code>Builtin Solarized Dark</code></td><td><code>Builtin Solarized Light</code></td></tr>
+          <tr><td>Gruvbox</td><td><code>Gruvbox dark, medium (base16)</code></td><td><code>Gruvbox light, medium (base16)</code></td></tr>
+          <tr><td>Everforest</td><td><code>Everforest Dark (Gogh)</code></td><td><code>Everforest Light (Gogh)</code></td></tr>
+          <tr><td>One Half</td><td><code>OneHalfDark</code></td><td><code>OneHalfLight</code></td></tr>
+          <tr><td>Nightfox</td><td><code>nightfox</code></td><td><code>dayfox</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>짝을 정했으면 아래 코드를 <code>return config</code> 위에 넣고 두 이름만 바꿉니다. <code>wezterm.gui.get_appearance()</code>가 지금 모드를 <code>Dark</code>나 <code>Light</code>로 알려 주고, 고대비 모드에서는 <code>DarkHighContrast</code>처럼 뒤에 말이 붙습니다. 그래서 <code>Dark</code>가 들어 있는지만 봅니다.</p>
+    <pre><code>local function appearance()
+  if wezterm.gui then
+    return wezterm.gui.get_appearance()
+  end
+  return &quot;Dark&quot;
+end
+
+local function scheme_for_appearance(mode)
+  if mode:find(&quot;Dark&quot;) then
+    return &quot;Catppuccin Mocha&quot;
+  end
+  return &quot;Catppuccin Latte&quot;
+end
+
+config.color_scheme = scheme_for_appearance(appearance())</code></pre>
+    <p><code>wezterm.gui</code>를 먼저 확인하는 이유는 화면이 없는 곳에서도 설정 파일을 읽기 때문입니다. <a href="https://droidactor.github.io/ko/blog/techs/wezterm-unix-domain-persistence/">창을 닫아도 세션을 살려 두는 mux 서버</a>가 그렇고, 그때는 어두운 모드로 칩니다. <a href="https://wezterm.org/config/lua/wezterm.gui/get_appearance.html">공식 예제</a>도 같은 방식입니다. 제 PC는 Windows 앱 모드가 어둡게 되어 있어, 이 설정으로 창을 띄우면 Mocha가 골라졌습니다. 공식 문서에 따르면 쓰는 중에 모드를 바꿔도 WezTerm이 알아채고 설정을 다시 읽습니다.</p>
+
+    <h2>다른 사람들은 이렇게 꾸밉니다</h2>
+    <p>인터넷의 설정 글에서 제 설정에 없는 방법 두 가지를 더 골랐습니다.</p>
+    <ol>
+      <li><strong>테마에서 색을 꺼내 상태 표시줄 칠하기.</strong> 앞의 Alex Plescan 글은 현재 테마의 배경색을 읽어 조금씩 밝게 만든 색으로 오른쪽 상태 표시줄 칸들을 칠합니다. 테마를 바꾸면 표시줄 색도 따라 바뀝니다. 앞에서 제가 라벤더를 직접 적은 것과 반대 방식입니다.</li>
+      <li><strong>반투명 배경.</strong> 같은 글은 macOS에서 배경 투명도 0.9와 흐림 효과를 씁니다. Windows에서는 <code>win32_system_backdrop</code>에 <code>Acrylic</code>(Windows 10·11)이나 <code>Mica</code>·<code>Tabbed</code>(Windows 11 22621 빌드 이후)를 넣습니다. 이 효과는 <code>window_background_opacity</code>를 1.0보다 낮춰야 보입니다. 제 설정에는 이 두 줄을 주석으로만 남겨 두었습니다.</li>
+    </ol>
+    <p>테마 하나를 통째로 고쳐 쓰는 방법도 있습니다. Catppuccin 안내에는 내장 Mocha를 복사해 배경을 완전한 검정으로 바꾸고 새 이름으로 등록하는 예가 나옵니다. 몇 가지 색만 바꿀 때는 앞의 <code>colors</code>로 충분하고, 여러 군데를 고쳐 다른 이름으로 쓰고 싶을 때 이 방법이 맞습니다.</p>
+
+    <h2>정리</h2>
+    <p>WezTerm 테마는 <code>color_scheme</code> 한 줄로 바꾸고, 거슬리는 색만 <code>colors</code>로 덮어씁니다. 탭 바는 테마 색을 따라가므로 테두리처럼 테마에 없는 색만 직접 적으면 됩니다. 밝은 판이 있는 테마를 고르면 Windows 모드에 맞춰 저절로 바뀌게 할 수도 있습니다. 제 전체 설정은 <a href="/assets/downloads/wezterm.lua" download=".wezterm.lua">공개한 .wezterm.lua 파일</a>에서 볼 수 있습니다.</p>
+    <p>지금 설정 파일에 <code>config.color_scheme = &quot;Catppuccin Macchiato&quot;</code> 한 줄을 넣고 저장해 보세요.</p>
+
+    <h2>관련 글</h2>
+    <ul>
+      <li><a href="https://droidactor.github.io/ko/blog/techs/wezterm-windows-korean-tmux/">Windows 터미널, WezTerm 하나로 끝냅니다 (한글 + tmux 없이 tmux)</a></li>
+      <li><a href="https://droidactor.github.io/ko/blog/techs/wezterm-leader-cheatsheet/">WezTerm 사용법 2편 - 리더 단축키 스무 개 관리하기</a></li>
+      <li><a href="https://droidactor.github.io/ko/blog/techs/wezterm-unix-domain-persistence/">WezTerm 사용법 3편 - 창을 닫아도 살아 있는 세션</a></li>
+      <li><a href="https://droidactor.github.io/ko/blog/techs/wezterm-shortcut-menu/">WezTerm 단축키, Ctrl+U 다음 마침표만 기억하기</a></li>
+      <li><a href="https://droidactor.github.io/ko/blog/techs/herdr-in-wezterm/">Herdr로 여러 코딩 AI의 작업을 한곳에서 관리하기</a></li>
+    </ul>
+
+  </article>
+
+  <footer><p>droidactor가 만드는 Android 앱.</p><p><a href="/ko/blog/">현장 노트</a> · <a href="/ko/apps/">전체 앱</a> · <a href="/ko/manual/">사용 설명서</a> · <a href="/ko/tech-notes/">기술 노트</a> · <a href="/app-ads.txt">app-ads.txt</a></p><p class="tm">Google Play 및 Google Play 로고는 Google LLC 의 상표입니다.</p></footer>
+
+</div>
+
+</body>
+</html>

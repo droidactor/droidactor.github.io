@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WezTerm Themes: One Line and Tab Colors — droidactor</title>
+<meta name="description" content="Change the WezTerm theme with one color_scheme line, then match the cursor, tab bar and window border to it. Nine popular themes and their light and dark pairs are compared on real screens.">
+<link rel="canonical" href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/techs/wezterm-color-scheme-theme/">
+<link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="droidactor">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:url" content="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/">
+<meta property="og:title" content="WezTerm Themes: One Line and Tab Colors">
+<meta property="og:description" content="Change the WezTerm theme with one color_scheme line, then match the cursor, tab bar and window border to it. Nine popular themes and their light and dark pairs are compared on real screens.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../../assets/site.css?v=20261029-multilingual-posts">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "WezTerm Themes: One Line and Tab Colors",
+      "description": "Change the WezTerm theme with one color_scheme line, then match the cursor, tab bar and window border to it. Nine popular themes and their light and dark pairs are compared on real screens.",
+      "url": "https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/",
+      "mainEntityOfPage": "https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://droidactor.github.io/blog/#blog" },
+      "author": { "@id": "https://droidactor.github.io/#publisher" },
+      "publisher": { "@id": "https://droidactor.github.io/#publisher" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "droidactor", "item": "https://droidactor.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Field notes", "item": "https://droidactor.github.io/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "WezTerm Themes", "item": "https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><a href="/">droid<span>actor</span></a></div>
+  <nav class="langs" aria-label="Language">
+    <a class="lang-btn" href="/blog/techs/wezterm-color-scheme-theme/" aria-current="page" hreflang="en" lang="en">EN</a>
+    <a class="lang-btn" href="/ko/blog/techs/wezterm-color-scheme-theme/" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">droidactor</a><span>/</span><a href="/blog/">Field notes</a><span>/</span>WezTerm Themes</nav>
+  <div class="hero">
+    <h1>WezTerm Themes: One Line and Tab Colors</h1>
+    <p class="post-meta"><time datetime="2026-12-04">4 December 2026</time></p>
+  </div>
+
+  <article class="post-body">
+
+
+
+    <div class="note">
+      <p><strong>In short.</strong> A fresh WezTerm install opens with gray text on a black background and a green cursor. With five or six tabs open, you look twice to see which one you are in. It is a window you keep open all day, yet its colors are still the install defaults.</p>
+    </div>
+    <div class="post-banner">
+      <a href="https://play.google.com/store/apps/details?id=com.droidactor.alarm&amp;hl=en"><img src="/assets/banner/en/alarm-qr.png" width="800" height="200" loading="lazy" decoding="async" alt="Google Play QR + Dotori Alarm Clock - Set each alarm's snooze schedule"></a>
+      <p>A free app I built myself. Give it a try.</p>
+    </div>
+
+    <p>This post is for Windows users who want to change how WezTerm looks. I copy the setup I actually use, the Catppuccin Macchiato theme with a bottom tab bar and a lavender border, and add popular themes and ideas from other people's configs. The short version: change the theme with one line, then match only the tab bar and border to it.</p>
+    <p>It covers five things. First, picking a theme with one <code>color_scheme</code> line, with a picture that compares nine popular themes on the same screen. Second, keeping the theme but changing a few colors such as the cursor. Third, moving the tab bar to the bottom and painting the window border in theme colors. Fourth, letting the theme follow Windows light and dark mode on its own. Last, other people's touches such as a translucent background.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/my-setup-macchiato.png" width="1600" height="890" loading="lazy" decoding="async" alt="My WezTerm screen - Catppuccin Macchiato theme, bottom tab bar, lavender border"></figure>
+    </div>
+    <p>This is WezTerm with the settings I use every day. The Catppuccin Macchiato theme gives a navy background, the window has a lavender border, and the tab bar sits at the bottom. The wave icon at the bottom left appears when the leader key Ctrl+U is pressed. The right pane is not selected, so WezTerm draws it slightly dimmer.</p>
+
+    <h2>One line changes the theme</h2>
+    <p>The WezTerm configuration file is <code>.wezterm.lua</code> in your home folder. On Windows that is <code>C:\Users\&lt;you&gt;\.wezterm.lua</code>, and I described creating it in <a href="https://droidactor.github.io/blog/techs/wezterm-windows-korean-tmux/">the first post</a>. Add one line with a theme name and save. WezTerm watches the file and reloads it the moment you save, so you do not need to restart the window.</p>
+    <p>The official docs say WezTerm ships with over 700 color schemes. I counted them in the version installed on my PC (build 20260331) and got 1,113. They come from collections such as iTerm2-Color-Schemes, base16, Gogh and terminal.sexy. The full list with previews is on the <a href="https://wezterm.org/colorschemes/index.html">official Color Schemes page</a>, grouped by first letter.</p>
+    <p>Here are the color and font parts of my configuration.</p>
+    <pre><code>local wezterm = require(&quot;wezterm&quot;)
+local config = wezterm.config_builder()
+
+config.color_scheme = &quot;Catppuccin Macchiato&quot;
+config.colors = {
+  cursor_bg = &quot;#61afef&quot;,
+  cursor_border = &quot;#61afef&quot;,
+  cursor_fg = &quot;#1e2127&quot;,
+  scrollbar_thumb = &quot;#5c6370&quot;,
+}
+config.font = wezterm.font(&quot;JetBrains Mono&quot;, { weight = &quot;Light&quot; })
+config.font_size = 13
+
+return config</code></pre>
+    <p>Type the theme name exactly as listed, including capitals and spaces. Many themes exist under several names. Dracula, for example, appears as <code>Dracula</code>, <code>Dracula (Official)</code>, <code>Dracula (Gogh)</code> and <code>Dracula (base16)</code>. The part in parentheses is the collection it came from, and the colors differ slightly between them.</p>
+
+    <h2>Popular themes only need a name</h2>
+    <p>I picked nine themes that often appear in WezTerm configs online and opened each one in WezTerm on my PC. Every screen shows the same output; only the theme changes. I used the kind of output you see every day: a file list, git history and code.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-gallery-dark.png" width="1792" height="1753" loading="lazy" decoding="async" alt="Nine WezTerm themes compared on the same screen"></figure>
+    </div>
+    <p>The name above each tile is the value you put in the configuration. The two rows of color bars at the top of each tile are the theme's 16 base colors, and every text color below comes from them. If the text looks small, <a href="https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-gallery-dark.png">open the comparison at full size</a>.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Name in the configuration</th><th>Background</th><th>Character</th></tr></thead>
+        <tbody>
+          <tr><td><code>Catppuccin Mocha</code></td><td><code>#1e1e2e</code></td><td>Soft pastel text. Latte, Frappe and Macchiato are in the same family</td></tr>
+          <tr><td><code>Tokyo Night</code></td><td><code>#1a1b26</code></td><td>Strong blues and purples. Storm, Moon and Day variants exist</td></tr>
+          <tr><td><code>Dracula (Official)</code></td><td><code>#282a36</code></td><td>Vivid pink and green</td></tr>
+          <tr><td><code>Gruvbox Dark (Gogh)</code></td><td><code>#282828</code></td><td>Yellowish text (<code>#ebdbb2</code>) and warm colors</td></tr>
+          <tr><td><code>Nord (Gogh)</code></td><td><code>#2e3440</code></td><td>Calm colors on a blue-gray background</td></tr>
+          <tr><td><code>rose-pine</code></td><td><code>#191724</code></td><td>Deep indigo background</td></tr>
+          <tr><td><code>Kanagawa (Gogh)</code></td><td><code>#1f1f28</code></td><td>Text with a parchment tint (<code>#dcd7ba</code>)</td></tr>
+          <tr><td><code>Synthwave (Gogh)</code></td><td><code>#262335</code></td><td>Neon pink and sky blue. The flashiest of the nine</td></tr>
+          <tr><td><code>Monokai Pro (Gogh)</code></td><td><code>#363537</code></td><td>Orange and yellow on dark gray</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Catppuccin needs no extra install. <a href="https://github.com/catppuccin/wezterm">Catppuccin's WezTerm page</a> also says it is already included in WezTerm. The four flavors are written with the <code>Catppuccin</code> prefix, as in <code>Catppuccin Frappe</code>. The Macchiato I use is the second darkest, with a <code>#24273a</code> background.</p>
+    <p>Instead of deciding at once, try the names in the table one by one. Each save applies immediately, so you can compare three or four themes in a few minutes.</p>
+
+    <h2>Keep the theme and change a few colors</h2>
+    <p>Sometimes you like a theme except for one color, such as the cursor. Then list only the colors to change in <code>config.colors</code>, as in the code above. WezTerm applies the theme first and then overrides it with the colors in <code>colors</code>. My setup replaces Macchiato's pinkish cursor (<code>#f4dbd6</code>) with a One Dark style blue (<code>#61afef</code>) and makes the scrollbar thumb gray (<code>#5c6370</code>).</p>
+    <p>Older posts may say that <code>color_scheme</code> and <code>colors</code> cannot be used together. That was true before the September 2022 release (20220903). The official docs still show both the old and the new explanation, but overriding is how it works now.</p>
+    <p>For the font I use JetBrains Mono at Light weight, size 13. WezTerm bundles this font, so there is nothing to install. It also bundles the Nerd Font symbols used for tab bar arrows and a color emoji font. That is why symbols do not break even when you pick another font: WezTerm appends these default fonts after the one you choose.</p>
+
+    <h2>Paint the tab bar and border in theme colors</h2>
+    <p>I changed two things in the tab bar. <code>use_fancy_tab_bar = false</code> turns it into a simple bar that uses the terminal font. Adding <code>tab_bar_at_bottom = true</code> moves it to the bottom of the window. The command line usually sits near the bottom of the screen, so tab names there need less eye movement.</p>
+    <p>Tab colors follow the theme even if you set nothing. The built-in Catppuccin Macchiato already defines a <code>#181926</code> tab bar background and a lavender-purple (<code>#c6a0f6</code>) active tab with dark text. My setup uses <code>format-tab-title</code> for the titles, not for the colors. It numbers tabs from 1 and adds <code>[H]</code> to tabs running Herdr. The code below keeps only the numbering and uses the same colors as the theme.</p>
+    <p>The window border is different. The theme has no border color, so I took lavender (<code>#b7bdf8</code>) from the official Catppuccin palette. Paste the code below just above <code>return config</code> in the earlier code.</p>
+    <pre><code>local palette = {
+  mauve = &quot;#c6a0f6&quot;,
+  lavender = &quot;#b7bdf8&quot;,
+  crust = &quot;#181926&quot;,
+}
+
+config.window_frame = {
+  border_left_width = &quot;0.2cell&quot;,
+  border_right_width = &quot;0.2cell&quot;,
+  border_bottom_height = &quot;0.1cell&quot;,
+  border_top_height = &quot;0.1cell&quot;,
+  border_left_color = palette.lavender,
+  border_right_color = palette.lavender,
+  border_bottom_color = palette.lavender,
+  border_top_color = palette.lavender,
+}
+
+config.use_fancy_tab_bar = false
+config.tab_bar_at_bottom = true
+
+wezterm.on(&quot;format-tab-title&quot;, function(tab, tabs, panes, cfg, hover, max_width)
+  local title = &quot; &quot; .. (tab.tab_index + 1) .. &quot;: &quot; .. tab.active_pane.title .. &quot; &quot;
+  if tab.is_active then
+    return {
+      { Background = { Color = palette.mauve } },
+      { Foreground = { Color = palette.crust } },
+      { Text = title },
+    }
+  end
+  return wezterm.truncate_right(title, max_width)
+end)</code></pre>
+    <p><code>0.2cell</code> means one fifth of a character cell, so the border scales with the font size. Only the first <code>format-tab-title</code> handler in the file runs, so keep it in one place.</p>
+    <p>Look again at the bottom left of the first screen: when the leader key Ctrl+U is pressed, a lavender block with a wave icon appears at the left end of the tab bar. It shows that WezTerm is waiting for the next key, and it uses the same lavender as the border. How to build it is in the leader indicator part of <a href="https://droidactor.github.io/blog/techs/wezterm-windows-korean-tmux/">the first post</a>. The keys you press after the leader are listed in <a href="https://droidactor.github.io/blog/techs/wezterm-shortcut-menu/">the shortcut menu post</a>.</p>
+
+    <h2>Pick one theme for light mode and one for dark mode</h2>
+    <p>When you switch the Windows app mode to light, WezTerm can switch to a light theme too. That is easiest with a theme family that has both a dark and a light variant. Alex Plescan's <code>Tokyo Night</code> and <code>Tokyo Night Day</code> in <a href="https://alexplescan.com/posts/2024/08/10/wezterm/">his WezTerm post</a> are one example, and the built-in themes include many such pairs.</p>
+    <div class="screenshot-grid">
+      <figure><img src="/blog/techs/wezterm-color-scheme-theme/assets/ko/theme-pairs-dark-light.png" width="1800" height="904" loading="lazy" decoding="async" alt="Four dark and light theme pairs"></figure>
+    </div>
+    <p>The top row shows the dark variants and the bottom row the light variants of the same families. Beyond these four, every pair in the table below was present in WezTerm on my PC.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Family</th><th>Dark mode</th><th>Light mode</th></tr></thead>
+        <tbody>
+          <tr><td>Catppuccin</td><td><code>Catppuccin Mocha</code></td><td><code>Catppuccin Latte</code></td></tr>
+          <tr><td>Tokyo Night</td><td><code>Tokyo Night</code></td><td><code>Tokyo Night Day</code></td></tr>
+          <tr><td>Rosé Pine</td><td><code>rose-pine</code></td><td><code>rose-pine-dawn</code></td></tr>
+          <tr><td>Solarized</td><td><code>Builtin Solarized Dark</code></td><td><code>Builtin Solarized Light</code></td></tr>
+          <tr><td>Gruvbox</td><td><code>Gruvbox dark, medium (base16)</code></td><td><code>Gruvbox light, medium (base16)</code></td></tr>
+          <tr><td>Everforest</td><td><code>Everforest Dark (Gogh)</code></td><td><code>Everforest Light (Gogh)</code></td></tr>
+          <tr><td>One Half</td><td><code>OneHalfDark</code></td><td><code>OneHalfLight</code></td></tr>
+          <tr><td>Nightfox</td><td><code>nightfox</code></td><td><code>dayfox</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Once you pick a pair, put the code below above <code>return config</code> and change the two names. <code>wezterm.gui.get_appearance()</code> reports the current mode as <code>Dark</code> or <code>Light</code>, and high-contrast modes add a suffix, as in <code>DarkHighContrast</code>. So the code only checks whether the value contains <code>Dark</code>.</p>
+    <pre><code>local function appearance()
+  if wezterm.gui then
+    return wezterm.gui.get_appearance()
+  end
+  return &quot;Dark&quot;
+end
+
+local function scheme_for_appearance(mode)
+  if mode:find(&quot;Dark&quot;) then
+    return &quot;Catppuccin Mocha&quot;
+  end
+  return &quot;Catppuccin Latte&quot;
+end
+
+config.color_scheme = scheme_for_appearance(appearance())</code></pre>
+    <p>The code checks <code>wezterm.gui</code> first because the configuration is also read where there is no screen. <a href="https://droidactor.github.io/blog/techs/wezterm-unix-domain-persistence/">The mux server that keeps sessions alive after you close the window</a> is one such place, and there the code assumes dark mode. The <a href="https://wezterm.org/config/lua/wezterm.gui/get_appearance.html">official example</a> does the same. My PC has the Windows app mode set to dark, and a window opened with this configuration picked Mocha. According to the official docs, WezTerm also notices a mode change while it is running and reloads the configuration.</p>
+
+    <h2>Other people's touches</h2>
+    <p>From configs online I picked two more ideas that my setup does not use.</p>
+    <ol>
+      <li><strong>Coloring the status bar from the theme.</strong> The Alex Plescan post above reads the current theme's background and paints the right status bar segments in progressively brighter shades of it. When the theme changes, the status bar follows. It is the opposite of how I typed lavender in by hand.</li>
+      <li><strong>A translucent background.</strong> The same post uses 0.9 background opacity with a blur effect on macOS. On Windows you set <code>win32_system_backdrop</code> to <code>Acrylic</code> (Windows 10 and 11) or <code>Mica</code> or <code>Tabbed</code> (Windows 11 build 22621 and later). The effect only shows when <code>window_background_opacity</code> is below 1.0. My setup keeps these two lines commented out.</li>
+    </ol>
+    <p>You can also rework a whole theme. Catppuccin's page shows an example that copies the built-in Mocha, changes the background to pure black and registers it under a new name. For a few colors, <code>colors</code> from earlier is enough; this approach fits when you change many colors and want a separate name.</p>
+
+    <h2>Summary</h2>
+    <p>Change the WezTerm theme with one <code>color_scheme</code> line and override only the colors that bother you with <code>colors</code>. The tab bar follows the theme, so you only type in colors the theme lacks, such as the border. If you choose a theme with a light variant, it can switch with the Windows mode on its own. My full configuration is in <a href="/assets/downloads/wezterm.lua" download=".wezterm.lua">the published .wezterm.lua file</a>.</p>
+    <p>Add <code>config.color_scheme = &quot;Catppuccin Macchiato&quot;</code> to your configuration file now and save it.</p>
+
+    <h2>Related articles</h2>
+    <ul>
+      <li><a href="https://droidactor.github.io/blog/techs/wezterm-windows-korean-tmux/">WezTerm: One Terminal, CJK and tmux</a></li>
+      <li><a href="https://droidactor.github.io/blog/techs/wezterm-leader-cheatsheet/">WezTerm 2: Twenty Leader Shortcuts</a></li>
+      <li><a href="https://droidactor.github.io/blog/techs/wezterm-unix-domain-persistence/">WezTerm 3: Sessions That Outlive Windows</a></li>
+      <li><a href="https://droidactor.github.io/blog/techs/wezterm-shortcut-menu/">WezTerm Shortcuts: Remember One Menu Key</a></li>
+      <li><a href="https://droidactor.github.io/blog/techs/herdr-in-wezterm/">Herdr: Keep Your Coding AIs in One Place</a></li>
+    </ul>
+
+  </article>
+
+  <footer><p>Android apps by droidactor.</p><p><a href="/blog/">Field notes</a> · <a href="/apps/">All apps</a> · <a href="/manual/">User manuals</a> · <a href="/tech-notes/">Tech notes</a> · <a href="/app-ads.txt">app-ads.txt</a></p><p class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</p></footer>
+
+</div>
+
+</body>
+</html>
