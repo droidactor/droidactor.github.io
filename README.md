@@ -721,7 +721,9 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 `musicalnote` / `com.droidactor.musicalnote` (`Dotori Music Notes` / `도토리 채보`)와 `mountain` / `com.droidactor.mountain` (`Dotori Korea Hiking` / `도토리 한국 산행`)의 공개 Play URL이 비로그인 HTTP200임을 확인했습니다. `1a2136d`에서 두 앱의 한영 홈·제품 페이지에 Google Play 배지와 상표 고지를 반영하고, 앱 허브의 출시 준비 표식을 없애 공개 화면 두 장씩을 연결했습니다. 채보 제품 페이지의 개발 중·출시 예정 문구도 정리했습니다.
 
-채보는 무반주 단선율 채보·편집·비교 재생·MIDI/MusicXML/PDF 내보내기 범위이며 혼합곡·화음·코드·가사 인식은 지원하지 않습니다. 실제 기기 화면과 공용 Play QR(`assets/qr/musicalnote/play-store-qr.png`)을 추가했습니다. 사이트 전용 한영 원고는 별도 blogs의 `musicalnote/edit-a-melody-score-draft/site.{ko,en}.md`에 있고 아직 글 HTML은 생성·발행하지 않았습니다. 공개 배포 확인은 Mobile `todo/musicalnote-app.md`, Play 출시 상태는 앱 `play/release-checklist.md`가 정본입니다.
+채보는 무반주 단선율 채보·편집·비교 재생·MIDI/MusicXML/PDF 내보내기 범위이며 혼합곡·화음·코드·가사 인식은 지원하지 않습니다. 실제 기기 화면과 공용 Play QR(`assets/qr/musicalnote/play-store-qr.png`)을 추가했습니다. 사이트 전용 한영 원고는 별도 blogs의 `musicalnote/edit-a-melody-score-draft/site.{ko,en}.md`에 있습니다. 공개 배포 확인은 Mobile `todo/musicalnote-app.md`, Play 출시 상태는 앱 `play/release-checklist.md`가 정본입니다.
+
+2026-12-08 `765a0f5`에서 그 원고를 `/blog/products/edit-a-melody-score-draft/`·`/ko/blog/products/edit-a-melody-score-draft/`로 게시했습니다. 같은 날 두 URL의 Google 색인 생성 요청이 영문 14:05·국문 14:06 KST에 접수됐습니다(`ego lite`, 요청 전 `아직 알려지지 않은 URL`, 닫은 뒤 할당량·오류 문구 없음, 원본 `.review/gsc-20261208/requests.jsonl`). `todo-update-google-search.md` §4 원장에 옮길 대상이며 재요청하지 않습니다. blogger 저장소 제품 홍보글(한 네이버, 영 Blogger·Medium)도 같은 날 발행했고, 그 글이 쓰는 배너·채널 QR·스크린샷은 `1a7fde3`로 올렸습니다.
 
 ## 도토리 한국 자전거길 출시 준비 (2026-11-25)
 
