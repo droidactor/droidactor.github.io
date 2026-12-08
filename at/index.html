@@ -141,7 +141,8 @@
   if (!ios) {
     var play = document.createElement('a');
     play.className = 'play';
-    play.href = 'https://play.google.com/store/apps/details?id=com.droidactor.gps&hl=' + (KO ? 'ko' : 'en');
+    play.href = 'https://play.google.com/store/apps/details?id=com.droidactor.gps&hl=' + (KO ? 'ko' : 'en') +
+      '&referrer=utm_source%3Dsite';
     var badge = document.createElement('img');
     badge.src = '/assets/google-play-badge-' + (KO ? 'ko' : 'en') + '.png';
     badge.width = 646;

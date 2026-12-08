@@ -560,6 +560,11 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
      앱에도 Play 배지를 두지 않는다). 그 앱 캡처가 있으면 아래 "앱 허브의 카드 스크린샷" 규칙대로 샷 2장을 넣는다
   - **배지를 새로 넣은 페이지에는 푸터 `<p class="tm">` 상표 고지가 반드시 함께 들어간다.** Google 의
     배지 가이드라인 요구사항이고, 배지만 넣고 고지를 빠뜨린 페이지가 생기기 쉽다
+  - **사이트의 모든 Play 링크(배지·글 링크)는 출처 꼬리표 `&amp;referrer=utm_source%3Dsite` 를 단다**
+    (2026-12-08 — 예: `…details?id=<패키지>&amp;hl=en&amp;referrer=utm_source%3Dsite`). 사이트로 들어온 방문이
+    Play Console `UTM 소스` 의 `site` 로 잡힌다. 블로그 페이지는 `blogger` 저장소 `to_pages.py` 가 붙이고, 손으로
+    쓰는 홈·제품·매뉴얼 페이지는 직접 붙인다. 화면에 보이는 URL 글자와 JSON-LD 의 주소에는 붙이지 않는다.
+    값의 정본은 Mobile 저장소 `promotion/strategy/utm.md` 다
   - 이미지 경로는 페이지 깊이마다 다르다 — 홈 `assets/`(`/ko/` 는 `../assets/`), 그 외 영문은
     `../../assets/`, 국문은 `../../../assets/`. 파일은 영문 `-en`, 국문 `-ko` 를 쓴다
   - **교체 시점의 판정은 로그아웃 상태에서 스토어 URL 이 `200` 인지 하나뿐이다.** Console 이 "게시됨"
