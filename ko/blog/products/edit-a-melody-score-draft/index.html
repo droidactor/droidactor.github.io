@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>멜로디를 악보로 옮기고 원음과 비교해 고치는 방법 — droidactor</title>
+<meta name="description" content="자동 채보 결과는 원음과 대조하며 고치는 악보 초안입니다. 무반주 음원이나 녹음에서 시작해 음표와 리듬을 수정하고, MIDI·MusicXML·PDF로 내보내는 절차를 도토리 채보의 예제로 따라 합니다. 입력 범위와 기기 내 저장·삭제 조건도 함께 확인하세요.">
+<link rel="canonical" href="https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/">
+<link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/edit-a-melody-score-draft/">
+<link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/">
+<link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/edit-a-melody-score-draft/">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="droidactor">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/">
+<meta property="og:title" content="멜로디를 악보로 옮기고 원음과 비교해 고치는 방법">
+<meta property="og:description" content="자동 채보 결과는 원음과 대조하며 고치는 악보 초안입니다. 무반주 음원이나 녹음에서 시작해 음표와 리듬을 수정하고, MIDI·MusicXML·PDF로 내보내는 절차를 도토리 채보의 예제로 따라 합니다. 입력 범위와 기기 내 저장·삭제 조건도 함께 확인하세요.">
+<meta property="og:image" content="https://droidactor.github.io/blog/edit-a-melody-score-draft/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../../../assets/site.css?v=20261029-multilingual-posts">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "멜로디를 악보로 옮기고 원음과 비교해 고치는 방법",
+      "description": "자동 채보 결과는 원음과 대조하며 고치는 악보 초안입니다. 무반주 음원이나 녹음에서 시작해 음표와 리듬을 수정하고, MIDI·MusicXML·PDF로 내보내는 절차를 도토리 채보의 예제로 따라 합니다. 입력 범위와 기기 내 저장·삭제 조건도 함께 확인하세요.",
+      "url": "https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/",
+      "mainEntityOfPage": "https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/",
+      "image": "https://droidactor.github.io/blog/edit-a-melody-score-draft/assets/icon.png",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "도토리 채보",
+        "url": "https://droidactor.github.io/ko/apps/musicalnote/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Android"
+      },
+      "author": { "@id": "https://droidactor.github.io/#publisher" },
+      "publisher": { "@id": "https://droidactor.github.io/#publisher" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "droidactor", "item": "https://droidactor.github.io/ko/" },
+        { "@type": "ListItem", "position": 2, "name": "현장 노트", "item": "https://droidactor.github.io/ko/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "멜로디 채보 초안 고치기", "item": "https://droidactor.github.io/ko/blog/products/edit-a-melody-score-draft/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><a href="/ko/">droid<span>actor</span></a></div>
+  <nav class="langs" aria-label="언어">
+    <a class="lang-btn" href="/blog/products/edit-a-melody-score-draft/" hreflang="en" lang="en">EN</a>
+    <a class="lang-btn" href="/ko/blog/products/edit-a-melody-score-draft/" aria-current="page" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>멜로디 채보 초안 고치기</nav>
+  <div class="hero">
+    <h1>멜로디를 악보로 옮기고 원음과 비교해 고치는 방법</h1>
+    <p class="post-meta"><time datetime="2026-12-08">2026년 12월 8일</time></p>
+  </div>
+
+  <article class="post-body">
+
+
+
+    <div class="note">
+      <p><strong>요약.</strong> 도토리 채보는 한 번에 한 음씩 이어지는 무반주 멜로디를 악보 초안으로 만듭니다. 초안의 음높이와 길이를 원음과 비교해 수정하고, MIDI·MusicXML·PDF 중 다음 작업에 맞는 형식으로 내보낼 수 있습니다. 내장 예제로 이 과정을 먼저 확인하면 녹음 환경에 영향을 받지 않고 편집 흐름을 익힐 수 있습니다.</p>
+    </div>
+
+    <a class="post-app" href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=ko&amp;referrer=utm_source%3Dsite">
+      <img src="/blog/edit-a-melody-score-draft/assets/icon.png" width="512" height="512" alt="도토리 채보 앱 아이콘" decoding="async">
+      <div class="post-app-text">
+        <p><strong><span class="dotori-ko"><span>도</span><span>토</span><span>리</span></span> 채보</strong>무반주 멜로디를 악보 초안으로 만들고, 듣고 고쳐 연습하세요.</p>
+        <span class="play-badge"><img
+          src="../../../../assets/google-play-badge-ko.png" width="646" height="250" alt="Google Play에서 다운로드" decoding="async"></span>
+      </div>
+    </a>
+
+
+    <p>이 글은 Android 8.0 이상에서 사용하는 <strong>도토리 채보 1.0.0</strong>을 기준으로 합니다. 먼저 내장 예제로 흐름을 익힌 뒤, 같은 절차를 보유한 멜로디 파일이나 직접 녹음한 음원에 적용합니다.</p>
+
+    <h2>먼저 입력할 멜로디를 구분합니다</h2>
+    <p>음원 악보 만들기의 입력은 <strong>무반주 단선율</strong>입니다. 한 사람이 반주 없이 부른 노래나 악기로 한 음씩 연주한 구절처럼, 동시에 여러 음이 겹치지 않는 소리를 준비합니다. MP3·M4A·WAV 등은 폰의 디코더가 지원하는 파일을 사용할 수 있습니다.</p>
+    <p>여러 악기가 섞인 완성곡, 화음, 피아노 양손 악보나 악기별 전체 총보는 지원 범위에 들지 않습니다. 자동 코드 추출·가사 인식도 제공하지 않습니다. 이런 음원을 넣어 나온 결과를 해당 기능의 분석 결과로 해석하면 안 됩니다.</p>
+    <p>앱은 소리에서 음높이와 음의 시작·끝을 찾아 음표와 쉼으로 나누고, 사용자가 정한 빠르기를 기준으로 <strong>16분음표 격자</strong>에 맞춰 초안을 만듭니다. 빠르기와 박자는 자동으로 추정하지 않습니다. 잡음·배음·일정하지 않은 연주 속도 때문에 음이 빠지거나 옥타브·리듬이 어긋날 수 있으므로 원음 비교와 악보 편집이 필요합니다.</p>
+
+    <h2>내장 예제로 채보와 수정을 따라 합니다</h2>
+    <p>파일이나 마이크를 준비하기 전에 앱 안의 예제로 절차를 확인할 수 있습니다.</p>
+    <ol>
+      <li><strong>악보 만들기</strong>에서 <strong>예제 멜로디로 해보기</strong>를 누릅니다.</li>
+      <li>화면을 아래로 내려 <strong>빠르기 100 BPM</strong>, <strong>박자 4/4</strong>를 확인하고 <strong>멜로디 채보</strong>를 누릅니다.</li>
+      <li><strong>악보 편집</strong> 화면에서 첫 음표나 악보 아래의 음 이름 버튼을 누릅니다. 선택한 음이 강조됩니다.</li>
+      <li>위쪽 화살표인 <strong>음 높임</strong>을 누르고 음높이 표시가 바뀌는지 확인합니다. <strong>실행 취소</strong>로 이전 편집 상태로 되돌립니다.</li>
+      <li>화면을 아래로 내려 <strong>악보 듣기</strong>와 <strong>원음 듣기</strong>를 번갈아 눌러 비교합니다. 음량은 폰의 미디어 음량으로 조절합니다.</li>
+      <li>제목을 정하고 <strong>이 폰에 저장됨</strong> 표시를 확인합니다. 뒤로 돌아가 <strong>내 악보</strong>에서 같은 제목을 다시 열면 이어서 편집할 수 있습니다.</li>
+    </ol>
+    <div class="screenshot-grid">
+      <figure><a href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=ko&amp;referrer=utm_source%3Dsite" aria-label="예제에서 만든 악보 초안과 음표 편집 도구 — Google Play에서 앱 받기"><img src="/assets/shots/musicalnote/ko-KR/ko-03-score.png" width="1080" height="1920" loading="lazy" decoding="async" alt="예제에서 만든 악보 초안과 음표 편집 도구"></a></figure>
+    </div>
+    <p>이 예제는 조작 흐름을 확인하는 출발점입니다. 실제 악기나 목소리를 분석할 때는 입력 조건에 따라 초안이 달라집니다.</p>
+
+    <h2>실제 음원은 구간·빠르기·박자를 먼저 정합니다</h2>
+    <p><strong>음원 가져오기</strong>로 Android 문서 선택기에서 파일을 고르거나, <strong>멜로디 녹음</strong>으로 앱 안에서 녹음합니다. 마이크 권한은 녹음을 시작할 때 요청합니다. 파일 가져오기는 폰에 마이크가 없어도 사용할 수 있습니다.</p>
+    <p>가져올 수 있는 파일 크기는 최대 <strong>100MB</strong>, 한 번에 분석할 구간과 녹음은 최대 <strong>120초</strong>입니다. 파일을 고른 뒤 시작과 끝을 조절해 분석할 구절을 정합니다. 이어 빠르기 <strong>40~240 BPM</strong>과 박자 <strong>2/4·3/4·4/4·5/4·6/4</strong> 중 사용할 값을 지정한 뒤 채보합니다.</p>
+    <p>분석 전에 정한 BPM은 음의 길이를 격자에 맞추는 기준입니다. 초안이 나온 뒤 BPM만 바꾸면 재생 빠르기가 바뀌며, 원음을 다시 분석하지 않습니다. 처음부터 다른 빠르기를 기준으로 채보하려면 입력 화면에서 값을 정해 다시 채보합니다.</p>
+
+    <h2>틀린 음과 리듬을 고치는 순서</h2>
+    <p>먼저 원음과 악보를 번갈아 듣고, 어긋난 부분의 음표를 선택합니다. 음높이·길이를 바꾸거나 음표를 삽입·삭제할 수 있고, 전체 악보를 반음 단위로 조옮김할 수도 있습니다.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>확인할 부분</th><th>편집할 때 볼 것</th></tr></thead>
+        <tbody>
+          <tr><td>음이 높거나 낮음</td><td>음높이 버튼으로 수정하고 원음과 다시 비교합니다.</td></tr>
+          <tr><td>음이 너무 짧거나 김</td><td>음 길이를 바꾼 뒤 뒤에 이어지는 음의 시점도 확인합니다. 길이 변경은 뒤의 음을 이동시키며 기존 쉼은 유지합니다.</td></tr>
+          <tr><td>불필요한 음이 있음</td><td>삭제하면 그 구간이 쉼으로 남습니다. 뒤의 음이 모두 앞으로 붙는 것으로 해석하지 않습니다.</td></tr>
+          <tr><td>음이 빠짐</td><td>선택한 음 뒤에 삽입한 다음 음높이와 길이를 맞춥니다.</td></tr>
+          <tr><td>한 마디에 음표가 많음</td><td>악보를 좌우로 밀어 가려진 음표까지 확인합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>0.5×·0.75×·1×</strong> 재생 속도를 고를 수 있으며 느리게 재생해도 음높이는 유지됩니다. 반복 범위는 재생 대상에 따라 다릅니다. 악보는 현재 표시된 마디를, 원음은 처음 선택한 전체 오디오 구간을 반복합니다.</p>
+    <p>리듬을 편집해도 원음의 녹음 시점은 바뀌지 않습니다. 원음 비교는 실제 연주를 듣는 기준으로 쓰고, 수정한 리듬은 악보 재생으로 확인합니다. <strong>악보 박자 소리</strong>와 <strong>한 마디 카운트인</strong>은 악보의 빠르기를 따릅니다. 앱 화면을 벗어나면 녹음과 재생이 멈춥니다.</p>
+
+    <h2>다음 작업에 맞춰 내보냅니다</h2>
+    <div class="screenshot-grid">
+      <figure><a href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=ko&amp;referrer=utm_source%3Dsite" aria-label="느린 재생·마디 반복 설정과 세 가지 악보 내보내기 형식 — Google Play에서 앱 받기"><img src="/assets/shots/musicalnote/ko-KR/ko-04-export.png" width="1080" height="1920" loading="lazy" decoding="async" alt="느린 재생·마디 반복 설정과 세 가지 악보 내보내기 형식"></a></figure>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>형식</th><th>이어서 할 작업</th></tr></thead>
+        <tbody>
+          <tr><td>MIDI</td><td>음높이와 연주 시점 데이터를 다른 음악 프로그램에서 사용합니다. 원음 녹음을 담은 오디오 파일은 아닙니다.</td></tr>
+          <tr><td>MusicXML</td><td>호환되는 악보 편집기에서 악보를 이어서 다듬습니다.</td></tr>
+          <tr><td>PDF</td><td>화면으로 읽거나 인쇄할 악보를 저장합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>편집 화면 아래에서 형식을 누른 뒤 Android 문서 만들기 화면에서 파일 이름과 저장 위치를 정합니다. 내보낸 파일은 선택한 위치에 남습니다. 이 세 형식은 악보 결과물이며, 앱의 프로젝트와 원음 사본을 묶어 복원하는 백업 형식은 아닙니다.</p>
+
+    <h2>폰에 보관되는 자료와 개인정보</h2>
+    <p>가져온 음원의 사본, 녹음 WAV와 악보 프로젝트는 앱 전용 저장소에 보관합니다. 원음과 악보를 분석을 위해 개발자 서버나 광고 SDK로 보내지 않습니다. 앱 계정·클라우드 동기화는 없으며 내부 자료는 Android 자동 백업·기기 간 이전 대상에서 제외하도록 설정돼 있습니다.</p>
+    <p>악보를 삭제하면 다른 악보가 사용하지 않는 내부 원음 사본도 지웁니다. 앱을 제거하면 앱 내부 악보와 녹음도 사라집니다. 보관할 결과는 필요한 형식으로 먼저 내보냅니다.</p>
+    <p>모든 기능은 무료이며 구독·인앱 결제가 없습니다. 상단 배너 광고가 포함되며 광고·동의·앱 업데이트·운영 공지에는 네트워크를 사용할 수 있습니다. Android 문서 선택기에서 클라우드 저장소를 고르면 해당 공급자의 연결도 필요할 수 있습니다.</p>
+
+    <h2>도토리 채보에서 예제로 시작하기</h2>
+    <p>설치 후 <strong>예제 멜로디로 해보기</strong>로 초안을 만들고, 음표 하나를 수정한 뒤 원음과 비교해 보세요.</p>
+    <div class="screenshot-grid play-qr">
+      <figure><a href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;referrer=utm_source%3Dsite" aria-label="도토리 채보 Google Play QR — Google Play에서 앱 받기"><img src="/assets/qr/musicalnote/play-store-qr-site.png" width="360" height="360" loading="eager" decoding="async" alt="도토리 채보 Google Play QR"></a></figure>
+    </div>
+    <p><a href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;referrer=utm_source%3Dsite">https://play.google.com/store/apps/details?id=com.droidactor.musicalnote</a></p>
+
+    <div class="note">
+      <p><strong><span class="dotori-ko"><span>도</span><span>토</span><span>리</span></span> 채보</strong>는 무반주 음원·녹음을 기기에서 분석하고, 악보 편집과 원음 비교 재생, MIDI·MusicXML·PDF 내보내기를 제공합니다.
+        <a href="/ko/apps/musicalnote/"><span class="dotori-ko"><span>도</span><span>토</span><span>리</span></span> 채보 자세히 보기</a></p>
+      <p><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=ko&amp;referrer=utm_source%3Dsite"><img
+        src="../../../../assets/google-play-badge-ko.png" width="646" height="250" alt="Google Play에서 다운로드" decoding="async"></a></p>
+    </div>
+
+    <h2>관련 글</h2>
+    <ul>
+      <li><a href="/ko/apps/musicalnote/">도토리 채보 제품 안내</a></li>
+      <li><a href="/ko/apps/tuner/">도토리 튜너·메트로놈 제품 안내</a></li>
+    </ul>
+
+  </article>
+
+  <footer><p>droidactor가 만드는 Android 앱.</p><p><a href="/ko/blog/">현장 노트</a> · <a href="/ko/apps/">전체 앱</a> · <a href="/ko/manual/">사용 설명서</a> · <a href="/ko/tech-notes/">기술 노트</a> · <a href="/app-ads.txt">app-ads.txt</a></p><p class="tm">Google Play 및 Google Play 로고는 Google LLC 의 상표입니다.</p></footer>
+
+</div>
+
+</body>
+</html>
