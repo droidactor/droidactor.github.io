@@ -138,7 +138,7 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 | 개발자 웹사이트 | `https://droidactor.github.io/` |
 | 개인정보 처리방침 (영문) | `https://droidactor.github.io/#privacy` |
 | 개인정보 처리방침 (국문) | `https://droidactor.github.io/ko/#privacy` |
-| 앱별 처리방침 | `#privacy-<app key>` — `keyboard` · `ppt` · `mouse` · `numpad` · `wifi` · `ssh` · `ytdl` · `lgtv` · `roman` · `currency` · `gas` · `apartment` · `calendar` · `unitconverter` · `unit` · `receipt` · `namecard` · `idphoto` · `hangul` · `morse` · `hannum` · `seoulmetro` · `busanmetro` · `daegumetro` · `gwangjumetro` · `tokyometro` · `gps` · `koreametro` · `alarm` · `pedometer` · `lunar` · `mountain` · `tuner` · `musicalnote` · `bike` · `magnifier` · `trail` · `noise` · `textscanner` (`apps.tsv` 등재 앱은 그 key 와 같다. 등재되지 않은 `gas`·`apartment`·`calendar`·`unitconverter` 는 이 표가 정본. 구 앱 `com.app.unitconverter` 는 `#privacy-unitconverter`, 새 앱 `com.droidactor.unit` 은 `#privacy-unit`) |
+| 앱별 처리방침 | `#privacy-<app key>` — `keyboard` · `ppt` · `mouse` · `numpad` · `wifi` · `ssh` · `ytdl` · `lgtv` · `roman` · `currency` · `gas` · `apartment` · `calendar` · `unitconverter` · `unit` · `receipt` · `namecard` · `idphoto` · `hangul` · `morse` · `hannum` · `seoulmetro` · `busanmetro` · `daegumetro` · `gwangjumetro` · `tokyometro` · `gps` · `koreametro` · `alarm` · `pedometer` · `lunar` · `mountain` · `tuner` · `musicalnote` · `bike` · `magnifier` · `trail` · `noise` · `textscanner` · `sheetplayer` (`apps.tsv` 등재 앱은 그 key 와 같다. 등재되지 않은 `gas`·`apartment`·`calendar`·`unitconverter` 는 이 표가 정본. 구 앱 `com.app.unitconverter` 는 `#privacy-unitconverter`, 새 앱 `com.droidactor.unit` 은 `#privacy-unit`) |
 | app-ads.txt 검증 | `https://droidactor.github.io/app-ads.txt` |
 
 **`#privacy-*` 앵커는 이름을 바꾸지도, 앵커를 지우지도 않는다.** 스토어 리스팅에 이미 등록된 주소다 —
@@ -222,6 +222,8 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 그 칸을 반드시 채운다.
 
 ## 남은 일
+
+- [x] **sheetplayer(도토리 악보 스캐너) 사이트 등재·출시 배지·공용 QR·하우스 광고 카탈로그 반영 (2026-12-08).** 로그아웃 Play `200`(한·영) 및 Console 프로덕션 활성(`1 (1.0.0)`, 178개 국가/지역) 확인 후 한·영 제품 페이지(`/apps/sheetplayer/`·`/ko/apps/sheetplayer/`, 800px WebP 4장·JSON-LD·`og:image`·상표 고지·1.0.0 하우스 광고 전용 안내), 홈·앱 허브 카드(카드 샷 2장·`ItemList` 44번·`numberOfItems` 44), `#privacy-sheetplayer` 제품 링크, 86개 역방향 링크, `sitemap.xml`·`sitemap-all.xml`(신규 2 URL·손댄 URL `lastmod` 2026-12-08), 아이콘(`assets/icons/sheetplayer.png`), 800px WebP 10장(`assets/shots/sheetplayer/`), 공용 Play QR 사본(`assets/qr/sheetplayer/play-store-qr.png`), 서명된 하우스 광고 카탈로그(`data/house-ads/catalog.json` revision 2 · 아이콘)를 반영했다.
 
 - [x] **bike·magnifier·daejeonmetro 출시 배지 교체 (2026-12-02).** 비로그인 공개 Play 한·영 URL이 모두 HTTP 200임을 확인했습니다. 한국 자전거길·돋보기의 한·영 홈·제품 페이지와 대전 지하철의 한국어 홈·한·영 제품 페이지에 Google Play 배지를 반영했습니다(대전 영문 홈은 기존 배지 유지). 자전거길·돋보기 제품의 미출시 설명·JSON-LD를 정리하고 상표 고지를 추가했으며, 한·영 앱 허브의 출시 준비 표식을 제거하고 기존 화면 두 장씩을 연결했습니다. 대상 3종의 매뉴얼·CTA 블로그 글과 대전 지하철 캡처는 없습니다. 변경한 10개 URL의 사이트맵 날짜를 갱신하고 두 사이트맵 사본을 맞췄습니다. macropad·yt-downloader는 한·영 공개 Play가 404라 출시 예정 표시를 유지합니다.
 
