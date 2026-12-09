@@ -223,6 +223,8 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 
 ## 남은 일
 
+- [x] **macropad(도토리 블루투스 매크로 패드) 출시 배지 교체·공용 QR·배너 반영 (2026-12-09).** 로그아웃 Play `200`(한·영, `1.0.1`) 및 Console 프로덕션 활성(`2 (1.0.1)`, 178개 국가/지역, 정책 상태 `발견된 문제 없음`) 확인 후 홈 2(`index.html`·`ko/index.html`)·제품 페이지 2(`apps/macropad/`·`ko/apps/macropad/`)에 한·영 Google Play 배지(`utm_source=site`)와 제품 푸터 상표 고지를 반영했다. 앱 허브 2(`apps/index.html`·`ko/apps/index.html`)의 `badge soon`을 떼고 기존 800px WebP 샷 2장(`01-edit.webp`·`04-set-grid.webp`, `utm_source=site`)을 연결했다. 매뉴얼·CTA 블로그 글은 없다. 손댄 6개 URL(`/`, `/ko/`, `/apps/`, `/ko/apps/`, `/apps/macropad/`, `/ko/apps/macropad/`)의 `sitemap.xml`·`sitemap-all.xml` `<lastmod>`를 `2026-12-09`로 갱신했다. 공용 Play QR 사본(`assets/qr/macropad/play-store-qr.png`)과 QR 합성 블로그 배너 한·영(`assets/banner/{,en/}macropad-qr.png`, blogger `make_banner.py macropad`)을 추가했다(서명된 하우스 광고 카탈로그 `data/house-ads/catalog.json` revision 2 에는 `macropad`가 이미 포함됨).
+
 - [x] **sheetplayer(도토리 악보 스캐너) 사이트 등재·출시 배지·공용 QR·하우스 광고 카탈로그 반영 (2026-12-08).** 로그아웃 Play `200`(한·영) 및 Console 프로덕션 활성(`1 (1.0.0)`, 178개 국가/지역) 확인 후 한·영 제품 페이지(`/apps/sheetplayer/`·`/ko/apps/sheetplayer/`, 800px WebP 4장·JSON-LD·`og:image`·상표 고지·1.0.0 하우스 광고 전용 안내), 홈·앱 허브 카드(카드 샷 2장·`ItemList` 44번·`numberOfItems` 44), `#privacy-sheetplayer` 제품 링크, 86개 역방향 링크, `sitemap.xml`·`sitemap-all.xml`(신규 2 URL·손댄 URL `lastmod` 2026-12-08), 아이콘(`assets/icons/sheetplayer.png`), 800px WebP 10장(`assets/shots/sheetplayer/`), 공용 Play QR 사본(`assets/qr/sheetplayer/play-store-qr.png`), 서명된 하우스 광고 카탈로그(`data/house-ads/catalog.json` revision 2 · 아이콘)를 반영했다.
 
 - [x] **bike·magnifier·daejeonmetro 출시 배지 교체 (2026-12-02).** 비로그인 공개 Play 한·영 URL이 모두 HTTP 200임을 확인했습니다. 한국 자전거길·돋보기의 한·영 홈·제품 페이지와 대전 지하철의 한국어 홈·한·영 제품 페이지에 Google Play 배지를 반영했습니다(대전 영문 홈은 기존 배지 유지). 자전거길·돋보기 제품의 미출시 설명·JSON-LD를 정리하고 상표 고지를 추가했으며, 한·영 앱 허브의 출시 준비 표식을 제거하고 기존 화면 두 장씩을 연결했습니다. 대상 3종의 매뉴얼·CTA 블로그 글과 대전 지하철 캡처는 없습니다. 변경한 10개 URL의 사이트맵 날짜를 갱신하고 두 사이트맵 사본을 맞췄습니다. macropad·yt-downloader는 한·영 공개 Play가 404라 출시 예정 표시를 유지합니다.
@@ -715,7 +717,8 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 ## Bluetooth Macro Pad 출시 준비 (2026-11-14)
 
-`/apps/macropad/`·`/ko/apps/macropad/`, 한영 홈·허브·처리방침 `#privacy-macropad`, 권한 표·JSON-LD·역방향 링크·사이트맵을 추가했습니다. 공개 Play URL 확인 전까지 출시 예정 표시를 유지합니다. 실제 제출 상태는 Mobile `apps/bt-macropad/play/release-checklist.md`가 정본입니다.
+`/apps/macropad/`·`/ko/apps/macropad/`, 한영 홈·허브·처리방침 `#privacy-macropad`, 권한 표·JSON-LD·역방향 링크·사이트맵을 추가했습니다. 공개 Play URL 확인 전까지 출시 예정 표시를 유지합니다. 실제 제출 상태는 Mobile `apps/bluetooth/macropad/play/release-checklist.md`가 정본입니다.
+→ 2026-12-09 `1.0.1+2` 로그아웃 Play `200`(한·영) 확인 후 홈 2·제품 2·허브 2 출시 배지 및 허브 샷 2장 교체, `sitemap.xml`·`sitemap-all.xml` 갱신, 공용 QR(`assets/qr/macropad/`)·블로그 배너(`assets/banner/{,en/}macropad-qr.png`) 반영 완료.
 
 ## 도토리 채보·한국 산행 출시 반영 (2026-11-25)
 
