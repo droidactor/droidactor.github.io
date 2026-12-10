@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 45 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and on-device processing. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, ad behavior, and known limitations are documented per app.
+> Collection of 45 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no developer server of ours. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
