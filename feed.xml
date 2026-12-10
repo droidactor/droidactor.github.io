@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>droidactor Field Notes</title>
+    <link>https://droidactor.github.io/blog/</link>
+    <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Digital Compass, Level &amp; GPS Signal App</title>
+      <link>https://droidactor.github.io/blog/products/digital-compass-level-gps-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/digital-compass-level-gps-app/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Compass brings a precision chronograph bezel compass, True/Magnetic North toggle, target bearing lock, magnetic diagnostics, 2-axis bubble level and inclinometer, live GPS satellite signal strength, and offline EGM96 sea-level altitude into one clean Android screen.</description>
+    </item>
+    <item>
+      <title>GPS Speedometer &amp; HUD App for Android</title>
+      <link>https://droidactor.github.io/blog/products/gps-speedometer-hud-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/gps-speedometer-hud-app/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori GPS Speedometer HUD turns an Android phone into an automotive analog cluster, 64-LED sport arc, oversized digital cockpit, and pure-black OLED windshield HUD with no driving ads, custom 60-360 scales, and on-device GPS processing.</description>
+    </item>
+    <item>
+      <title>Bluetooth Macro Pad App for PC Shortcuts</title>
+      <link>https://droidactor.github.io/blog/products/bluetooth-macro-pad-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/bluetooth-macro-pad-app/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori Bluetooth Macro Pad turns an Android phone into a no-server Bluetooth HID shortcut pad for PC shortcuts and up to 4-step key sequences, covering the 3 default sets, grid and button editing, and known limits.</description>
+    </item>
+    <item>
+      <title>From audio to sheet music with an editable melody draft</title>
+      <link>https://droidactor.github.io/blog/products/edit-a-melody-score-draft/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/edit-a-melody-score-draft/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Turn an unaccompanied recording into a score draft, compare it with the original, edit notes, and choose MIDI, MusicXML or PDF export on Android.</description>
+    </item>
+    <item>
+      <title>WezTerm Themes: One Line and Tab Colors</title>
+      <link>https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/wezterm-color-scheme-theme/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Change the WezTerm theme with one color_scheme line, then match the cursor, tab bar and window border to it. Nine popular themes and their light and dark pairs are compared on real screens.</description>
+    </item>
+    <item>
+      <title>Copy Text from Image, Block by Block</title>
+      <link>https://droidactor.github.io/blog/products/copy-text-from-image-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/copy-text-from-image-app/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori Text Scanner recognizes text in a photo, gallery image or screenshot on your device, lets you tap only the text blocks you need and copy them in tap order, and joins lines or edits text before you copy or share it, free with no scan limit.</description>
+    </item>
+    <item>
+      <title>Korea Dullegil &amp; Forest Trails GPX App</title>
+      <link>https://droidactor.github.io/blog/products/korea-dullegil-trails-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/korea-dullegil-trails-app/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori Korea Trails bundles 230 official GPX courses across Korea Dullegil and 6 National Forest Trails, paints a multi-day completion map without double counting, alerts when you drift off-route, separates Today vs Course steps and exports GPX with no login or subscription.</description>
+    </item>
+    <item>
+      <title>Decibel Meter App with Spectrum &amp; CSV</title>
+      <link>https://droidactor.github.io/blog/products/sound-meter-spectrum-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/sound-meter-spectrum-app/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori Sound Meter &amp; Spectrum measures live dBA, dBC and dBZ levels, compares Low/Mid/High bands and a 28-band spectrum, tunes 0.1 dB calibration and exports 4-hour interval logs as CSV or PNG for free without saving raw audio.</description>
+    </item>
+    <item>
+      <title>Hide photos and PDFs in one file vault</title>
+      <link>https://droidactor.github.io/blog/products/photo-document-file-vault/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/photo-document-file-vault/</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Keep photos, videos and PDFs in one vault, check imported files, and export or back up without a subscription. Learn what to do before deleting the app.</description>
+    </item>
+    <item>
+      <title>Take Photos With the Flashlight On</title>
+      <link>https://droidactor.github.io/blog/products/flashlight-camera-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/flashlight-camera-app/</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori Flashlight Camera keeps your phone's flashlight on while you take photos, with brightness steps on supported devices, an auto-off timer and a quick settings tile, plus the limits to know first.</description>
+    </item>
+    <item>
+      <title>Finding Files Instantly With Everything</title>
+      <link>https://droidactor.github.io/blog/techs/everything-file-search-guide/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/everything-file-search-guide/</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Why File Explorer search and the Windows index are slow and heavy, and how Everything, which indexes only file names, finds files as you type.</description>
+    </item>
+    <item>
+      <title>Your Phone as a YouTube Remote for PC</title>
+      <link>https://droidactor.github.io/blog/products/pc-youtube-remote/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/pc-youtube-remote/</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How Dotori PC Video Remote lets an Android phone control YouTube in a PC or laptop web browser, from play and speed to captions, what each tab does, and the limits to know first.</description>
+    </item>
+    <item>
+      <title>QR Code Scanner That Shows Links First</title>
+      <link>https://droidactor.github.io/blog/products/qr-barcode-scanner-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/qr-barcode-scanner-app/</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori QR &amp; Barcode Scanner reads QR codes and barcodes from the camera, photos and shared images. There are no full-screen ads, and you see the domain and address notes before you open a link.</description>
+    </item>
+    <item>
+      <title>Review Your Walk, Point by Point</title>
+      <link>https://droidactor.github.io/blog/products/review-walking-route-details/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/review-walking-route-details/</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Move through a saved journey and compare its location, speed, elevation and available step history.</description>
+    </item>
+    <item>
+      <title>Herdr: Keep Your Coding AIs in One Place</title>
+      <link>https://droidactor.github.io/blog/techs/herdr-in-wezterm/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/herdr-in-wezterm/</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Why Herdr makes several coding AIs easier to run: status at a glance, a workspace per project, sessions that keep running, remote access and hand-offs between agents. I also share the settings I use with WezTerm on Windows.</description>
+    </item>
+    <item>
+      <title>A 15-minute nap alarm, one tap away</title>
+      <link>https://droidactor.github.io/blog/products/quick-nap-alarm/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/quick-nap-alarm/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Tap a quick nap duration in Dotori Alarm Clock and use your default alarm sound and snooze settings.</description>
+    </item>
+    <item>
+      <title>Preview each alarm's snooze schedule</title>
+      <link>https://droidactor.github.io/blog/products/alarm-snooze-schedule/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/alarm-snooze-schedule/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Set snooze intervals, repeat limits and ring duration for each alarm, then preview the upcoming ring times in Dotori Alarm Clock.</description>
+    </item>
+    <item>
+      <title>Korean subway maps for five regions</title>
+      <link>https://droidactor.github.io/blog/products/korea-subway-regions/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/korea-subway-regions/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Switch between the Seoul metropolitan area, Busan, Daegu, Daejeon and Gwangju in Dotori Korea Metro, with separate station and route history for each region.</description>
+    </item>
+    <item>
+      <title>Maps, steps and a choice of map apps</title>
+      <link>https://droidactor.github.io/blog/products/save-places-record-routes/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/save-places-record-routes/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Explore Korean trail maps and recipient map choices, with a preview of trip steps in the upcoming update.</description>
+    </item>
+    <item>
+      <title>Tokyo Subway Map for Offline Travel</title>
+      <link>https://droidactor.github.io/blog/products/tokyo-subway-map-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/tokyo-subway-map-app/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Explore 13 subway lines, find station names in your language and check diagram routes offline with Dotori Tokyo Metro.</description>
+    </item>
+    <item>
+      <title>WezTerm Shortcuts: Remember One Menu Key</title>
+      <link>https://droidactor.github.io/blog/techs/wezterm-shortcut-menu/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/wezterm-shortcut-menu/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Press Ctrl+U, then period, to search and run your configured shortcuts. Learn the keys you use often and look up the rest inside WezTerm.</description>
+    </item>
+    <item>
+      <title>Seoul Subway Map in Your Language</title>
+      <link>https://droidactor.github.io/blog/products/seoul-subway-map-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/seoul-subway-map-app/</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Seoul Metro gives visitors a sharp offline map of the Seoul metropolitan subway, station search in Korean, English, Japanese or Chinese, and a large Korean name card to show staff.</description>
+    </item>
+    <item>
+      <title>Why 3 Is Sam, Set or Se in Korean</title>
+      <link>https://droidactor.github.io/blog/products/learn-korean-numbers/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/learn-korean-numbers/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Compare Korean number readings by meaning and counter, practise clock time, and revisit the rules you miss with Dotori Learn Korean Numbers.</description>
+    </item>
+    <item>
+      <title>Read Morse from Sound, Taps and Text</title>
+      <link>https://droidactor.github.io/blog/products/morse-code-decoder-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/morse-code-decoder-app/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Use Dotori Morse to read dots and dashes, screen presses and steady Morse tones, with International, Korean and Japanese Wabun codebooks.</description>
+    </item>
+    <item>
+      <title>Learn Hangul on the Flight to Korea</title>
+      <link>https://droidactor.github.io/blog/products/learn-hangul-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/learn-hangul-app/</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Six short steps that teach the Korean alphabet the way its 1446 designers explained it. Lessons and their sounds are built into the app, so you can work through them in airplane mode on the way to Korea.</description>
+    </item>
+    <item>
+      <title>Business Cards to Contacts, Checked</title>
+      <link>https://droidactor.github.io/blog/products/business-card-scanner-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/business-card-scanner-app/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Reads Korean and English business cards on the device, splits them into name, company, title, phone and email fields for you to check, then opens a new contact or shares a vCard.</description>
+    </item>
+    <item>
+      <title>Korean ID Photos, Cropped at Home</title>
+      <link>https://droidactor.github.io/blog/products/id-photo-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/id-photo-app/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Crops a portrait to Korean ID photo sizes, keeps the original background for ID purposes, and saves a 413×531 file for online submission or a 4×6 print sheet.</description>
+    </item>
+    <item>
+      <title>Receipt Scanning You Confirm Yourself</title>
+      <link>https://droidactor.github.io/blog/products/receipt-scanner-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/receipt-scanner-app/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Reads Korean and English receipts on the device, asks you to confirm merchant, date, amount and currency, keeps monthly totals separate by currency, and exports confirmed records as CSV.</description>
+    </item>
+    <item>
+      <title>Making Korean ID photos on Android</title>
+      <link>https://droidactor.github.io/blog/products/make-korean-id-photos-on-android/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/make-korean-id-photos-on-android/</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Crop a portrait on your phone to Korean passport, driver's license and ID card sizes, keep the original background, and save a 413×531 file or a 4×6 sheet.</description>
+    </item>
+    <item>
+      <title>Scanning business cards into Android Contacts</title>
+      <link>https://droidactor.github.io/blog/products/scan-business-cards-into-android-contacts/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/scan-business-cards-into-android-contacts/</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Read a Korean or English business card on-device, check and edit each field, then open the new-contact screen or share a vCard. QR and print conflicts stay shown.</description>
+    </item>
+    <item>
+      <title>Scanning receipts on Android without uploading them</title>
+      <link>https://droidactor.github.io/blog/products/scan-receipts-on-android-without-uploading/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/scan-receipts-on-android-without-uploading/</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>How an Android app can read Korean and English receipts on the device, which fields you confirm yourself, and which steps may still use the network.</description>
+    </item>
+    <item>
+      <title>Catching Disk Hogs With WinDirStat</title>
+      <link>https://droidactor.github.io/blog/techs/windirstat-find-disk-hogs/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/windirstat-find-disk-hogs/</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>The big files that the Recycle Bin and Disk Cleanup never catch, found at a glance as areas on a WinDirStat treemap.</description>
+    </item>
+    <item>
+      <title>Install Windows Programs From One Line</title>
+      <link>https://droidactor.github.io/blog/techs/windows-package-manager/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/windows-package-manager/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Windows has apt-style installers too. Built-in winget is the axis, and here is when to reach for Chocolatey or Scoop.</description>
+    </item>
+    <item>
+      <title>From Alias to Function to Script</title>
+      <link>https://droidactor.github.io/blog/techs/alias-function-script/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/alias-function-script/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Why an alias is useful, where it stops working with an if statement or a change of directory, and the test for moving up to a function or a script file.</description>
+    </item>
+    <item>
+      <title>Your Terminal Setup Is the Agent's Hands</title>
+      <link>https://droidactor.github.io/blog/techs/claude-desktop-vs-code-cli/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/claude-desktop-vs-code-cli/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>A chat window and a terminal agent differ in where the result lands — a conversation or a file. The terminal side reuses commands you already built.</description>
+    </item>
+    <item>
+      <title>Explorer First, or the Terminal?</title>
+      <link>https://droidactor.github.io/blog/techs/explorer-vs-terminal/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/explorer-vs-terminal/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Explorer and the terminal are good at different things. Three bridges that remove the cost of crossing between them, instead of picking one.</description>
+    </item>
+    <item>
+      <title>A Makefile Is a Command List</title>
+      <link>https://droidactor.github.io/blog/techs/makefile-as-command-list/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/makefile-as-command-list/</guid>
+      <pubDate>Sat, 29 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>A Makefile as a per-folder command list, not a build tool. The pattern that turns targets into their own help text, and three Windows traps.</description>
+    </item>
+    <item>
+      <title>Real Symlinks in Git Bash on Windows</title>
+      <link>https://droidactor.github.io/blog/techs/git-bash-windows-symlink/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/git-bash-windows-symlink/</guid>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Why ln -s produces a copy instead of a link, and the four settings you need for real symbolic links in Git Bash.</description>
+    </item>
+    <item>
+      <title>WezTerm 3: Sessions That Outlive Windows</title>
+      <link>https://droidactor.github.io/blog/techs/wezterm-unix-domain-persistence/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/wezterm-unix-domain-persistence/</guid>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Close the window with a build running and the work keeps going, and the split layout you set up comes back exactly as it was.</description>
+    </item>
+    <item>
+      <title>WezTerm 2: Twenty Leader Shortcuts</title>
+      <link>https://droidactor.github.io/blog/techs/wezterm-leader-cheatsheet/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/wezterm-leader-cheatsheet/</guid>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Past twenty leader shortcuts, your config and your memory stop matching. Put the key definitions in one table and generate the help screen from it.</description>
+    </item>
+    <item>
+      <title>One Instruction File, Claude and Codex</title>
+      <link>https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Keep one original instead of copying CLAUDE.md and AGENTS.md, have the other paths point at it, and split per agent inside that single file.</description>
+    </item>
+    <item>
+      <title>git worktree: Branches as Folders</title>
+      <link>https://droidactor.github.io/blog/techs/git-worktree-basics/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/git-worktree-basics/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Three worktree commands remove the waste of stashing your work and rebuilding from scratch every time you switch branches.</description>
+    </item>
+    <item>
+      <title>Merging Many Worktrees Into One Line</title>
+      <link>https://droidactor.github.io/blog/techs/git-worktree-linear-merge/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/git-worktree-linear-merge/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>Using worktrees as parallel work slots, then collapsing all of them into one straight line with a single script.</description>
+    </item>
+    <item>
+      <title>WezTerm: One Terminal, CJK and tmux</title>
+      <link>https://droidactor.github.io/blog/techs/wezterm-windows-korean-tmux/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/wezterm-windows-korean-tmux/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>The whole WezTerm configuration I actually use, with one file settling character width, screen splits and shell switching.</description>
+    </item>
+    <item>
+      <title>What Should You Hand To an AI?</title>
+      <link>https://droidactor.github.io/blog/techs/what-to-delegate-to-ai/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/techs/what-to-delegate-to-ai/</guid>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0900</pubDate>
+      <category>IT &amp; Computer</category>
+      <description>AI is good at judgement, programs at repetition. One test that separates them, and how to turn the program side into a tool the AI calls.</description>
+    </item>
+    <item>
+      <title>Controlling an LG webOS TV over Wi-Fi</title>
+      <link>https://droidactor.github.io/blog/control-lg-webos-tv-over-wifi/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/control-lg-webos-tv-over-wifi/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Discover and pair an LG webOS TV over Wi-Fi, control it through SSAP and its pointer socket, and preserve the MAC needed for Wake-on-LAN.</description>
+    </item>
+    <item>
+      <title>Finding and connecting to SSH hosts from Android</title>
+      <link>https://droidactor.github.io/blog/find-and-connect-to-ssh-hosts-from-android/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/find-and-connect-to-ssh-hosts-from-android/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Scan the current Wi-Fi /24 for an SSH port, connect from Android, and verify first-use or changed host keys without putting credentials in discovery links.</description>
+    </item>
+    <item>
+      <title>Finding devices on your Wi-Fi from Android</title>
+      <link>https://droidactor.github.io/blog/find-devices-on-wifi-from-android/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/find-devices-on-wifi-from-android/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Find devices on Wi-Fi from Android by combining TCP, mDNS, SSDP, WSD, NetBIOS, and vendor evidence—and learn what a missing result means.</description>
+    </item>
+    <item>
+      <title>Typing Korean over Bluetooth HID from Android</title>
+      <link>https://droidactor.github.io/blog/type-korean-over-bluetooth-hid/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/type-korean-over-bluetooth-hid/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>A Bluetooth keyboard sends key usages, not Unicode. Learn how Android types Korean by decomposing each syllable into Korean 2-set keystrokes.</description>
+    </item>
+    <item>
+      <title>Using an Android phone as a Bluetooth mouse</title>
+      <link>https://droidactor.github.io/blog/use-android-phone-as-bluetooth-mouse/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/use-android-phone-as-bluetooth-mouse/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Use Android as a standard Bluetooth HID mouse without PC software. Learn relative pointer movement, three buttons, wheel input, and Shift+wheel scrolling.</description>
+    </item>
+    <item>
+      <title>Using an Android phone as a PowerPoint remote</title>
+      <link>https://droidactor.github.io/blog/use-android-phone-as-powerpoint-remote/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/use-android-phone-as-powerpoint-remote/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Pair Android as a Bluetooth keyboard and control PowerPoint without a PC companion app. These are the five keys, connection steps, and practical limits.</description>
+    </item>
+    <item>
+      <title>Finding an LS XGT PLC's IP address when you don't know it</title>
+      <link>https://droidactor.github.io/blog/find-ls-plc-ip-address/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/find-ls-plc-ip-address/</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0900</pubDate>
+      <description>LS XGT PLCs answer a UDP broadcast on port 2007 with their own address. One request finds every LS PLC on the segment — faster and far quieter than sweeping the subnet.</description>
+    </item>
+    <item>
+      <title>Identifying industrial devices by port on a plant network</title>
+      <link>https://droidactor.github.io/blog/identify-industrial-devices-by-port/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/identify-industrial-devices-by-port/</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0900</pubDate>
+      <description>Six TCP ports account for most of what answers on a control network — 102, 502, 44818, 9600, 5007, 48898. What each one implies, how far a port number can be trusted, and where a scan should stop.</description>
+    </item>
+  </channel>
+</rss>
