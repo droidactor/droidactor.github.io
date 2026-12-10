@@ -94,7 +94,8 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 /assets/site.css        전 페이지 공용 스타일
 /assets/shots/<앱>/<로케일>/  앱 허브·제품 페이지 공용 800px WebP 축소본. 발행 자산이 아니라 파생물이다
 /404.html               없는 주소 → 양 언어 홈으로 안내 (GitHub Pages 가 도메인 전역에 사용)
-/robots.txt  /sitemap.xml
+/robots.txt  /sitemap.xml  /llms.txt
+/3d5c18f183364e0c214f24b0f7625971.txt  IndexNow 소유권 확인 키 파일 — **지우면 IndexNow 핑이 실패한다**
 /app-ads.txt            AdMob 판매자 선언 (반드시 도메인 루트)
 /.nojekyll              Jekyll 빌드 우회
 /.gitignore             작업 메모(doit.txt)·리뷰 산출물이 공개 커밋에 딸려가지 않게 막는다
@@ -123,7 +124,9 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 | `blog/_post-template.html` | 글 템플릿. slug·경로·JSON-LD·CTA 규약을 머리주석에 담고 있으며 **글 추가 절차의 정본**이다 |
 | `assets/site.css` | 전 페이지 공용. 외부 CDN·폰트·스크립트 없음(자기완결) |
 | `sitemap.xml` | 홈 2 + 앱 허브 2 + 제품 28 + 매뉴얼 허브 2 + 매뉴얼 14 + 기술 노트 허브 2 + 기술 노트 18 + 기술 노트 상세 8 + 블로그 허브 2 + 블로그 61 = 139개 URL(2026-09-23 기준). 모든 한·영 쌍에 `xhtml:link` hreflang 3개를 둔다 |
-| `robots.txt` | 전체 허용 + sitemap 위치 |
+| `robots.txt` | AI 검색 크롤러(`OAI-SearchBot`·`ChatGPT-User`·`PerplexityBot`·`Claude-SearchBot`·`Bingbot`) 및 전체 허용 + sitemap 위치 |
+| `llms.txt` | AI 검색·크롤러용 전 앱 색인 요약(`Mobile` 저장소 `make site-geo-sync` 로 재생성, 정본 규약은 `promotion/strategy/ai-search.md`) |
+| `3d5c18f183364e0c214f24b0f7625971.txt` | IndexNow 키 파일. 사이트 push 후 `Mobile` 저장소에서 `make site-indexnow` 로 Bing·ChatGPT Search 색인 알림을 보낸다 |
 | `404.html` | 루트 절대경로만 쓴다 — 어느 깊이의 주소에서든 서빙되기 때문이다. `noindex` |
 | `app-ads.txt` | **AdMob 콘솔이 생성한 줄을 그대로** 넣는다 — 손으로 만들지 않는다 |
 | `.nojekyll` | GitHub Pages 의 Jekyll 빌드 우회. 파일이 손대지 않은 채 그대로 서빙되게 한다 |
@@ -222,6 +225,8 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 그 칸을 반드시 채운다.
 
 ## 남은 일
+
+- [x] **hud(도토리 HUD 속도계) 사이트 등재·공용 QR·배너·하우스 광고 카탈로그·한영 홍보글 반영 (2026-12-10).** 로그아웃 Play `200`(한·영) 및 Console 프로덕션 게시(`최근 게시일: 2026년 12월 10일`, 대기·검토 0건) 확인 후 한·영 제품 페이지(`/apps/hud/`·`/ko/apps/hud/`, 800px WebP 4장·JSON-LD·`og:image`·Google Play 배지 `utm_source=site`·상표 고지·1.0.0 하우스 광고 전용 안내), 홈·앱 허브 카드(카드 샷 2장 `01-cluster.webp`·`02-hud-mirror.webp`·`ItemList` 45번·`numberOfItems` 45), `#privacy-hud` 제품 링크, 86개 역방향 링크, 아이콘(`assets/icons/hud.png`), 800px WebP 14장(`assets/shots/hud/{en-US,ko-KR}/`), 공용 Play QR 사본(`assets/qr/hud/play-store-qr.png`), 서명된 하우스 광고 카탈로그(`data/house-ads/catalog.json` revision 3 · 43개 앱)를 반영했다. 이어서 QR 합성 블로그 배너 한·영(`assets/banner/{,en/}hud-qr.png`, blogger `make_banner.py hud`)과 `blogger` 한·영 원고 쌍(`2026-12-10-gps-speedometer-hud-app.md`)으로 `/blog/products/gps-speedometer-hud-app/`·`/ko/blog/products/gps-speedometer-hud-app/`, 목록·사이트맵·512px 아이콘(`blog/gps-speedometer-hud-app/assets/icon.png`), 채널 QR·배너(`site`·`naver_blog`·`blogger`·`medium`) 및 네이버 `half/` 축소본 5장을 반영했다.
 
 - [x] **macropad(도토리 블루투스 매크로 패드) 출시 배지 교체·공용 QR·배너·한영 홍보글 반영 (2026-12-09).** 로그아웃 Play `200`(한·영, `1.0.1`) 및 Console 프로덕션 활성(`2 (1.0.1)`, 178개 국가/지역, 정책 상태 `발견된 문제 없음`) 확인 후 홈 2(`index.html`·`ko/index.html`)·제품 페이지 2(`apps/macropad/`·`ko/apps/macropad/`)에 한·영 Google Play 배지(`utm_source=site`)와 제품 푸터 상표 고지를 반영했다. 앱 허브 2(`apps/index.html`·`ko/apps/index.html`)의 `badge soon`을 떼고 기존 800px WebP 샷 2장(`01-edit.webp`·`04-set-grid.webp`, `utm_source=site`)을 연결했다. 매뉴얼·CTA 블로그 글은 없다. 손댄 6개 URL(`/`, `/ko/`, `/apps/`, `/ko/apps/`, `/apps/macropad/`, `/ko/apps/macropad/`)의 `sitemap.xml`·`sitemap-all.xml` `<lastmod>`를 `2026-12-09`로 갱신했다. 공용 Play QR 사본(`assets/qr/macropad/play-store-qr.png`)과 QR 합성 블로그 배너 한·영(`assets/banner/{,en/}macropad-qr.png`, blogger `make_banner.py macropad`)을 추가했다(서명된 하우스 광고 카탈로그 `data/house-ads/catalog.json` revision 2 에는 `macropad`가 이미 포함됨). 이어서 `blogger` 한·영 원고 쌍(`2026-12-09-bluetooth-macro-pad-app.md`)으로 `/blog/products/bluetooth-macro-pad-app/`·`/ko/blog/products/bluetooth-macro-pad-app/`과 목록·사이트맵·512px 아이콘(`blog/bluetooth-macro-pad-app/assets/icon.png`), 채널 QR·배너(`site`·`naver_blog`·`blogger`·`medium`) 및 네이버 `half/` 축소본 4장을 반영(`9c7b572`)해 공개 HTTP 200을 확인했다. [네이버](https://blog.naver.com/kwak52/224509975942)·[Blogger](https://zzunkong.blogspot.com/2026/12/bluetooth-macro-pad-app-for-pc-shortcuts.html)·[Medium](https://medium.com/@droidactor/bluetooth-macro-pad-app-for-pc-shortcuts-2017d8315285) 발행 후 공개본 read-back을 확인해 `blogger/publish-ledger.json`에 기록했다. Google Search Console 색인 요청은 `/ko/blog/products/bluetooth-macro-pad-app/` `색인 생성 요청됨`(15:52 KST `QUEUED`) 확인, `/blog/products/bluetooth-macro-pad-app/`은 요청 클릭 후 결과 문구 감지 창(600자) 절단으로 `TIMEOUT`(접수 여부 미확정 · 중복 요청 방지 규약에 따라 재요청 보류). 네이버 서치어드바이저는 로그인 계정(`kw****`)의 사이트 목록이 비어 있어 수집 요청 보류.
 
