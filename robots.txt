@@ -1,6 +1,21 @@
 # droidactor.github.io — everything here is meant to be indexed.
 # app-ads.txt is left crawlable on purpose: the AdMob crawler reads it from the domain root.
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: *
 Allow: /
 

@@ -1,0 +1,88 @@
+# droidactor (Dotori Android Apps)
+
+> Collection of 45 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and on-device processing. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, ad behavior, and known limitations are documented per app.
+
+## Core Index
+- [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
+- [All Apps (Korean)](https://droidactor.github.io/ko/apps/): 도토리 Android 앱 전체 목록
+- [Field Notes / Guides (English)](https://droidactor.github.io/blog/): Practical usage guides and workflow walkthroughs
+- [Field Notes / Guides (Korean)](https://droidactor.github.io/ko/blog/): 앱 사용법 및 현장 노트
+- [User Manuals](https://droidactor.github.io/manual/): Detailed manuals for Bluetooth HID, Wi-Fi, SSH and LG TV apps
+- [Technical Notes](https://droidactor.github.io/tech-notes/): Architecture, protocol, and on-device processing notes
+- [Privacy Policy](https://droidactor.github.io/#privacy): Per-app privacy disclosures (`#privacy-<app-key>`)
+- [Sitemap](https://droidactor.github.io/sitemap.xml): Full bilingual URL index
+
+## Audio & Music
+- [Dotori Music Notes](https://droidactor.github.io/apps/musicalnote/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.musicalnote), `com.droidactor.musicalnote`: Turn unaccompanied melody audio or recordings into editable sheet music drafts on your phone, compare with the original audio, and export MIDI, MusicXML or PDF.
+- [Dotori Sheet Music Scanner](https://droidactor.github.io/apps/sheetplayer/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.sheetplayer), `com.droidactor.sheetplayer`: Read a printed single-line melody (treble or bass clef) from photos or a PDF on your phone, play it back right away, tap wrong notes to fix them, and export MIDI, MusicXML or PDF.
+- [Dotori Sound Meter & Spectrum](https://droidactor.github.io/apps/noise/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.noise), `com.droidactor.noise`: Free decibel meter (dBA, dBC, dBZ, Fast/Slow), 60-second history graph, 3-band and 28-band audio spectrum analyzer, 0.1 dB calibration and free CSV/image export. No raw audio saved.
+- [Dotori Tuner & Metronome](https://droidactor.github.io/apps/tuner/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.tuner), `com.droidactor.tuner`: Tune your instrument and practice with a steady metronome. A chromatic and instrument tuner for guitar, ukulele, bass, violin, viola and cello, with every feature free.
+
+## Bluetooth HID & PC/TV Remotes
+- [Dotori Bluetooth Keyboard](https://droidactor.github.io/apps/bt-keyboard/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_keyboard), `com.droidactor.bt_keyboard`: Makes your phone a Bluetooth HID keyboard and mouse for a PC or TV — nothing to install on the host. Trackpad, horizontal scroll, Korean jamo input.
+- [Dotori Bluetooth Macro Pad](https://droidactor.github.io/apps/macropad/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_macropad), `com.droidactor.bt_macropad`: Custom Bluetooth shortcuts and key sequences for your PC.
+- [Dotori Bluetooth Mouse](https://droidactor.github.io/apps/bt-mouse/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_mouse2), `com.droidactor.bt_mouse2`: A Bluetooth HID mouse for Android with a trackpad, three buttons, adjustable sensitivity and vertical or horizontal scrolling.
+- [Dotori Bluetooth Numpad](https://droidactor.github.io/apps/numpad/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_numpad), `com.droidactor.bt_numpad`: Turns your phone into the number pad a tenkeyless keyboard does not have. Connects over Bluetooth HID with nothing to install on the PC, and reads the host's own Num Lock and Caps Lock lights.
+- [Dotori Bluetooth PPT Remote](https://droidactor.github.io/apps/bt-ppt/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_ppt), `com.droidactor.bt_ppt`: A Bluetooth HID presentation remote for Android. Five fixed actions: next, previous, start, start from current slide, exit. Nothing else to mis-tap.
+- [Dotori PC Video Remote](https://droidactor.github.io/apps/remote/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bt_remote), `com.droidactor.bt_remote`: Bluetooth remote for YouTube on your PC.
+
+## Camera & Vision
+- [Dotori Flashlight Camera](https://droidactor.github.io/apps/light/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.light), `com.droidactor.light`: Keep the flashlight on while you take photos. LED brightness on supported devices, an auto-off timer with notification controls and a quick settings tile.
+- [Dotori ID Photo Maker](https://droidactor.github.io/apps/idphoto/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.idphoto), `com.droidactor.idphoto`: Crop a portrait to Korean passport, driver’s license and ID card photo sizes on your device, then save a gallery file or a 4×6 print sheet. No account or photo server.
+- [Dotori Magnifier](https://droidactor.github.io/apps/magnifier/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.magnifier), `com.droidactor.magnifier`: Large-button magnifier with rear LED light, color filters, freeze zoom, on-device text recognition, large-text reader and offline read-aloud. No account or subscription.
+
+## Scanners & OCR
+- [Dotori Business Card Scanner](https://droidactor.github.io/apps/namecard/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.namecard), `com.droidactor.namecard`: Read Korean and English business cards on your device, review each detail, then add the card to Contacts or share a vCard. No card server or account.
+- [Dotori QR & Barcode Scanner](https://droidactor.github.io/apps/qr/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.qr), `com.droidactor.qr`: Scan QR codes and barcodes with the camera, a photo or a shared image. See where a link goes before you open it. You can also create QR codes and barcodes to share.
+- [Dotori Receipt Scanner](https://droidactor.github.io/apps/receipt/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.receipt), `com.droidactor.receipt`: Read Korean and English receipts on your device, review amounts and currencies, and share confirmed records as CSV. No receipt server or account.
+- [Dotori Text Scanner](https://droidactor.github.io/apps/textscanner/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.textscanner), `com.droidactor.textscanner`: Free image to text OCR app. Text in a photo, gallery image or screenshot is recognized on your device; tap just the text blocks you need and copy them in the order you picked. No account, subscription or scan limit.
+
+## Network & System Utilities
+- [Dotori SSH Terminal](https://droidactor.github.io/apps/ssh-scout/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.ssh_scout), `com.droidactor.ssh_scout`: Credentials never leave the device. An Android SSH client that finds hosts first — it sweeps your /24 subnet for the port you pick, then connects.
+- [Dotori WiFi Scanner](https://droidactor.github.io/apps/wifi-scout/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.wifi_scout), `com.droidactor.wifi_scout`: Sweeps the private subnet of your current Wi-Fi and lists every device that answers as IP, kind and note. No location permission, nothing uploaded.
+
+## Everyday Utilities & Privacy
+- [Dotori File Vault](https://droidactor.github.io/apps/vault/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vault), `com.droidactor.vault`: Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.
+- [Dotori LG TV Remote](https://droidactor.github.io/apps/lgtv/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lgtv), `com.droidactor.lgtv`: A phone remote for LG webOS TVs that works over your home Wi-Fi instead of infrared. Trackpad, number pad, volume and channel rockers, and power on by Wake-on-LAN.
+- [Dotori Tally Counter](https://droidactor.github.io/apps/counter/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.counter), `com.droidactor.counter`: Tap anywhere to count. Two fingers add 5 and four add 10, and you can change the amount for each finger count.
+
+## Outdoors, GPS & Fitness
+- [Dotori Compass](https://droidactor.github.io/apps/compass/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.compass), `com.droidactor.compass`: Clean digital compass with True/Magnetic North switch, target bearing lock, magnetic interference check, 2-axis bubble level & inclinometer, live GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed and coordinates.
+- [Dotori GPS Speedometer HUD](https://droidactor.github.io/apps/hud/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.hud), `com.droidactor.hud`: High-contrast GPS speedometer with automotive analog cluster, 64-segment sport arc, oversized digital cockpit and pure-black OLED windshield HUD mirror. Ad-free driving views, no account.
+- [Dotori GPS Tracker](https://droidactor.github.io/apps/gps/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.gps), `com.droidactor.gps`: Trail maps and recipient map choices. Trip step recording is coming in an upcoming update.
+- [Dotori Korea Bike](https://droidactor.github.io/apps/bike/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bike), `com.droidactor.bike`: Ride Korea's 13 national cross-country bike paths with path following, certification centers and facilities, a large-font cycle computer, screen-off recording and personal section progress. No account or subscription.
+- [Dotori Korea Hiking](https://droidactor.github.io/apps/mountain/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.mountain), `com.droidactor.mountain`: Explore 100 Korean mountains and 607 courses. Record hikes, import GPX and view daily steps separately.
+- [Dotori Korea Trails](https://droidactor.github.io/apps/trail/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.trail), `com.droidactor.trail`: Walk Korea's Dullegil and National Forest Trails with 230 official GPX courses, multi-day section union progress, out-and-back single-leg tracking, off-route alerts, verified restroom/info guidance and separate Today vs Course steps. No account or subscription.
+- [Dotori Pedometer](https://droidactor.github.io/apps/pedometer/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.pedometer), `com.droidactor.pedometer`: See today’s steps and seven-day history. Save walks on your phone and view their routes on Google Maps.
+
+## Subway & Transit Maps
+- [Dotori Busan Metro](https://droidactor.github.io/apps/busanmetro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.busanmetro), `com.droidactor.busanmetro`: Explore Busan Lines 1–4, the Donghae Line and Busan–Gimhae Light Rail. Search station names and use the map offline.
+- [Dotori Daegu Metro](https://droidactor.github.io/apps/daegumetro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.daegumetro), `com.droidactor.daegumetro`: Explore Daegu Metro Lines 1–3. Search station names and use the map offline.
+- [Dotori Daejeon Metro](https://droidactor.github.io/apps/daejeonmetro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.daejeonmetro), `com.droidactor.daejeonmetro`: Explore Daejeon Line 1 with offline routes, official departure times and first/last trains.
+- [Dotori Gwangju Metro](https://droidactor.github.io/apps/gwangjumetro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.gwangjumetro), `com.droidactor.gwangjumetro`: Explore Gwangju Metro Line 1. Search station names and use the map offline.
+- [Dotori Korea Metro](https://droidactor.github.io/apps/koreametro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.koreametro), `com.droidactor.koreametro`: Choose the Seoul metropolitan area, Busan, Daegu, Daejeon or Gwangju in Settings. Explore bundled subway maps, find stations and plan routes on your device.
+- [Dotori Seoul Metro](https://droidactor.github.io/apps/seoulmetro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.seoulmetro), `com.droidactor.seoulmetro`: Explore the Seoul metropolitan subway map and find stations in Korean, English, Japanese or Chinese. The map works offline.
+- [Dotori Tokyo Metro](https://droidactor.github.io/apps/tokyometro/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.tokyometro), `com.droidactor.tokyometro`: Explore 13 Tokyo subway lines, search multilingual station names and plan offline diagram routes.
+
+## Converters & Calculators
+- [Dotori Currency Converter](https://droidactor.github.io/apps/currency/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.currency), `com.droidactor.currency`: Convert 30 currencies at once using the European Central Bank's official daily reference rates. Edit any row and the rest follow, your main currency stays pinned, and the stored rates keep working offline.
+- [Dotori Unit Converter](https://droidactor.github.io/apps/unit/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.unit), `com.droidactor.unit`: Choose length, area, volume, weight, temperature, speed, time or data size, then compare units on one screen. Automatic unit selection and Korean traditional measures, with offline conversion from first use.
+
+## Time, Alarms & Calendars
+- [Dotori Alarm Clock](https://droidactor.github.io/apps/alarm/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.alarm), `com.droidactor.alarm`: Tap a 5, 10, 15, 30 or 60-minute quick nap preset. Customize each alarm’s snooze schedule and preview upcoming rings. Timers and a stopwatch are included.
+- [Dotori Date & Lunar Calculator](https://droidactor.github.io/apps/lunar/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lunar), `com.droidactor.lunar`: Convert Korean lunar dates, compare three ages and calculate Korean business days on your phone.
+- [Dotori Lunar Calendar](https://droidactor.github.io/apps/calendar/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.DrCalendar), `com.droidactor.DrCalendar`: Korean lunar calendar with the 24 solar terms, Sambok, Son-free days and Ganji. Register a lunar birthday or ancestral rite once and it lands on the right solar date every year through 2100.
+
+## Language & Learning
+- [Dotori Learn Hangul](https://droidactor.github.io/apps/hangul/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.hangul), `com.droidactor.hangul`: Learn the Korean alphabet from its 1446 design: letter shapes, sounds and real words.
+- [Dotori Learn Korean Numbers](https://droidactor.github.io/apps/hannum/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.hannum), `com.droidactor.hannum`: Understand Korean numbers through meaning, counters, audio and short practice.
+- [Dotori Morse](https://droidactor.github.io/apps/morse/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.morse), `com.droidactor.morse`: Read International, Korean and Japanese Morse from sound, taps or text.
+- [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
+
+## Sideload / Not on Google Play
+- [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
+
+## Contact
+- Developer: droidactor (Dotori Collector)
+- Support & privacy: droidactor@gmail.com
+- Website: https://droidactor.github.io/
