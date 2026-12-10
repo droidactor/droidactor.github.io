@@ -2619,4 +2619,18 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/clock/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/clock/"/>
   </url>
+  <url>
+    <loc>https://droidactor.github.io/apps/calc/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/calc/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/calc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/calc/"/>
+  </url>
+  <url>
+    <loc>https://droidactor.github.io/ko/apps/calc/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/calc/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/calc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/calc/"/>
+  </url>
 </urlset>
