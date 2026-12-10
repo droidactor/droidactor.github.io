@@ -66,8 +66,8 @@
 
 ## Converters & Calculators
 - [Dotori Currency Converter](https://droidactor.github.io/apps/currency/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.currency), `com.droidactor.currency`: Convert 30 currencies at once using the European Central Bank's official daily reference rates. Edit any row and the rest follow, your main currency stays pinned, and the stored rates keep working offline.
-- [Dotori Expression Calculator](https://droidactor.github.io/apps/calc/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.calc), `com.droidactor.calc`: Free-cursor bracket expression calculator with BigDecimal batch calculation, searchable memo history, Android 12+ on-device voice input, and printed single-line photo math scanning.
 - [Dotori Unit Converter](https://droidactor.github.io/apps/unit/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.unit), `com.droidactor.unit`: Choose length, area, volume, weight, temperature, speed, time or data size, then compare units on one screen. Automatic unit selection and Korean traditional measures, with offline conversion from first use.
+- [Dotori Voice Calculator](https://droidactor.github.io/apps/calc/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.calc), `com.droidactor.calc`: On-device voice calculator (Android 12+) with offline TTS voice response, color-coded bracket expression editor, BigDecimal batch calculation, searchable memo history, and printed single-line photo scanning.
 
 ## Time, Alarms & Calendars
 - [Dotori Alarm Clock](https://droidactor.github.io/apps/alarm/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.alarm), `com.droidactor.alarm`: Tap a 5, 10, 15, 30 or 60-minute quick nap preset. Customize each alarm’s snooze schedule and preview upcoming rings. Timers and a stopwatch are included.
