@@ -20,3 +20,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://droidactor.github.io/sitemap.xml
+
+# Daum 웹마스터도구 소유확인 (2026-12-10)
+#DaumWebMasterTool:79ae032bfb1eaf408e3bf823ddb8e41181e6471a76f9fe0e24b5f1ca97104e1b:m1kAuN4/ycfn4VlxFsfN/g==
