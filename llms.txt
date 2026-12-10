@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 45 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 46 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -66,6 +66,7 @@
 
 ## Converters & Calculators
 - [Dotori Currency Converter](https://droidactor.github.io/apps/currency/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.currency), `com.droidactor.currency`: Convert 30 currencies at once using the European Central Bank's official daily reference rates. Edit any row and the rest follow, your main currency stays pinned, and the stored rates keep working offline.
+- [Dotori Expression Calculator](https://droidactor.github.io/apps/calc/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.calc), `com.droidactor.calc`: Free-cursor bracket expression calculator with BigDecimal batch calculation, searchable memo history, Android 12+ on-device voice input, and printed single-line photo math scanning.
 - [Dotori Unit Converter](https://droidactor.github.io/apps/unit/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.unit), `com.droidactor.unit`: Choose length, area, volume, weight, temperature, speed, time or data size, then compare units on one screen. Automatic unit selection and Korean traditional measures, with offline conversion from first use.
 
 ## Time, Alarms & Calendars
@@ -81,7 +82,6 @@
 
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori AOD & Widget Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog, digital and hybrid AOD desk clock, official Android Screen Saver (DreamService), ambient & scheduled night dimming, and native home screen clock widgets. No clock ads, zero dangerous permissions.
-- [Dotori Expression Calculator](https://droidactor.github.io/apps/calc/) (`com.droidactor.calc`): Free-cursor bracket expression calculator with BigDecimal batch calculation, searchable memo history, Android 12+ on-device voice input, and printed single-line photo math scanning.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact
