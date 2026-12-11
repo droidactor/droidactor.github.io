@@ -66,7 +66,7 @@
 
 `apps/roman/index.html` · `ko/apps/roman/index.html`. `apps/lgtv/index.html` 을 골격으로 쓴다.
 
-- **처리방침 전문을 복사하지 않는다.** 요약 + `/#privacy-roman` 링크만 둔다(`README.md` 규약).
+- **처리방침 전문을 복사하지 않는다.** 요약 + `/privacy/#privacy-roman` 링크만 둔다(`README.md` 규약).
 - 사양표의 `Status`/`상태` 행은 출시 전 "준비 중", 출시 후 발행 문구로 바꾼다(8 과 함께).
 - 내용 재료는 코드 저장소의 `apps/roman/play/store-listing/{en-US,ko-KR}.md` 에 이미 있다.
 

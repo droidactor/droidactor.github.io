@@ -119,7 +119,7 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 | `index.html` · `ko/index.html` | 앱 목록 + 지원 연락처. 옛 처리방침 주소(`/#privacy-<key>`)를 `/privacy/` 로 보내는 스크립트와 앱별 `<li id="privacy-<key>">` 를 둔다(아래 "등록하는 URL") |
 | `privacy/index.html` · `ko/privacy/index.html` | **개인정보 처리방침 전문**. 처리방침 앵커의 정본이다(2026-12-11 홈에서 옮김) |
 | `apps/index.html` · `ko/apps/index.html` | 21종 제품 목록 허브. 제품 상세와 7종 매뉴얼로 연결하고, 출시 앱 중 11종은 카드에 스크린샷 2장을 싣는다(각 장이 그 앱의 Play 스토어 링크) |
-| `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 앵커로 링크**한다(중복 금지). 새로 거는 링크는 `/privacy/#privacy-<key>` 이고, 2026-12-11 이전 페이지는 아직 홈 앵커(`/#privacy-<key>`)를 건다 — 홈 스크립트가 옮겨 준다 |
+| `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 앵커로 링크**한다(중복 금지). 링크는 `/privacy/#privacy-<key>`(한국어 페이지는 `/ko/privacy/#privacy-<key>`)다. 옛 홈 앵커(`/#privacy-<key>`)는 2026-12-11 모두 새 주소로 바꿨고, 밖에 남은 옛 링크는 홈 스크립트가 옮겨 준다 |
 | `manual/index.html` · `ko/manual/index.html` | 7종 사용 설명서 목록 허브. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
 | `manual/<앱>/index.html` · `ko/manual/<앱>/index.html` | 7종 앱의 한·영 사용 설명서. 실제 UI 문구·검증 앱 버전·빠른 시작·설정·문제 해결을 담고 해당 제품·기술 글과 상호 링크한다. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
 | `tech-notes/index.html` · `ko/tech-notes/index.html` | 기존 6종(`bt-keyboard`·`bt-ppt`·`bt-mouse`·`wifi-scout`·`ssh-scout`·`lgtv`)과 `receipt`·`namecard`·`idphoto` 의 9종 개발 기술 노트 목록 허브 |

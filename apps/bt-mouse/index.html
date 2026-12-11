@@ -54,7 +54,7 @@
     "name": "droidactor",
     "url": "https://droidactor.github.io/"
   },
-  "privacyPolicy": "https://droidactor.github.io/#privacy-mouse",
+  "privacyPolicy": "https://droidactor.github.io/privacy/#privacy-mouse",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.droidactor.bt_mouse2",
   "installUrl": "https://play.google.com/store/apps/details?id=com.droidactor.bt_mouse2",
   "sameAs": [
@@ -65,6 +65,7 @@
   "dateModified": "2026-12-10"
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to install software on my PC to use Dotori Bluetooth Mouse?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your phone pairs as a standard Bluetooth HID mouse and trackpad, so there is no PC driver, companion server software, receiver or developer-operated server. The PC sees a standard Bluetooth HID mouse."}}, {"@type": "Question", "name": "Is it free, and what ads does it show?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free. Every feature works with no account, subscription or in-app purchase. One adaptive banner is shown at the top of the app, there are no interstitial ads, and no ad is placed over the trackpad, mouse buttons or scroll rails."}}, {"@type": "Question", "name": "What mouse controls does it have?", "acceptedAnswer": {"@type": "Answer", "text": "It has a large trackpad (drag to move, tap to click, double-tap to double-click) and dedicated left, middle and right buttons that support press-and-hold actions such as dragging. Vertical scrolling uses the side rail, horizontal scrolling uses the top rail, and pointer sensitivity can be set to low, normal or high. Horizontal scrolling support varies by the active PC application."}}, {"@type": "Question", "name": "Can I switch between it and Dotori Bluetooth Keyboard without re-pairing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If Dotori Bluetooth Keyboard or Dotori Bluetooth PPT Remote already owns a compatible Bluetooth HID connection, this app reuses that session. You can move between the installed Dotori HID apps without pairing the PC again with a different HID descriptor."}}, {"@type": "Question", "name": "Does it work on every Android phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. It needs Android 9.0 or later and a phone that supports the Bluetooth HID Device profile. Because Bluetooth HID is one-way, the app cannot read the PC pointer position; the first input may only wake a sleeping PC, and power-saving policies on some phones may stop a background connection."}}]}</script>
 </head>
 <body>
 
@@ -96,6 +97,7 @@
         src="../../assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
       <a href="/manual/bt-mouse/">User manual</a>
       <a href="/tech-notes/bt-mouse/">Tech notes</a>
+      <a href="/blog/use-android-phone-as-bluetooth-mouse/">Field note</a>
       <a href="#privacy">Privacy</a>
     </div>
   </div>
@@ -147,6 +149,28 @@
     </div>
   </section>
 
+  <section>
+    <h2>Best for and not for</h2>
+    <ul>
+      <li><strong>Best for:</strong> Controlling a nearby PC's pointer, clicks and vertical or horizontal scrolling from your Android phone when you cannot or do not want to install PC software, over standard Bluetooth HID with no driver, companion server software, account or subscription.</li>
+      <li><strong>Not for:</strong> Precision work or gaming in place of a physical mouse, phones without the Bluetooth HID Device profile or older than Android 9.0, or reading the PC pointer position (Bluetooth HID is one-way).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <h3>Do I need to install software on my PC to use Dotori Bluetooth Mouse?</h3>
+    <p>No. Your phone pairs as a standard Bluetooth HID mouse and trackpad, so there is no PC driver, companion server software, receiver or developer-operated server. The PC sees a standard Bluetooth HID mouse.</p>
+    <h3>Is it free, and what ads does it show?</h3>
+    <p>Yes, it is free. Every feature works with no account, subscription or in-app purchase. One adaptive banner is shown at the top of the app, there are no interstitial ads, and no ad is placed over the trackpad, mouse buttons or scroll rails.</p>
+    <h3>What mouse controls does it have?</h3>
+    <p>It has a large trackpad (drag to move, tap to click, double-tap to double-click) and dedicated left, middle and right buttons that support press-and-hold actions such as dragging. Vertical scrolling uses the side rail, horizontal scrolling uses the top rail, and pointer sensitivity can be set to low, normal or high. Horizontal scrolling support varies by the active PC application.</p>
+    <h3>Can I switch between it and Dotori Bluetooth Keyboard without re-pairing?</h3>
+    <p>Yes. If Dotori Bluetooth Keyboard or Dotori Bluetooth PPT Remote already owns a compatible Bluetooth HID connection, this app reuses that session. You can move between the installed Dotori HID apps without pairing the PC again with a different HID descriptor.</p>
+    <h3>Does it work on every Android phone?</h3>
+    <p>No. It needs Android 9.0 or later and a phone that supports the Bluetooth HID Device profile. Because Bluetooth HID is one-way, the app cannot read the PC pointer position; the first input may only wake a sleeping PC, and power-saving policies on some phones may stop a background connection.</p>
+  </section>
+
   <section id="privacy">
     <h2>Privacy</h2>
     <p>
@@ -154,7 +178,7 @@
       Inputs are not logged or sent to us. The verified host address stays on the phone for reconnection
       and is masked on screen. No location permission, text input or clipboard access is used.
     </p>
-    <p><a href="/#privacy-mouse">Full privacy policy for this app</a></p>
+    <p><a href="/privacy/#privacy-mouse">Full privacy policy for this app</a></p>
   </section>
 
   <section>

@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/make-korean-id-photos-on-android/">
 <link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/make-korean-id-photos-on-android/">
 <link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/make-korean-id-photos-on-android/">
+<link rel="alternate" type="application/rss+xml" title="droidactor 현장 노트" href="https://droidactor.github.io/ko/feed.xml">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="droidactor">
@@ -19,7 +20,7 @@
 <meta property="og:description" content="여권·운전면허증·주민등록증 규격(35×45mm)에 맞춰 폰에서 사진을 자르고, 신분증용은 원본 배경을 유지한 채 413×531 파일이나 4×6 인화 배치로 저장하는 방법, 앱이 대신 확인하지 않는 머리 길이 규정까지 정리했습니다.">
 <meta property="og:image" content="https://droidactor.github.io/blog/make-korean-id-photos-on-android/assets/icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../../../assets/site.css?v=20260817-blog-play-link">
+<link rel="stylesheet" href="../../../../assets/site.css?v=20261029-multilingual-posts">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +33,7 @@
       "mainEntityOfPage": "https://droidactor.github.io/ko/blog/products/make-korean-id-photos-on-android/",
       "image": "https://droidactor.github.io/blog/make-korean-id-photos-on-android/assets/icon.png",
       "datePublished": "2026-09-23",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-11",
       "inLanguage": "ko",
       "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
       "about": {
@@ -62,7 +63,7 @@
   <div class="brand"><a href="/ko/">droid<span>actor</span></a></div>
   <nav class="langs" aria-label="언어">
     <a class="lang-btn" href="/blog/products/make-korean-id-photos-on-android/" hreflang="en" lang="en">EN</a>
-    <a class="lang-btn" href="/ko/blog/products/make-korean-id-photos-on-android/" aria-current="page" hreflang="ko">한국어</a>
+    <a class="lang-btn" href="/ko/blog/products/make-korean-id-photos-on-android/" aria-current="page" hreflang="ko" lang="ko">한국어</a>
   </nav>
 </div></header>
 
@@ -70,10 +71,12 @@
   <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>폰으로 증명사진 규격 맞추기</nav>
   <div class="hero">
     <h1>Android에서 한국 증명사진 규격에 맞춰 사진 자르기</h1>
-    <p class="post-meta"><time datetime="2026-09-23">2026년 9월 23일</time></p>
+    <p class="post-meta"><time datetime="2026-09-23">2026년 9월 23일</time> · 수정 <time datetime="2026-12-11">2026년 12월 11일</time></p>
   </div>
 
   <article class="post-body">
+
+
 
     <div class="note">
       <p><strong>요약.</strong> 용도를 고르고 한 사람의 사진을 촬영하거나 선택한 뒤, 저장할 사진의 위·아래 경계를 직접 정합니다. 앱은 가로세로 비율을 유지하고, 얼굴이 정확히 한 명인지 먼저 확인하며, 용도에 맞는 크기의 JPEG나 4×6인치 인화 배치를 저장합니다. 얼굴 검출은 앱에 포함된 모델로 기기 안에서 하고 사진을 올리지 않습니다. 외교부 여권 사진 규정은 배경 편집을, 운전면허 안내는 편집·합성한 사진을 금지하고, 주민등록증 사진에는 앱이 같은 규칙을 적용하므로 세 신분증 사진은 항상 원본 배경을 유지합니다. 앱은 해상도와 파일 크기를 검사할 뿐, 머리 길이를 측정하거나 접수를 보장하지 않습니다.</p>
@@ -169,7 +172,7 @@
       <li>고른 사진은 임시 파일로 복사해 디코딩한 뒤 임시 파일을 곧바로 지웁니다. 편집 중인 사진은 메모리에만 있고, 작업 파일은 Android 백업과 기기 이전에서 제외합니다. 백그라운드에서 Android가 앱을 종료하면 편집은 처음부터 다시 합니다.</li>
       <li>저장한 사진은 그때부터 갤러리가 관리합니다. 갤러리나 클라우드 사진 서비스가 자체 설정으로 백업할 수 있고, 앱을 삭제해도 지워지지 않습니다. 갤러리에서 지워도 이미 공유한 사본은 회수되지 않습니다.</li>
       <li>다른 사람의 사진을 처리할 때는 그 사람의 동의를 받습니다.</li>
-      <li>사진은 광고 요청에 들어가지 않습니다. 시작 화면에 AdMob 배너와 Google 동의 절차가 있고, 촬영·편집 화면에는 광고가 없습니다. 도움말의 <strong>개인정보 옵션</strong>에서 선택을 다시 열 수 있습니다. ML Kit 진단과 광고의 데이터 처리는 <a href="/ko/#privacy-idphoto">개인정보 처리방침</a>에 따로 적혀 있습니다.</li>
+      <li>사진은 광고 요청에 들어가지 않습니다. 시작 화면에 AdMob 배너와 Google 동의 절차가 있고, 촬영·편집 화면에는 광고가 없습니다. 도움말의 <strong>개인정보 옵션</strong>에서 선택을 다시 열 수 있습니다. ML Kit 진단과 광고의 데이터 처리는 <a href="/ko/privacy/#privacy-idphoto">개인정보 처리방침</a>에 따로 적혀 있습니다.</li>
     </ul>
 
     <h2>v1의 알려진 제약</h2>

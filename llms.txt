@@ -9,7 +9,7 @@
 - [Field Notes / Guides (Korean)](https://droidactor.github.io/ko/blog/): 앱 사용법 및 현장 노트
 - [User Manuals](https://droidactor.github.io/manual/): Detailed manuals for Bluetooth HID, Wi-Fi, SSH and LG TV apps
 - [Technical Notes](https://droidactor.github.io/tech-notes/): Architecture, protocol, and on-device processing notes
-- [Privacy Policy](https://droidactor.github.io/#privacy): Per-app privacy disclosures (`#privacy-<app-key>`)
+- [Privacy Policy](https://droidactor.github.io/privacy/): Per-app privacy disclosures (`#privacy-<app-key>`)
 - [Sitemap](https://droidactor.github.io/sitemap.xml): Full bilingual URL index
 
 ## Audio & Music
