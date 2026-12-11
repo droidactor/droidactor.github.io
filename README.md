@@ -92,6 +92,8 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
                         `res/drawable-nodpi/ic_map_*` 와 같은 파일이고 네이버만 사이트에 따로 받았다
                         Apple은 공식 App Store의 Apple Inc. `915056765` 아이콘을 96px PNG로 저장했다(2026-11-05, iTunes Lookup API)
 /assets/site.css        전 페이지 공용 스타일
+/assets/brand/og-default.png  사이트 대표 공유 그림(1200×630) — 앱 아이콘이 없는 페이지의 og:image
+/favicon.ico  /apple-touch-icon.png  사이트 아이콘 — 루트에 있어야 한다
 /assets/shots/<앱>/<로케일>/  앱 허브·제품 페이지 공용 800px WebP 축소본. 발행 자산이 아니라 파생물이다
 /404.html               없는 주소 → 양 언어 홈으로 안내 (GitHub Pages 가 도메인 전역에 사용)
 /robots.txt  /sitemap.xml  /llms.txt
@@ -619,6 +621,23 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
      `twitter:card` 는 `summary` 로 둔다. 앱 샷은 1:2.17 이라 `summary_large_image` 에 넣으면 잘린다
   6. 제품 JSON-LD(`SoftwareApplication`)의 `screenshot` 배열도 그 페이지가 싣는 샷으로 함께 갱신한다
   7. `sitemap.xml` 의 해당 `<lastmod>` 갱신
+- **공유 그림(`og:image`)은 두 가지뿐이다**(2026-12-11). 앱 아이콘을 쓰는 페이지(제품·앱 글·앱별 매뉴얼)는 그 앱
+  아이콘 + `twitter:card` `summary`(위 5번)이고, 아이콘이 없는 페이지(홈·허브·목록·앱 없는 글·기술 노트·공지,
+  `roman` 매뉴얼)는 사이트 대표 그림 `/assets/brand/og-default.png`(1200×630) +
+  `summary_large_image` 다. 대표 그림의 다섯 줄은 `blogger` 저장소 `to_pages.py` 의 `SITE_OG` 가 정본이고, 손으로
+  쓰는 페이지도 그 줄을 그대로 쓴다 — 새 페이지를 손으로 만들 때 빠뜨리지 않는다. 단 기술 노트(`tech-notes/**`)는
+  head 의 태그를 한 줄에 몰아 쓰므로 같은 다섯 태그를 개행 없이 잇는다(일괄 검색은 태그 하나씩 한다).
+  옛 주소 호환 페이지(`meta refresh`)와 소유 확인 파일에는 넣지 않는다. head 의 공유 줄만 바꾼 경우에는
+  `<lastmod>` 를 올리지 않았다(2026-11-16 브랜드 보정과 같은 판단). 그림은 `blogger` 저장소의
+  `.claude/skills/blog/scripts/make_site_og.py` 가 만든다(아래 줄의 앱 아이콘 목록도 거기 있다).
+  같은 날 제품 페이지 8곳(`roman`·`currency`·`numpad`·`unit` 의 한·영)이 가리키던, 저장소에 없던 아이콘
+  `assets/icons/<키>.png` 를 Mobile 원본으로 채웠다 — `currency`·`unit` 은 `play/store-listing/icon-512.png`,
+  `numpad` 는 같은 폴더의 `icon.png`(512px), `roman` 은 `play/store-listing/drafts/concept-01/icon-512.png`
+  (런처 아이콘과 같은 그림이라 확인했다). `yt-downloader` 만 아직 없는 파일을 가리킨다(위 '남은 일' 항목대로
+  출시 준비 때 처리한다).
+- **favicon 은 루트의 `/favicon.ico`(16·32·48px)와 `/apple-touch-icon.png`(180px)다**(2026-12-11). 브라우저와 iOS 가
+  이 이름을 루트에서 직접 찾으므로 옮기지 않는다. `<link rel="icon">` 은 Google 이 보는 홈 2곳에만 둔다.
+  만드는 곳은 공유 그림과 같은 `make_site_og.py` 다.
 - **축소본을 만들거나 다시 만들 때**는 정본인 `<Mobile-worktree>/../_media/screenshot/<원본폴더>/<로케일>/`에서 뽑는다.
   `magick <src>.png -resize 800x -strip -quality 88 <dst>.webp` (가로 캡처만 `-resize 1200x`).
   허브와 제품 페이지가 이 한 벌을 공유하므로 같은 그림이 두 해상도로 갈리지 않는다. 이 명령의 정본은
@@ -654,7 +673,8 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
      **갈래(`products`·`techs`)는 2026-09-16 에 생겼고 새 글에만 붙인다** — 먼저 발행된 8편은
      `blog/<slug>/` 평면 그대로다. 그 URL 들은 Google·네이버 색인 요청을 마쳤는데 GitHub Pages 는
      `.nojekyll` 이라 301 을 낼 수단이 없어, 옮기면 되돌릴 방법 없이 색인을 잃는다.
-     **앱을 가리키지 않는 글에는 앱 카드·CTA·`og:image` 가 붙지 않는다**(원고에 `app` 이 없을 때)
+     **앱을 가리키지 않는 글에는 앱 카드·CTA·앱 아이콘 `og:image` 가 붙지 않는다**(원고에 `app` 이 없을 때).
+     그 자리에는 사이트 대표 그림이 들어간다(아래 '공유 그림' 항목)
   2. 두 목록 페이지에 `<li>` 추가 — `blog/index.html`, `ko/blog/index.html`
   3. `sitemap.xml` 에 글 URL 2개. **첫 글이라면 주석 처리된 블로그 목록 쌍도 이때 함께 푼다**
   4. 손댄 페이지의 `<lastmod>` 갱신

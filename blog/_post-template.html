@@ -31,7 +31,9 @@
       section. There is no section index page — the one list at /blog/ carries them all.
     - The app card, the closing CTA, og:image and the JSON-LD "about" node appear only
       when the draft names an app. Posts with no app (developer tooling, general notes)
-      drop all four rather than carrying an unrelated app card.
+      drop all four rather than carrying an unrelated app card. In place of the app icon
+      they carry the site share image (/assets/brand/og-default.png, 1200x630) with
+      twitter:card summary_large_image — the exact lines are SITE_OG in to_pages.py.
     - Slugs are English, lowercase, hyphenated, and name the technical question or task
       precisely — find-ls-plc-ip-address, not plc-post-1.
     - The stylesheet uses a RELATIVE path, like every other page in this repo, so the
