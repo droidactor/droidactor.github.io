@@ -46,7 +46,8 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 않은 제품 안내나 공용 목록으로 가는 링크는 실제 영어 페이지로 연결하고, 링크 문구에도 영어임을 표시한다.
 
 ```
-/                       영문 홈 (앱 목록 · 지원 · 개인정보 처리방침 전문)
+/                       영문 홈 (앱 목록 · 지원 · 옛 처리방침 주소 이동)
+/privacy/               개인정보 처리방침 전문 (2026-12-11 홈에서 옮김)     + /ko/privacy/
 /ko/                    국문 홈 (같은 구성, 같은 앵커)
 /apps/                  제품 목록 — 21종 앱                           + /ko/apps/
 /apps/bt-keyboard/      제품 페이지 — Dotori Bluetooth Keyboard      + /ko/apps/bt-keyboard/
@@ -115,9 +116,10 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 
 | 파일 | 역할 |
 |---|---|
-| `index.html` · `ko/index.html` | 앱 목록 + 지원 연락처 + **개인정보 처리방침 전문**. 처리방침 앵커의 정본이다 |
+| `index.html` · `ko/index.html` | 앱 목록 + 지원 연락처. 옛 처리방침 주소(`/#privacy-<key>`)를 `/privacy/` 로 보내는 스크립트와 앱별 `<li id="privacy-<key>">` 를 둔다(아래 "등록하는 URL") |
+| `privacy/index.html` · `ko/privacy/index.html` | **개인정보 처리방침 전문**. 처리방침 앵커의 정본이다(2026-12-11 홈에서 옮김) |
 | `apps/index.html` · `ko/apps/index.html` | 21종 제품 목록 허브. 제품 상세와 7종 매뉴얼로 연결하고, 출시 앱 중 11종은 카드에 스크린샷 2장을 싣는다(각 장이 그 앱의 Play 스토어 링크) |
-| `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 홈 앵커로 링크**한다(중복 금지) |
+| `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 앵커로 링크**한다(중복 금지). 새로 거는 링크는 `/privacy/#privacy-<key>` 이고, 2026-12-11 이전 페이지는 아직 홈 앵커(`/#privacy-<key>`)를 건다 — 홈 스크립트가 옮겨 준다 |
 | `manual/index.html` · `ko/manual/index.html` | 7종 사용 설명서 목록 허브. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
 | `manual/<앱>/index.html` · `ko/manual/<앱>/index.html` | 7종 앱의 한·영 사용 설명서. 실제 UI 문구·검증 앱 버전·빠른 시작·설정·문제 해결을 담고 해당 제품·기술 글과 상호 링크한다. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
 | `tech-notes/index.html` · `ko/tech-notes/index.html` | 기존 6종(`bt-keyboard`·`bt-ppt`·`bt-mouse`·`wifi-scout`·`ssh-scout`·`lgtv`)과 `receipt`·`namecard`·`idphoto` 의 9종 개발 기술 노트 목록 허브 |
@@ -141,16 +143,25 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 | 용도 | URL |
 |---|---|
 | 개발자 웹사이트 | `https://droidactor.github.io/` |
-| 개인정보 처리방침 (영문) | `https://droidactor.github.io/#privacy` |
-| 개인정보 처리방침 (국문) | `https://droidactor.github.io/ko/#privacy` |
-| 앱별 처리방침 | `#privacy-<app key>` — `keyboard` · `ppt` · `mouse` · `numpad` · `wifi` · `ssh` · `ytdl` · `lgtv` · `roman` · `currency` · `gas` · `apartment` · `calendar` · `unitconverter` · `unit` · `receipt` · `namecard` · `idphoto` · `hangul` · `morse` · `hannum` · `seoulmetro` · `busanmetro` · `daegumetro` · `gwangjumetro` · `tokyometro` · `gps` · `koreametro` · `alarm` · `pedometer` · `lunar` · `mountain` · `tuner` · `musicalnote` · `bike` · `magnifier` · `trail` · `noise` · `textscanner` · `sheetplayer` · `hud` · `compass` · `clock` · `calc` (`apps.tsv` 등재 앱은 그 key 와 같다. 등재되지 않은 `gas`·`apartment`·`calendar`·`unitconverter` 는 이 표가 정본. 구 앱 `com.app.unitconverter` 는 `#privacy-unitconverter`, 새 앱 `com.droidactor.unit` 은 `#privacy-unit`) |
+| 개인정보 처리방침 (영문) | `https://droidactor.github.io/privacy/` |
+| 개인정보 처리방침 (국문) | `https://droidactor.github.io/ko/privacy/` |
+| 데이터 삭제 안내 | `https://droidactor.github.io/privacy/#data-deletion` (국문 `/ko/privacy/#data-deletion`. 옛 `/#data-deletion`·`/ko/#data-deletion` 은 홈 스크립트가 옮긴다) |
+| 앱별 처리방침 | `/privacy/#privacy-<app key>` (국문 `/ko/privacy/#privacy-<app key>`) — `keyboard` · `ppt` · `mouse` · `numpad` · `wifi` · `ssh` · `ytdl` · `lgtv` · `roman` · `currency` · `gas` · `apartment` · `calendar` · `unitconverter` · `unit` · `receipt` · `namecard` · `idphoto` · `hangul` · `morse` · `hannum` · `seoulmetro` · `busanmetro` · `daegumetro` · `gwangjumetro` · `tokyometro` · `gps` · `koreametro` · `alarm` · `pedometer` · `lunar` · `mountain` · `tuner` · `musicalnote` · `bike` · `magnifier` · `trail` · `noise` · `textscanner` · `sheetplayer` · `hud` · `compass` · `clock` · `calc` (`apps.tsv` 등재 앱은 그 key 와 같다. 등재되지 않은 `gas`·`apartment`·`calendar`·`unitconverter` 는 이 표가 정본. 구 앱 `com.app.unitconverter` 는 `#privacy-unitconverter`, 새 앱 `com.droidactor.unit` 은 `#privacy-unit`) |
 | app-ads.txt 검증 | `https://droidactor.github.io/app-ads.txt` |
 
-**`#privacy-*` 앵커는 이름을 바꾸지도, 앵커를 지우지도 않는다.** 스토어 리스팅에 이미 등록된 주소다 —
+**`#privacy-*` 앵커와 `#data-deletion` 은 이름을 바꾸지도, 앵커를 지우지도 않는다(`/privacy/` 두 페이지와 홈 모두).** 스토어 리스팅에 이미 등록된 주소다 —
 구 앱 항목이라도 지우려면 그 앱의 Play Console 처리방침 URL 을 **먼저** 총칙으로 옮겨야 하고, 게시 중인
-앱이면 그 작업이 앵커 삭제보다 크다(2026-09-15 에 구 앱 4종으로 시도했다가 되돌렸다). 국문 처리방침이 필요하면
-같은 앵커를 `/ko/` 아래에서 쓴다(`/ko/#privacy-keyboard`). Play Console 은 스토어 등록정보 언어별로
-처리방침 URL 을 따로 넣을 수 있다.
+앱이면 그 작업이 앵커 삭제보다 크다(2026-09-15 에 구 앱 4종으로 시도했다가 되돌렸다). Play Console 의
+처리방침 URL 은 앱마다 하나다(App content). 국문 주소로 등록한 앱은 `numpad`·`roman`·`unit` 이다.
+
+**옛 주소 `/#privacy-<key>`·`/ko/#privacy-<key>`·`/#data-deletion`**: 2026-12-11 까지의 주소다. 설치된 앱 코드와
+일부 스토어 설명문·Mobile 문서가 아직 이 주소를 연다. 홈 `<head>` 의 스크립트가 같은 앵커의 `/privacy/`(`/ko/privacy/`)로
+보내고, 홈 7절의 `<li id="privacy-<key>">` 가 JS 없는 방문자에게 링크를 보인다 — **스크립트와 id 를 지우지 않는다**
+(홈 사본을 걷어낼 때도 `id="data-deletion"` 은 링크와 함께 남긴다). 새 앱은 `/privacy/` 두
+페이지에 항목을 쓰고 홈 7절 목록에 `<li>` 를 더한다(`play.sh` 게이트가 아직 홈의 `id="privacy-<key>"` 를 본다).
+Play 주소를 옮기지 못한 `daejeonmetro`·`koreametro`·`clock`·`unitconverter` 때문에 홈에는 JS 없는 클라이언트를 위한
+사본(처리방침 머리·요약, 1~6·8절, 그 네 앱의 앱별 사항)이 남아 있다. JS 를 쓰는 방문자는 이 네 앱의 옛 주소로 와도
+`/privacy/` 로 옮겨진다. 사본이 있는 동안은 `/privacy/` 와 함께 고친다(진행: Mobile `todo/privacy-split.md`).
 
 크롤러의 출발점은 **스토어 앱 페이지의 "개발자 웹사이트" 필드**다. 그 칸이 비어 있으면 파일이 정상이어도
 검증되지 않는다.
@@ -384,9 +395,11 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
       8-06 이력만 잃었다. **재제출·삭제재제출은 이것으로 두 번 반증됐다. 다시 시도하지 않는다.**
       같은 날 라이브 테스트도 다시 돌렸는데 8-08 과 동일하게 통과했다(`오전 7:11`,
       "URL을 Google에 등록할 수 있음") — 서버·파일은 여전히 결백하고 문제는 예약 크롤 미도달뿐이다.
-- [ ] **한국 스토어 등록정보의 개인정보 처리방침 URL 을 `/ko/#privacy-<key>` 로 교체.**
+- [x] **한국 스토어 등록정보의 개인정보 처리방침 URL 을 `/ko/#privacy-<key>` 로 교체 — 해당 없음, 전제 오류 (2026-12-11 확인).**
       언어를 자동 전환하던 JS 를 없애고 `/` 를 영문 고정으로 바꿨으므로, 지금 등록된 `/#privacy-*` 는
-      한국 사용자에게 영문 처리방침만 보여준다. 앱을 심사에 넣기 전에 처리한다.
+      한국 사용자에게 영문 처리방침만 보여준다는 항목이었다. Play Console 의 처리방침 URL 은 앱마다 하나(App content)라
+      언어별로 나눌 수 없다. 2026-12-11 처리방침을 `/privacy/` 로 옮기며 47개 앱의 주소를 기존 언어대로 새 주소로
+      바꿨고, 나머지는 Mobile `todo/privacy-split.md` 에서 이어 간다.
 - [x] **`badge soon` → 스토어 배지 교체 완료 (2026-08-14).** `bt-ppt` · `bt-mouse` · `ssh-scout` 가
       프로덕션에 올라 6종(`bt-keyboard` `bt-ppt` `bt-mouse` `wifi-scout` `ssh-scout` `lgtv`)이 모두
       출시 상태가 됐다. 교체 전에 6종의 `play.google.com/store/apps/details?id=…` 가 **로그아웃
@@ -537,10 +550,11 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
   갈라진 적이 있다(`a5a0b16`). `blogger` 저장소의 `pages.sh` 는 두 파일을 함께 쓰고, 이미 다르면 멈춘다.
 - **앱을 추가하면** 다음을 한 묶음으로 처리한다. 하나라도 빠지면 링크가 깨지거나 색인에서 누락된다.
   1. 홈 카드 2개 — `index.html`, `ko/index.html` 의 `<article class="card">`
-  2. 처리방침 앱별 항목 2개 — 같은 두 파일의 `<div class="policy" id="privacy-…">`
+  2. 처리방침 앱별 항목 2개 — `privacy/index.html`, `ko/privacy/index.html` 의 `<div class="policy" id="privacy-…">`.
+     홈 두 파일 7절의 `<ul class="privacy-moved">` 에도 `<li id="privacy-…">` 를 하나씩 더한다
   3. 제품 페이지 2개 — `apps/<앱>/index.html`, `ko/apps/<앱>/index.html`
   4. `sitemap.xml` 에 URL 2개 (hreflang 3줄씩)
-  5. 새 권한이 생기면 처리방침 §4 권한 표에 행 추가 (두 언어 모두). 기존 권한을 쓰는 앱이라도
+  5. 새 권한이 생기면 처리방침(`/privacy/` 두 페이지, 홈 사본이 남아 있으면 그것도) §4 권한 표에 행 추가 (두 언어 모두). 기존 권한을 쓰는 앱이라도
      그 행의 "해당 앱" 칸에 이름을 더한다
   6. JSON-LD `ItemList` 에 `ListItem` 4개 — 홈 `index.html` · `ko/index.html` 과 허브 `apps/index.html` ·
      `ko/apps/index.html`. position 은 카드 순서이고, 허브는 `numberOfItems` 도 올린다
@@ -685,7 +699,7 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
   홈 2 + 허브 8 + 제품 14 + 매뉴얼 12 + 기술 노트 12 + 블로그 글 16 + `404.html`. 홈만 고치면 나머지 페이지에서 그 섹션에 닿을 길이 없고,
   크롤러도 홈 한 곳에서만 링크를 본다. 블로그를 붙일 때 실제로 여기서 한 번 빠뜨렸다.
 - **개인정보 처리방침을 고치면** 섹션 머리의 "최종 갱신 / Effective date" 날짜를 함께 고친다. **두 언어 모두다.**
-- **제품 페이지에 처리방침 전문을 복사하지 않는다.** 요약 + 홈 앵커 링크만 둔다. 두 벌이 되면 반드시 어긋난다.
+- **제품 페이지에 처리방침 전문을 복사하지 않는다.** 요약 + 처리방침 앵커 링크만 둔다(새 링크는 `/privacy/#privacy-<key>`). 두 벌이 되면 반드시 어긋난다.
 - 권한 설명은 추측하지 않고 각 앱의 `AndroidManifest.xml` 을 근거로 쓴다. 위치 권한 없음,
   `NEARBY_WIFI_DEVICES` 의 `neverForLocation` 처럼 심사에서 문제되는 항목은 매니페스트가 근거다.
 - 앱 목록·패키지명·출시 상태·버전·minSdk 의 정본은 이 리포가 아니라 `MyApps/Mobile/master/apps.tsv` 다.

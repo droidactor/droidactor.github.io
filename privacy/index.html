@@ -4,9 +4,17 @@
   /ko/privacy/ and carries the same anchors.
 
   Moved here from the home page (/#privacy) on 2026-12-11; the policy text was not changed.
+  This page is now the source of the policy: edit the policy here (and in /ko/privacy/).
   Per-app sections keep their anchors, so a per-app policy URL is
   https://droidactor.github.io/privacy/#privacy-<app key>.
-  Do not rename the #privacy-* anchors — they are registered on the store listings.
+  Do not rename or remove the #privacy-* anchors or #data-deletion — they are registered on the store
+  listings and are where the home page's redirect lands.
+
+  The home page still holds, for clients without JS, a copy of the policy header and summary, sections 1-6
+  and 8, and the notes for daejeonmetro, koreametro, clock, unitconverter, whose Play listings have not moved here yet.
+  While that copy exists, change it together with this page. The home keeps an <li id="privacy-<app key>">
+  for every other app and a script that sends /#privacy-<app key> and /#data-deletion to the same anchor
+  here (installed apps open the old URLs).
 -->
 <html lang="en">
 <head>
