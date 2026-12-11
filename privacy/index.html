@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<!--
+  droidactor.github.io — English privacy policy for every app. The Korean twin lives at
+  /ko/privacy/ and carries the same anchors.
+
+  Moved here from the home page (/#privacy) on 2026-12-11; the policy text was not changed.
+  Per-app sections keep their anchors, so a per-app policy URL is
+  https://droidactor.github.io/privacy/#privacy-<app key>.
+  Do not rename the #privacy-* anchors — they are registered on the store listings.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — droidactor</title>
+<meta name="description" content="Privacy policy for every Android app by droidactor, with a separate section for each app.">
+<link rel="canonical" href="https://droidactor.github.io/privacy/">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://droidactor.github.io/privacy/">
+<link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/privacy/">
+<meta name="color-scheme" content="dark light">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><a href="/">droid<span>actor</span></a></div>
+    <nav class="langs" aria-label="Language">
+      <a class="lang-btn" href="/privacy/" aria-current="page" hreflang="en">EN</a>
+      <a class="lang-btn" href="/ko/privacy/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ==================== PRIVACY ==================== -->
+  <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="lead">
+      Effective date: 10 December 2026 · Developer: droidactor (individual developer) ·
+      Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> ·
+      Applies to every app listed in section 7 below.
+      <br><a href="/ko/privacy/" hreflang="ko" lang="ko">한국어 개인정보 처리방침</a>
+    </p>
+
+    <div class="note">
+      <p>
+        <strong>The short version.</strong> These apps have no accounts and no backend of
+        ours. App content stays on your device or is exchanged only with the device, host or source you choose
+        (sections 2 and 7); it is not sent to a developer-operated server or included in advertising requests. Google SDKs separately process advertising and, for Receipt Scanner, Business Card Scanner, ID Photo Maker, Learn Hangul and Magnifier, ML Kit
+        diagnostic data as described in sections 3 and 7. Uninstalling removes local app storage;
+        calendar entries, shared exports and backup copies have separate lifecycles in sections 6 and 7.
+      </p>
+    </div>
+
+    <h3>1. What we collect</h3>
+    <p>
+      We operate no app account, analytics backend, crash-reporting service or server that receives app content.
+      This does not describe all third-party SDK processing: Google Mobile Ads handles advertising data,
+      and Receipt Scanner, Business Card Scanner, ID Photo Maker, Learn Hangul and Magnifier use ML Kit diagnostics. See sections 3 and 7 for those separate data flows.
+    </p>
+
+    <h3>2. Data processed on your device</h3>
+    <p>
+      These apps work with technical identifiers by nature — a scan finds IP addresses, an
+      HID remote pairs with a Bluetooth host — and they also hold what you type into them. All of it
+      is used on the device to make the feature work, is never sent to a server of ours, and is never
+      passed to the advertising SDK. Calendar entries may sync through the calendar you choose.
+      For <span class="dotori">Dotori</span> Unit Converter, Android backup or device transfer may also include stored app
+      data, as described in section 7. Receipt Scanner and Business Card Scanner settings may also be included in Android backup, but their receipt or card databases and images are excluded. <span class="dotori">Dotori</span> Learn Hangul settings and quiz scores may also be included in Android backup or device transfer. ID Photo Maker does not allow Android backup, and its working photos are also excluded from device transfer:
+    </p>
+    <ul>
+      <li>Network identifiers found by scanning — IP addresses, hostnames, open ports, device kind</li>
+      <li>Bluetooth addresses of hosts you paired with, kept so the app can reconnect. They
+        are deliberately masked in the UI, logs and diagnostic exports.</li>
+      <li>SSH credentials and TOFU host keys (<span class="dotori">Dotori</span> SSH Terminal), held in Android's protected
+        app storage</li>
+      <li>Lunar anniversaries you add in <span class="dotori">Dotori</span> Lunar Calendar — written to the
+        device calendar you pick. Uninstalling the app does not remove these calendar entries,
+        so delete them in your calendar app if you no longer want them.</li>
+      <li>Receipt Scanner records and images, kept locally; confirmed summaries are shared as CSV only when you choose to share</li>
+      <li>Business Card Scanner records and card images — another person's contact details, kept locally; a saved card goes to your contacts app or is shared as a vCard only when you choose</li>
+      <li>ID Photo Maker working photos — a person's face; a photo you take or choose is copied to temporary app storage only until it is decoded, then held in memory only while you edit; a new JPEG is written to your gallery only when you save, and shared only when you choose</li>
+      <li>Learn Hangul reading photos — a photo you take or choose for Read Korean for me is copied to temporary app storage, excluded from backup, only while it is being read, and deleted when you leave the reading screen</li>
+      <li>Magnifier frozen frames — kept in memory only unless you tap Save (Pictures/DotoriMagnifier) or Share (temporary cache file); text recognition and offline voice playback stay on the device</li>
+      <li>Your own settings and preferences</li>
+    </ul>
+    <p>The apps have no developer-operated backend, so the developer never receives device serial numbers or device IDs. SDK identifier handling is described in sections 3 and 7.</p>
+
+    <h3>3. Advertising and consent</h3>
+    <p>
+      The apps that carry ads show them through
+      <strong>Google AdMob</strong> (the Google Mobile Ads SDK). <span class="dotori">Dotori</span> YouTube
+      Downloader carries no ads. Per Google's own data disclosure, that SDK may automatically collect the following
+      and share it with Google and advertising providers — for ad delivery, measurement and analytics, and
+      fraud prevention:
+    </p>
+    <ul>
+      <li>IP addresses, which can be used to estimate general location</li>
+      <li>App and ad interactions such as app launches, taps and ad views</li>
+      <li>Diagnostic information about app and SDK performance</li>
+      <li>Device or account identifiers such as the Android advertising ID and app set ID</li>
+    </ul>
+    <p>
+      Data the ad SDK sends is encrypted in transit. Whether ads are personalised — and the
+      actual scope of processing — depends on your consent, your region, your Android ad settings and the
+      AdMob configuration. That processing is governed by Google's own policies, linked at the end of this
+      section.
+    </p>
+    <p>
+      Two rules we hold ourselves to. First, <strong>the ad SDK is initialised only when
+      Google's User Messaging Platform permits ad requests</strong> after the applicable privacy
+      flow. A consent form is shown when required. Second, the technical identifiers in section 2 are never handed to the
+      ad SDK; nothing about the network you scanned or the host you paired with reaches an advertiser.
+    </p>
+    <p>
+      In apps including Bluetooth Keyboard, PPT Remote, Bluetooth Mouse, Bluetooth Numpad, WiFi Scanner,
+      SSH Terminal, LG TV Remote, Unit Converter, Receipt Scanner, Business Card Scanner, ID Photo Maker and <span class="dotori">Dotori</span> Learn Hangul, a banner slot that cannot request or fill a paid ad may instead
+      show a first-party card labelled <strong>Promo</strong> for one of our other apps. This card
+      does not use the Mobile Ads SDK and does not collect or send app, network or device data. The list of
+      apps for this card and their icons are built into the app; to include apps released later, the app may
+      download a signed static list and icon files from <code>droidactor.github.io</code> (GitHub Pages) over
+      HTTPS at most once a week. This request does not include app content, settings, accounts, or device
+      identifiers; the downloaded list and icons are kept only in the app's private storage on your device
+      (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard
+      access metadata such as IP addresses for security purposes. A tap
+      first opens an in-app description; the official product page on
+      <code>droidactor.github.io</code> is handed to your default external browser only if you choose
+      <strong>Learn more</strong>. A first-party card is never placed over a loaded paid ad.
+    </p>
+    <p>
+      <strong>Operational notices.</strong> When you open an app (other than <span class="dotori">Dotori</span> YouTube Downloader) or manually refresh notices in Settings, the app may fetch a signed static JSON file from <code>droidactor.github.io</code> (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers; read/display records and cache are kept only in the app's private storage on your device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.
+    </p>
+    <p>
+      You can reopen the privacy options and change or withdraw consent at any time from
+      each app's Settings screen.
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    </ul>
+
+    <h3>4. Permissions, and why each one exists</h3>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Apps</th>
+            <th>Why</th>
+          </tr>
+        </thead>
+        <tbody>
+<tr><td><code>ACCESS_COARSE_LOCATION</code><br><code>ACCESS_FINE_LOCATION</code></td><td><a href="#privacy-tokyometro"><span class="dotori">Dotori</span> Tokyo Metro</a></td><td>Optional foreground nearest-station lookup, performed on the device. Tokyo Metro and Toei stations with known coordinates are covered. No background location.</td></tr>
+<tr><td><code>ACCESS_COARSE_LOCATION</code><br><code>ACCESS_FINE_LOCATION</code></td><td><a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a></td><td>Optional foreground nearby-station lookup within the selected region, performed on the device. No background location or automatic region selection.</td></tr>
+
+          <tr>
+            <td><code>BLUETOOTH_CONNECT</code><br><code>BLUETOOTH_ADVERTISE</code></td>
+            <td><span class="dotori">Dotori</span> Bluetooth Keyboard<br><span class="dotori">Dotori</span> Bluetooth PPT Remote<br><span class="dotori">Dotori</span> Bluetooth Mouse<br><a href="#privacy-numpad"><span class="dotori">Dotori</span> Bluetooth Numpad</a><br><a href="#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a><br><a href="#privacy-macropad"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></td>
+            <td>To appear as a HID keyboard/mouse to a nearby host and send your key and
+              pointer input to it. Required by Android for any Bluetooth pairing.</td>
+          </tr>
+          <tr>
+            <td><code>BLUETOOTH</code><br><code>BLUETOOTH_ADMIN</code></td>
+            <td><a href="#privacy-numpad"><span class="dotori">Dotori</span> Bluetooth Numpad</a><br><a href="#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a><br><a href="#privacy-macropad"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></td>
+            <td>Legacy Bluetooth permissions for connecting to a host over Bluetooth HID on Android 11 and earlier.</td>
+          </tr>
+          <tr>
+            <td><code>NEARBY_WIFI_DEVICES</code><br><span class="badge">neverForLocation</span></td>
+            <td><span class="dotori">Dotori</span> WiFi Scanner<br><span class="dotori">Dotori</span> SSH Terminal</td>
+            <td>To read the subnet of the Wi-Fi you are connected to, which is what the scan
+              range is derived from. The <code>neverForLocation</code> flag is declared, so Android
+              enforces that this is not used to derive your location — and these apps request no location
+              permission at all.</td>
+          </tr>
+          <tr>
+            <td><code>CHANGE_WIFI_MULTICAST_STATE</code></td>
+            <td><span class="dotori">Dotori</span> LG TV Remote</td>
+            <td>To hold a multicast lock while the app looks for your TV. Without it Wi-Fi power
+              saving discards the SSDP discovery replies before the app sees them. It grants no access
+              to your location and none to any network you are not already on.</td>
+          </tr>
+          <tr><td><code>RECORD_AUDIO</code></td><td><a href="#privacy-keyboard"><span class="dotori">Dotori</span> Bluetooth Keyboard</a> · <a href="#privacy-morse"><span class="dotori">Dotori</span> Morse</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a></td><td>Requests microphone access when you enable voice input. Speech is recognized on the device; audio is not sent to a server or the connected host. Morse processes steady tones locally without recording or uploading audio. Tuner &amp; Metronome uses the microphone only while its Tuner tab is on screen and analyzes pitch in memory on the phone; sound is not recorded, saved or sent. Music Notes saves user-started recordings as private WAV files and processes them on the device. Voice Calculator requests the microphone only when you start Android 12+ on-device voice input and does not send audio to a developer server.</td></tr>
+          <tr>
+            <td><code>CAMERA</code></td>
+            <td><a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> · <a href="#privacy-qr"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a> · <a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a></td>
+            <td>ID Photo Maker requests it only when you choose to take a photo; the captured photo is processed on the device and is not sent to a server. QR &amp; Barcode Scanner requests it to scan and reads codes from the camera preview on the device; camera frames are not stored or sent. Flashlight Camera requests it only when you open its photo screen; photos are saved on the phone and are not sent anywhere. Magnifier uses it for the live magnifier preview, freezing a frame and on-device text recognition; frozen frames stay in memory unless you tap Save or Share. Text Scanner uses it only for taking photos; photos stay in memory, are never saved to the gallery or a file, and gallery or shared images can be read without it. Voice Calculator requests it only when you open printed-formula photo scanning; photos are processed in memory and not saved to your gallery, and gallery selection works without it.</td>
+          </tr>
+          <tr>
+            <td><code>WRITE_EXTERNAL_STORAGE</code><br>(Android 9 and earlier)</td>
+            <td><a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a></td>
+            <td>To save the photos you take to the phone&#x27;s Pictures folder on Android 9 and earlier. Android 10 and later need no storage permission for this, and the app does not read other photos.</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
+            <td>All, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a>. These apps get these declarations through the advertising library. · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-lunar"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-sheetplayer"><span class="dotori">Dotori</span> Sheet Music Scanner</a> · <a href="#privacy-hud"><span class="dotori">Dotori</span> GPS Speedometer HUD</a> · <a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a> · <a href="#privacy-clock"><span class="dotori">Dotori</span> AOD &amp; Widget Clock</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a></td>
+            <td>To reach the devices or sources you asked for, fetch ads, check for Google Play app updates, and fetch signed operational notices and the list of our apps for Promo cards from droidactor.github.io. The HID
+              remotes send your input over Bluetooth, not over the internet. <a href="#privacy-currency"><span class="dotori">Dotori</span> Currency
+              Converter</a> fetches the daily exchange-rate table, and the amounts you type are not
+              part of that request. Receipt Scanner also uses ML Kit diagnostics; scanner setup and cloud photo providers may need a connection, while recognition stays on the device. Business Card Scanner works the same way and also downloads optional entity-recognition models from Google over Wi-Fi only; card contents are not part of that download. ID Photo Maker also uses ML Kit diagnostics; its face-detection and background models are bundled in the app, so photos are processed on the device without downloading a model. Learn Hangul also uses ML Kit diagnostics; its Korean text recognition model is bundled, and the Korean handwriting model (about 25 MB) is downloaded from Google only when you choose to, on any network; handwriting and photos are not part of that download. Magnifier also uses ML Kit diagnostics with a bundled Korean and Latin text recognition model, so recognition runs on the device without downloading a model or uploading images. Text Scanner works the same way: ML Kit diagnostics with a bundled Korean and Latin text recognition model, and photos and recognized text are not uploaded.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_WIFI_STATE</code></td>
+            <td><span class="dotori">Dotori</span> WiFi Scanner<br><span class="dotori">Dotori</span> SSH Terminal<br><span class="dotori">Dotori</span> LG TV Remote</td>
+            <td>To read the state of the Wi-Fi you are already connected to. The ad SDK does not
+              add this permission.</td>
+          </tr>
+          <tr>
+            <td><code>FOREGROUND_SERVICE</code></td>
+            <td>All ad-supported apps, plus YouTube Downloader</td>
+            <td>Used to keep a HID session, alarm, download or flashlight running while you use another app or the screen is off. Ad-supported apps also merge this declaration through the advertising SDK’s WorkManager dependency; the declaration alone does not mean that a service runs continuously.</td>
+          </tr>
+          <tr>
+            <td><code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code></td>
+            <td><a href="#privacy-numpad"><span class="dotori">Dotori</span> Bluetooth Numpad</a><br><a href="#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a><br><a href="#privacy-macropad"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></td>
+            <td>Declares the foreground service type used to maintain a HID session with a connected host.</td>
+          </tr>
+          <tr>
+            <td><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+            <td><a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a></td>
+            <td>Declares the foreground service that keeps the camera LED flashlight on while the screen is off and turns it off when your auto-off timer ends.</td>
+          </tr>
+          <tr>
+            <td><code>USE_EXACT_ALARM</code><br><code>SCHEDULE_EXACT_ALARM</code><br><code>USE_FULL_SCREEN_INTENT</code><br><code>FOREGROUND_SERVICE_SYSTEM_EXEMPTED</code><br><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td><a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a></td>
+            <td>To schedule exact alarm triggers, show the full-screen ringing interface over the lock screen, run the active ringing foreground service when an alarm fires, and restore enabled alarms after a device reboot or app update.</td>
+          </tr>
+          <tr>
+            <td><code>ACTIVITY_RECOGNITION</code></td>
+            <td><a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a></td>
+            <td>To record and read your step count through the on-device Recording API in Google Play services. Where Android requires it, the app asks for physical activity access; you can revoke it in Android Settings. Step history stays on your device.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code><br><code>FOREGROUND_SERVICE_LOCATION</code><br><code>FOREGROUND_SERVICE_HEALTH</code><br><code>POST_NOTIFICATIONS</code></td>
+            <td><a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a></td>
+            <td>To record the route and steps of a walk you start, with a notification and pause, resume and stop controls while the screen is off. Daily step totals do not require location.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code><br><code>FOREGROUND_SERVICE_LOCATION</code><br><code>POST_NOTIFICATIONS</code><br><code>VIBRATE</code></td>
+            <td><a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a></td>
+            <td>To record a ride you start, including while the screen is off, with a notification offering pause, resume and finish; to follow a selected path for off-route and certification-center approach alerts; and to show your coordinates on the Current Location · 119 screen while it is open. No background location or physical activity permission. <code>VIBRATE</code> is a normal permission that exposes no vibration or input history; alert sound and vibration follow your Android notification settings.</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td><span class="dotori">Dotori</span> Bluetooth Keyboard<br><span class="dotori">Dotori</span> Bluetooth PPT Remote<br><span class="dotori">Dotori</span> Bluetooth Mouse<br><a href="#privacy-numpad"><span class="dotori">Dotori</span> Bluetooth Numpad</a><br><span class="dotori">Dotori</span> YouTube Downloader · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a><br><a href="#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a><br><a href="#privacy-macropad"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a><br><a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a></td>
+            <td>To show the notification that accompanies a running HID session, active or snoozed alarm, download, or a lit flashlight and its timer. Only
+              the apps listed declare it, and we send no promotional notifications.</td>
+          </tr>
+          <tr>
+            <td><code>VIBRATE</code></td>
+            <td><span class="dotori">Dotori</span> Bluetooth Keyboard<br><span class="dotori">Dotori</span> LG TV Remote<br><a href="#privacy-roman"><span class="dotori">Dotori</span> Roman Numerals</a><br><a href="#privacy-currency"><span class="dotori">Dotori</span> Currency Converter</a><br><a href="#privacy-unit"><span class="dotori">Dotori</span> Unit Converter</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-counter"><span class="dotori">Dotori</span> Tally Counter</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a></td>
+            <td>To provide the short key-press vibration when you enable haptic feedback, vibration while an alarm rings, the vibration for each count in Tally Counter, or the vibration beat you choose in Tuner &amp; Metronome. This
+              normal permission does not expose vibration or input history.</td>
+          </tr>
+          <tr>
+            <td><code>com.droidactor.hid.session.permission.RELEASE</code><br><span class="badge">signature</span></td>
+            <td><span class="dotori">Dotori</span> Bluetooth Keyboard<br><span class="dotori">Dotori</span> Bluetooth PPT Remote<br><span class="dotori">Dotori</span> Bluetooth Mouse<br><a href="#privacy-numpad"><span class="dotori">Dotori</span> Bluetooth Numpad</a><br><a href="#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a><br><a href="#privacy-macropad"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></td>
+            <td>To let <span class="dotori">Dotori</span> HID apps signed with the same certificate query connection status and
+              release or share a session. With a shared connection, requests to send keys you press are
+              passed to the app that owns the connection. Android grants this permission only to apps
+              with the same signature; it does not let them intercept input in other apps.</td>
+          </tr>
+          <tr>
+            <td><code>READ_CALENDAR</code><br><code>WRITE_CALENDAR</code></td>
+            <td><span class="dotori">Dotori</span> Lunar Calendar</td>
+            <td>To show the events already on the device alongside the dates in the calendar view,
+              and to save the lunar anniversaries you add into the device calendar you pick. What it
+              reads is used for that display only, and neither what it reads nor what it writes is
+              sent to any server of ours.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code><br><code>VIBRATE</code></td>
+            <td><a href="#privacy-hud"><span class="dotori">Dotori</span> GPS Speedometer HUD</a></td>
+            <td>Foreground-only GPS speed, heading, altitude and in-memory session trip calculation while the app is visible, plus optional vibration for user-defined speed alerts. No background location or foreground service. <code>VIBRATE</code> is a normal permission that exposes no history.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td>
+            <td><a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a></td>
+            <td>Optional foreground-only access while the app is open on screen for local magnetic declination (True North), GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed, and current coordinates. No background location or foreground service; the Magnetic North compass and bubble level work without it.</td>
+          </tr>
+          <tr>
+            <td><code>AD_ID</code></td>
+            <td>Every ad-supported app, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a> (not <span class="dotori">Dotori</span> YouTube Downloader, <span class="dotori">Dotori</span> Sheet Music Scanner 1.0.0, <span class="dotori">Dotori</span> GPS Speedometer HUD 1.0.0, or <span class="dotori">Dotori</span> Compass 1.0.0) · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a></td>
+            <td>Ad delivery and measurement by the Google Mobile Ads SDK
+              (<code>com.google.android.gms.permission.AD_ID</code>). The SDK declares this itself through
+              manifest merging, so it is present in the installed app even where an app's own manifest does
+              not list it. You can reset or delete the advertising ID in Android Settings.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td>
+            <td>All ad-supported apps (not YouTube Downloader, Dotori Sheet Music Scanner 1.0.0, Dotori GPS Speedometer HUD 1.0.0, or Dotori Compass 1.0.0)</td>
+            <td>Advertising-related declarations merged from Google Mobile Ads. They do not give the developer access to app content.</td>
+          </tr>
+          <tr>
+            <td><code>WAKE_LOCK</code></td>
+            <td>All ad-supported apps (not YouTube Downloader)</td>
+            <td>Declared by the advertising SDK’s background-work dependencies to support their scheduled work; no permission to read app content. <span class="dotori">Dotori</span> Alarm Clock also keeps the CPU awake while an alarm rings to maintain sound and vibration. <span class="dotori">Dotori</span> Flashlight Camera keeps it awake only while an auto-off timer runs, so the light turns off on time with the screen off.</td>
+          </tr>
+          <tr>
+            <td><code>&lt;package&gt;.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td>
+            <td>Apps that use AndroidX</td>
+            <td>Signature-protected AndroidX permission for internal receiver isolation; the prefix is each app’s package name.</td>
+          </tr>
+        <tr><td><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACTIVITY_RECOGNITION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>, <code>FOREGROUND_SERVICE_HEALTH</code>, <code>POST_NOTIFICATIONS</code>, <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code></td><td><a href="/apps/mountain/"><span class="dotori">Dotori</span> Korea Hiking</a></td><td>Hike routes, steps, notifications, maps, pack downloads and ads. No background location or broad file permission.</td></tr>
+</tbody>
+      </table>
+    </div>
+
+    <h3>5. Children</h3>
+    <p>
+      None of these apps is directed at children under 13, and we do not knowingly collect
+      information from them.
+    </p>
+
+    <h3 id="data-deletion">6. Your rights, and deleting your data</h3>
+    <p>
+      Because we hold no personal data of yours, there is nothing on our side to request
+      access to, correct or delete. For local app data,
+      <strong>uninstalling the app removes the app's own storage</strong>, and clearing the app's
+      storage in Android Settings resets it without uninstalling. For the advertising data Google
+      processes, use the ad settings on your device and the privacy options inside the app.
+    </p>
+    <p>
+      <strong>Calendar records.</strong> Lunar anniversaries you saved from
+      <span class="dotori">Dotori</span> Lunar Calendar into a calendar on your device are entries in that
+      calendar, not in the app's own storage. They stay after the app is gone, so delete them in your
+      calendar app if you no longer want them.
+    </p>
+    <p>
+      <strong>Saved photos.</strong> Photos that <span class="dotori">Dotori</span> ID Photo Maker saves to your gallery
+      (<code>Pictures/DotoriIdPhoto</code>) are gallery files, not the app's own storage. They stay after
+      the app is gone and may be backed up by your gallery or cloud photo service, so delete them in the
+      gallery if you no longer want them.
+    </p>
+
+    <p>
+      <strong>Android backup.</strong> <span class="dotori">Dotori</span> Unit Converter allows Android backup, which may
+      include stored app data. Uninstalling does not necessarily remove backup copies; manage
+      them through your device or backup-account settings. Receipt Scanner settings may also be backed up by Android, but receipt databases and images are excluded. Business Card Scanner works the same way: its settings may be backed up, but card databases and images are excluded. <span class="dotori">Dotori</span> Learn Hangul allows Android backup, so its settings and quiz scores may be backed up and restored after you reinstall it. ID Photo Maker does not allow Android backup, and its working photos are excluded from device transfer as well. See the per-app notes below.
+    </p>
+
+    <h3>7. Per-app notes</h3>
+
+    <div class="policy" id="privacy-keyboard">
+      <h3><span class="dotori">Dotori</span> Bluetooth Keyboard<span class="pkg-inline">com.droidactor.bt_keyboard</span></h3>
+      <p>Enabling voice input requests microphone permission and uses an on-device speech recognizer. If on-device recognition is unavailable, the app does not fall back to server-based recognition. Audio is not sent to a server or the connected host; only recognized text that you confirm and send reaches the host through the existing Bluetooth keyboard path.</p>
+      <p>
+        What you type and where you move the pointer goes over Bluetooth to the host you
+        paired with, and nowhere else. Keystrokes are not logged, stored or transmitted to us — the app
+        keeps only enough state to track which keys are currently held down, in memory. The address of a
+        verified host is stored locally so it can reconnect, masked wherever it is displayed. No location
+        permission is requested.
+      </p>
+      <p>
+        The app has no API that reads the clipboard. Text you paste into an input field with
+        the system keyboard is treated exactly like typed text: the app converts it to HID usages and
+        modifiers, and only a keyboard report reaches the host — the original string is not retained.
+        Removing the Bluetooth bond also deletes that host's stored record.
+      </p>
+      <p>
+        If you export a diagnostic file, it is written only to a location you pick in
+        Android's document picker, and it is redacted as it is created: the host Bluetooth address is
+        replaced with <code>redacted_at_creation</code>, and the host display name, input strings and
+        clipboard content are excluded entirely. Ad slots are gated per screen, and the session
+        state can override that — home, history, settings, diagnostic results and the connected input
+        screen allow ads, while pairing, connecting, the guided test and recovery do not. The slot sits
+        above the control area, so no ad is drawn over the trackpad or the keys.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/bt-keyboard/">More about <span class="dotori">Dotori</span> Bluetooth Keyboard</a></p>
+    </div>
+
+    <div class="policy" id="privacy-ppt">
+      <h3><span class="dotori">Dotori</span> Bluetooth PPT Remote<span class="pkg-inline">com.droidactor.bt_ppt</span></h3>
+      <p>
+        The app sends only five fixed key actions over Bluetooth HID and has no text entry
+        at all. Otherwise it behaves exactly as <span class="dotori">Dotori</span> Bluetooth Keyboard above: paired host address stored locally
+        and masked, no location permission, nothing transmitted to us. One ad banner sits at the
+        top of every screen, the presenter view included, and <strong>its height is reserved before an
+        ad loads</strong> so the controls below never shift mid-talk. There are no full-screen ads.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/bt-ppt/">More about <span class="dotori">Dotori</span> Bluetooth PPT Remote</a></p>
+    </div>
+
+    <div class="policy" id="privacy-mouse">
+      <h3><span class="dotori">Dotori</span> Bluetooth Mouse<span class="pkg-inline">com.droidactor.bt_mouse2</span></h3>
+      <p>
+        Pointer movement, button presses and scroll gestures go only over Bluetooth HID to the host
+        you paired with. They are not logged, retained or transmitted to us. The app stores the
+        verified host address locally for reconnection and masks it wherever it is displayed. Removing
+        the Bluetooth bond also removes that host record. No location permission is requested.
+      </p>
+      <p>
+        The app has no text or clipboard input. Ads are reserved outside the mouse control surface and
+        are requested only after the consent state is resolved; no ad is placed over the trackpad, mouse buttons or scroll rails.
+        Google may process advertising data as described in the general policy above.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/bt-mouse/">More about <span class="dotori">Dotori</span> Bluetooth Mouse</a></p>
+    </div>
+
+    <div class="policy" id="privacy-macropad"><h3><span class="dotori">Dotori</span> Bluetooth Macro Pad<span class="pkg-inline">com.droidactor.bt_macropad</span></h3><p>The app sends the keyboard shortcuts and up to four-step key sequences you choose directly to your selected PC over Bluetooth HID. There is no app account or developer server. It does not read your clipboard or send key content or connection history to a developer server.</p><p>Macro sets, button names, colors, positions, key sequences, language and auto-connect settings, and host information used for reconnection are stored on your device. Android backup is disabled. When another <span class="dotori">Dotori</span> HID app with the same signature owns the connection, this app asks it to send the keys to the host. Macro content, keys and host information are not passed to the advertising SDK.</p><p>The app includes a banner and UMP privacy choices, with no full-screen ads. Google AdMob processing follows section 3 above. Ads are requested after the required consent process. Available choices can be managed in Settings. Google Play in-app updates follow the shared disclosure above; macro content and host information are not included in update requests.</p><p>Clearing app storage or uninstalling the app removes its saved macros, settings and host records. The operating system pairing can be removed separately in Android Bluetooth settings.</p><p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p><p><a href="/ko/privacy/#privacy-macropad">개인정보 처리방침 한국어</a></p><p><a href="/apps/macropad/">App details</a></p></div>
+
+    <div class="policy" id="privacy-numpad">
+      <h3><span class="dotori">Dotori</span> Bluetooth Numpad<span class="pkg-inline">com.droidactor.bt_numpad</span></h3>
+      <p>
+        Numeric keypad presses, including digits, symbols, Enter and Num Lock, are sent over Bluetooth
+        HID to the host you select. There is no account or login, and input content and connection
+        history are not sent to a developer server. The app has no sentence entry or clipboard-reading
+        feature and requests no location permission.
+      </p>
+      <p>
+        For reconnection, the app stores verified host Bluetooth addresses, display names, last
+        connection verification times and app settings on your device. Addresses are masked on screen.
+        Host lock reports are used in memory during the connection for the Num Lock LED and key legends;
+        a new connection does not reuse the previous state. If needed to learn the initial state, the
+        app toggles Num Lock, waits for a response, then sends it again to attempt restoration. Key input,
+        host information and lock state are not passed to the ad SDK.
+      </p>
+      <p>
+        When sharing a connection owned by another <span class="dotori">Dotori</span> HID app with the same signature, key-send
+        requests go to that app, which sends them to the host over Bluetooth. No developer server is
+        involved in this process.
+      </p>
+      <p>
+        The app displays a banner outside the keypad controls and has no full-screen ads. Google AdMob
+        data processing and first-party promo cards follow section 3 above. Ads are requested after
+        the required consent process; available consent choices can be managed through the privacy
+        options in Settings.
+      </p>
+      <p>
+        Clearing app storage in Android Settings or uninstalling the app deletes its stored host
+        records and settings. When removal of a Bluetooth pairing is detected, the app also deletes
+        that host record. The operating system's pairing can be removed separately in Android's
+        Bluetooth settings.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/ko/privacy/#privacy-numpad" hreflang="ko" lang="ko">넘패드 개인정보 처리방침 한국어</a></p>
+      <p><a href="/apps/numpad/">More about <span class="dotori">Dotori</span> Bluetooth Numpad</a></p>
+    </div>
+
+    <div class="policy" id="privacy-wifi">
+      <h3><span class="dotori">Dotori</span> WiFi Scanner<span class="pkg-inline">com.droidactor.wifi_scout</span></h3>
+      <p>
+        Scanning happens entirely between your phone and the local network it is attached
+        to. Results — IP addresses, hostnames, open ports, device kind — are shown on screen and kept on
+        the device; they are not uploaded anywhere and are not given to the ad SDK. Industrial equipment
+        is treated with extra care: PLC ports are listed as candidates only, and an identity query is a
+        single read-only request sent to one address after you approve that row. The app never writes to
+        such equipment.
+      </p>
+      <p>
+        Identification also uses what devices themselves broadcast — mDNS, SSDP, WSD and
+        NetBIOS responses, plus the manufacturer inferred from a MAC/OUI prefix. Results depend on the
+        network: VLANs, firewalls, client isolation and device configuration all change what answers.
+        Two actions leave the app, and only when you choose them — CSV export copies the result text to
+        your clipboard (what happens to it afterwards is yours to control), and opening a device's web UI
+        hands the selected local URL to your default browser. Use the app only on networks and equipment
+        you own or are authorised to manage.
+      </p>
+      <p>
+        A result row can be handed to <span class="dotori">Dotori</span> SSH Terminal by deep link. That link carries the host and
+        port only — never a username or password.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/wifi-scout/">More about <span class="dotori">Dotori</span> WiFi Scanner</a></p>
+    </div>
+
+    <div class="policy" id="privacy-ssh">
+      <h3><span class="dotori">Dotori</span> SSH Terminal<span class="pkg-inline">com.droidactor.ssh_scout</span></h3>
+      <p>
+        SSH usernames, passwords and trust-on-first-use host keys are stored
+        in the app's own protected storage on your device. <strong>They are never transmitted to us or to
+        any third party, and are not included in the deep link</strong> — the app sandbox means they
+        cannot be read by another app, including <span class="dotori">Dotori</span> WiFi Scanner. Terminal sessions connect directly from your
+        phone to the host you specify; no traffic is proxied through us. Session output is not saved off
+        the device.
+      </p>
+      <p>
+        While the app is open and on Wi-Fi, it automatically tries the selected TCP port
+        (22 by default) against hosts in the <code>/24</code> subnet derived from your current local IPv4
+        address — that automatic sweep is the discovery feature itself. Credentials are not stored
+        permanently unless you choose to save them, and saved ones can be deleted per target from the
+        saved-connections list. The SSH server you connect to is neither chosen nor operated by us; that
+        server operator's own policies apply to whatever it does with your session. Use the app only on
+        networks you own or are authorised to administer.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/ssh-scout/">More about <span class="dotori">Dotori</span> SSH Terminal</a></p>
+    </div>
+
+    <div class="policy" id="privacy-ytdl">
+      <h3><span class="dotori">Dotori</span> YouTube Downloader<span class="pkg-inline">com.droidactor.ytdownloader</span></h3>
+      <p>
+        The URL you paste is requested directly from your device; we run no download server
+        and never see what you download. Files are written to the location you pick through Android's own
+        file picker, which is why the app asks for no storage permission. A notification shows download
+        progress. No history is sent anywhere — it stays on the device and goes away with the app.
+      </p>
+      <p>
+        Please respect the terms of service of the source site and the copyright of the
+        material you download. Responsibility for how the app is used rests with the user.
+      </p>
+      <p><a href="/apps/yt-downloader/">More about <span class="dotori">Dotori</span> YouTube Downloader</a></p>
+    </div>
+
+    <div class="policy" id="privacy-lgtv">
+      <h3><span class="dotori">Dotori</span> LG TV Remote<span class="pkg-inline">com.droidactor.lgtv</span></h3>
+      <p>
+        The app talks to your LG webOS TV directly over your own Wi-Fi. Remote commands travel from
+        the phone to the TV you picked and nowhere else — there is no developer server and no app
+        login. To reconnect and confirm it is the same set, it stores the TV's address, its MAC
+        address, the model name and certificate CN the set reports, the pairing key the TV issues and
+        the TV certificate fingerprint on your phone; removing the app removes them. No location permission. Ads appear only as a banner pinned to
+        the top of the screen and kept clear of the controls — <strong>there are no interstitial
+        ads</strong>, so nothing full-screen interrupts you while you change the volume or channel.
+      </p>
+      <p>
+        LG and webOS are trademarks of LG Electronics. This app is unofficial and not affiliated
+        with LG Electronics.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/lgtv/">More about <span class="dotori">Dotori</span> LG TV Remote</a></p>
+    </div>
+
+    <div class="policy" id="privacy-roman">
+      <h3><span class="dotori">Dotori</span> Roman Numerals<span class="pkg-inline">com.droidactor.roman</span></h3>
+      <p>
+        The app converts numbers entirely on your phone. There is no developer server and no app
+        login, and nothing you type is stored or sent anywhere — close the app and the numbers are
+        gone. The only things it keeps are the three settings you choose: theme, display language
+        and screen orientation; removing the app removes them. No location permission. Ads appear
+        only as a banner pinned to the top of the screen and kept clear of the keypad —
+        <strong>there are no interstitial ads</strong>, so nothing full-screen interrupts you while
+        you are typing.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/roman/">More about <span class="dotori">Dotori</span> Roman Numerals</a></p>
+    </div>
+
+    <div class="policy" id="privacy-currency">
+      <h3><span class="dotori">Dotori</span> Currency Converter<span class="pkg-inline">com.droidactor.currency</span></h3>
+      <p>
+        The amounts you type never leave your phone. The app asks a rate server for the whole table
+        of the day and does every conversion on the device, so neither the amount nor the currencies
+        you picked are sent anywhere. There are two rate sources, both public read-only endpoints:
+        the European Central Bank&rsquo;s official daily reference rates, and — only when the ECB
+        cannot be reached — ExchangeRate-API, which the app names on screen while it is in use.
+        There is no developer server and no app login. What stays on the phone is your currency list,
+        the pinned main currency, the last rate table with its date and source, and your theme,
+        language and screen-orientation settings; removing the app removes them. No location
+        permission. Ads appear only as a banner pinned to the top of the screen and kept clear of the
+        keypad — <strong>there are no interstitial ads</strong>. The rates shown are reference rates
+        for information; banks and exchange counters add their own margin, so what you actually pay
+        will differ.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/currency/">More about <span class="dotori">Dotori</span> Currency Converter</a></p>
+    </div>
+
+    <div class="policy" id="privacy-gas">
+      <h3>Simple Gas Mileage Calculator<span class="pkg-inline">com.droidactor.SimpleGasMileage</span></h3>
+      <p>
+        The app only does arithmetic on the numbers you type in — distance, fuel amount and
+        price. Those numbers stay on your device. There is no account, no sign-in and no server of
+        ours to send them to, and uninstalling the app removes them. The app asks for no location
+        permission: it never learns where you are or where you drove.
+      </p>
+      <p>
+        A single banner ad is shown. Google serves it, and what the Google Mobile Ads SDK
+        collects for that purpose is described in section 3 above.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-apartment">
+      <h3><span lang="ko">아파트 계산기 @ 온드로이드</span><span class="pkg-inline">com.app.apartment</span></h3>
+      <p>
+        The app only does the arithmetic an apartment transaction needs, on the numbers you type
+        in. Those numbers stay on your device. There is no account, no sign-in and no server of
+        ours to send them to, and uninstalling the app removes them. The app asks for no location
+        permission, and it reads nothing about any actual property, listing or contract.
+      </p>
+      <p>
+        Banner ads are shown. Google serves them, and what the Google Mobile Ads SDK
+        collects for that purpose is described in section 3 above.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-calendar">
+      <h3><span class="dotori">Dotori</span> Lunar Calendar<span class="pkg-inline">com.droidactor.DrCalendar</span></h3>
+      <p>
+        The app works out solar and lunar dates on your device and shows them on a calendar. There
+        is no account, no sign-in and no server of ours for anything to be sent to. The app asks for
+        no location permission.
+      </p>
+      <p>
+        To show the events you already have alongside those dates, and to save the lunar
+        anniversaries you add, the app reads and writes the calendar on your device
+        (<code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code>). What it reads is only displayed;
+        what it writes goes into the calendar you pick. Neither is sent to any server of ours. If the
+        calendar you pick is one that syncs with an account — a Google account, for instance — then
+        the anniversaries you save there are handled under that provider's sync policy, the same as
+        any other entry in that calendar. Reminders you set are shown as device notifications.
+      </p>
+      <p>
+        The app's own settings are removed when you uninstall it, but <strong>anniversaries saved
+        into a device calendar stay there</strong> — delete them in your calendar app if you no
+        longer want them.
+      </p>
+      <p>
+        Banner ads are shown. Google serves them, and what the Google Mobile Ads SDK
+        collects for that purpose is described in section 3 above.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-unit">
+      <h3><span class="dotori">Dotori</span> Unit Converter<span class="pkg-inline">com.droidactor.unit</span></h3>
+      <p>
+        Every conversion runs on your device, including on first use without a connection. The
+        conversion feature opens no network connection and downloads no conversion tables. The app
+        does not send the numbers you enter, conversion results or selected units to the developer
+        or the advertising SDK. There is no developer conversion server, app account or login.
+      </p>
+      <p>
+        Preferences such as appearance, language, screen orientation and conversion settings are
+        stored privately on the device. Android backup or device transfer may include stored app
+        data, depending on your Android settings and device; Android or your backup provider manages
+        those copies. Clearing app data or uninstalling removes local app data, but backup copies
+        may need to be managed separately in your device or backup-account settings. Removing the
+        app does not promise deletion of backup copies or advertising-service records.
+      </p>
+      <p>
+        The app directly declares only <code>VIBRATE</code>, for optional keypad feedback. It does
+        not request location, contacts, storage, camera or microphone access for conversion.
+        Advertising libraries supply network-related and advertising permissions through manifest
+        merging, including <code>INTERNET</code>; those connections belong to advertising, consent,
+        Play updates and signed operational notice checks, not conversion.
+      </p>
+      <p>
+        Google Mobile Ads displays one banner. <strong>There are no interstitial ads.</strong>
+        Advertising data is described in section 3. Google UMP manages the privacy choices
+        applicable to your region, and ads are requested when UMP permits them after that flow. You
+        can reopen available privacy options in Settings. Online ads and consent management can need
+        a connection; conversion remains available offline. Declining personalised advertising does
+        not mean that all SDK communication stops.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/unit/">More about <span class="dotori">Dotori</span> Unit Converter</a></p>
+    </div>
+
+    <div class="policy" id="privacy-receipt">
+      <h3><span class="dotori">Dotori</span> Receipt Scanner<span class="pkg-inline">com.droidactor.receipt</span></h3>
+      <p><span class="dotori">Dotori</span> Receipt Scanner reads Korean and English receipt images on your device using OCR and extraction rules. The v1 release does not include generative AI. There is no app account or developer-operated receipt server. Receipt images and recognized text are not uploaded for recognition or passed to advertising requests.</p>
+      <p>Records and retained images stay in the app's private storage. Records can contain merchant, business registration number, transaction date and time, transaction type (purchase/refund), amount, currency, tax, payment details and your memo. Full OCR text is not stored. Structured card fields store only the last four digits, but a retained image may contain other printed information. Images are not automatically anonymized.</p>
+      <p>Images are retained by default. Turning retention off affects future receipts and does not remove earlier retained images. Images used temporarily for review without retention are removed when review finishes; abandoned temporary images are cleaned up on a subsequent start. Deleting a receipt removes its app record and retained image. This does not delete the original gallery image or copies already shared.</p>
+      <p>Receipt databases, images and temporary input files are excluded from cloud backup. Receipt databases and images are also configured to be excluded from Android device-to-device transfer, but manufacturer migration tools may behave differently. The app offers no cloud sync or restore. Confirmed record summaries are shared as CSV only when you choose to share them; the receiving app then handles its copy. Export files are temporarily retained for the receiving app and later cleaned up. CSV is not a backup format.</p>
+      <p>Document Scanner setup may download components through Google Play services, and a cloud photo provider may need a connection. These input paths and SDK communications are separate from local recognition. ML Kit collects technical diagnostics and usage information, including device/app information, installation identifiers, performance and feature events. Google documents HTTPS transmission and no third-party transfer of the diagnostic data listed in its <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit disclosure</a>.</p>
+      <p>The app displays an AdMob banner and uses Google UMP for applicable privacy choices, as described in section 3. Receipt contents are not supplied to the advertising SDK. Local deletion does not delete Google's diagnostic or advertising records. The app requests no dangerous permissions; scanner and selected-photo input do not require the app to request camera or broad photo/storage access. Supporting libraries add the network, advertising and background-work permissions listed in section 4.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/receipt/">Details: <span class="dotori">Dotori</span> Receipt Scanner</a></p>
+    </div>
+
+    <div class="policy" id="privacy-namecard">
+      <h3><span class="dotori">Dotori</span> Business Card Scanner<span class="pkg-inline">com.droidactor.namecard</span></h3>
+      <p><span class="dotori">Dotori</span> Business Card Scanner reads Korean and English business card images on your device using OCR, extraction rules and, when available, on-device entity and barcode recognition. The v1 release does not include generative AI. There is no app account or developer-operated server. Card images and recognized text are not uploaded for recognition or passed to advertising requests.</p>
+      <p>A business card holds another person's personal information. Records and retained images stay in the app's private storage. Records can contain name, other spellings of the name, company, department, title, phone numbers, email addresses, websites, address, link candidates from a QR code and your memo. A card is recorded only when you save or export it. Unclassified text and alternative candidates appear as pieces in the review screen, and the memo starts empty. Pieces you place into a field or memo are saved and may be exported with that value; unused pieces are not stored with the record. Full OCR text is not stored. A saved record keeps the field values, phone labels, extensions and normalized values, and which fields you edited. A retained image shows everything printed on the card and is not automatically anonymized.</p>
+      <p>Images are retained by default. Turning retention off affects future cards and does not remove earlier retained images. Deleting a card removes its app record and retained image. This does not delete the original gallery image, contacts you have already saved, or vCard files you have already shared.</p>
+      <p>Card databases, images and temporary input files are excluded from cloud backup. Card databases and images are also configured to be excluded from Android device-to-device transfer, but manufacturer migration tools may behave differently. The app offers no cloud sync or restore. A card is passed to your contacts app only when you choose "Add to Contacts", which saves the card first: the contacts app opens with the details filled in, and you finish saving there. The app does not request contacts permission and does not read your existing contacts. A card is shared as a vCard file only when you choose "Share vCard", which also saves it first; the receiving app then handles its copy.</p>
+      <p>Document Scanner setup may download components through Google Play services, and a cloud photo provider may need a connection. Optional entity-recognition models are downloaded from Google over Wi-Fi only; the download does not include card contents. A link found in a QR code is shown as a candidate and is not opened automatically. Only when you tap "Open link", and only for an http or https address, the app hands the link to Android to open, usually in a browser; the link is then handled under that app's own policy. ML Kit collects technical diagnostics and usage information, including device/app information, installation identifiers, performance and feature events, as described in Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit disclosure</a>.</p>
+      <p>The app displays an AdMob banner and uses Google UMP for applicable privacy choices, as described in section 3. Card contents are not supplied to the advertising SDK. Local deletion does not delete Google's diagnostic or advertising records. The app requests no dangerous permissions. Supporting libraries add the network, advertising and background-work permissions listed in section 4.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/namecard/">Details: <span class="dotori">Dotori</span> Business Card Scanner</a></p>
+    </div>
+
+    <div class="policy" id="privacy-idphoto">
+      <h3><span class="dotori">Dotori</span> ID Photo Maker<span class="pkg-inline">com.droidactor.idphoto</span></h3>
+      <p><span class="dotori">Dotori</span> ID Photo Maker crops a portrait you take or choose to Korean passport, driver's license, resident registration card or general ID photo sizes. Face detection and, for general photos only, background segmentation run on your device with ML Kit models bundled in the app. The app does not include generative AI. There is no app account or developer-operated server. Photos are not uploaded for processing or passed to advertising requests.</p>
+      <p>A photo you take or choose is copied to temporary app storage, decoded, and the temporary file is removed. The photo being edited stays in memory until you finish, start over or close the app, and working photos are excluded from cloud backup and device transfer. If you process someone else's photo, make sure you have their permission.</p>
+      <p>Saving writes a new JPEG to your gallery (<code>Pictures/DotoriIdPhoto</code>) and never overwrites the original. Saved files do not copy the original photo's metadata, such as GPS location. Your gallery or cloud photo service may back up saved photos under its own settings; delete them in the gallery when you no longer need them. A saved photo is passed to another app only when you choose to share it.</p>
+      <p>Camera access is requested only when you choose to take a photo. Choosing a photo uses the system photo picker (or the system file picker on older devices) and needs no broad photo or storage access. ML Kit collects technical diagnostics and usage information, including device/app information and installation identifiers, as described in Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit disclosure</a>.</p>
+      <p>The app displays an AdMob banner on the home screen and uses Google UMP for applicable privacy choices, as described in section 3. Photos are not supplied to the advertising SDK. Clearing app data or uninstalling does not delete photos saved to the gallery or Google's diagnostic or advertising records. Supporting libraries add the network, advertising and background-work permissions listed in section 4. You can reopen the advertising privacy options from the app's Photo guide screen.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/idphoto/">Details: <span class="dotori">Dotori</span> ID Photo Maker</a></p>
+    </div>
+
+    <div class="policy" id="privacy-hangul">
+      <h3><span class="dotori">Dotori</span> Learn Hangul<span class="pkg-inline">com.droidactor.hangul</span></h3>
+      <p>Effective date: 28 October 2026. <span class="dotori">Dotori</span> Learn Hangul teaches the Korean alphabet with lessons, animations, quizzes and a letter chart, all built into the app, and can read aloud Korean you write by hand or photograph (Read Korean for me). There is no app account, no sign-in and no developer-operated server. Apart from a temporary photo copy while a photo is being read (below), the only things it keeps on your phone are your quiz results (the best score for each step) and the settings you choose: theme, pronunciation notation (dictionary style, IPA or romanization), display language and screen orientation. Removing the app removes them from the phone; if you use Android backup, a copy may be kept and restored when you reinstall (section 6). What you draw in the tracing area stays in memory only and is not saved.</p>
+      <p>Read Korean for me, and the tracing pad&rsquo;s check of what your writing was read as, recognize Korean on your phone with Google ML Kit. A photo is taken by your camera app under its own permission, or chosen in the system photo picker (or the system file picker on older devices), which passes the app only the photo you choose. The Korean text recognition model is bundled with the app; the Korean handwriting model (about 25 MB) is downloaded from Google only when you choose to download it. Photos, handwriting and recognized text are not saved and are not sent to a developer server; recognized text goes to the clipboard only when you tap Copy. While a photo is being read, the app keeps a temporary copy in its private storage so the work can continue after a trip to the camera app; the copy is excluded from backup and is deleted when you leave the reading screen, or the next time the app starts unless it reopens on the reading screen. ML Kit collects technical diagnostics and usage information, including device/app information, installation identifiers, performance and feature events. Google documents HTTPS transmission and no third-party transfer of the diagnostic data listed in its <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit disclosure</a>.</p>
+      <p>The letter and word sounds are audio clips bundled with the app and play without a connection. For a syllable you build yourself, and for recognized text you pick, the app asks your phone&rsquo;s own text-to-speech engine to read it aloud, if a Korean voice is installed; only that syllable or text is passed to the engine, which works under its provider&rsquo;s terms. Source links and dictionary lookups open in your browser only when you tap them; a dictionary lookup sends the Korean word you chose to the National Institute of Korean Language&rsquo;s dictionary site as part of the address.</p>
+      <p>The app displays an AdMob banner at the top of the screen and uses Google UMP for applicable privacy choices, as described in section 3 &mdash; <strong>there are no interstitial ads</strong>. Your progress, drawings, photos, handwriting and recognized text are not supplied to the advertising SDK. The app requests no dangerous permissions, no location permission and no camera, photo or storage permission; supporting libraries add the network, advertising and background-work permissions listed in section 4. You can reopen the advertising privacy options in the app&rsquo;s Settings.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/hangul/">Product details</a></p>
+    </div>
+
+    <div class="policy" id="privacy-gps">
+      <h3><span class="dotori">Dotori</span> GPS Tracker<span class="pkg-inline">com.droidactor.gps</span></h3>
+<p>Step recording (added 5 November 2026): Enabling the option requests physical activity permission where needed and reads your phone step sensor. Counts, sensor type and partial measurement or error status stay locally with the trip and are not sent to developer servers, maps or advertising requests. Pausing stops accumulation; finishing unregisters the sensor. JSON backups include steps; GPX exports do not. Revoke permission in device app settings.</p>
+<p>Photo search: At your request, the app reads shooting locations, dates, names and albums from selected photos or the device photos you allow, to search by place, radius and date range. Photo-library and original location metadata permissions are requested when you use this feature; limited access searches only allowed photos. Photos and the search index are not sent to servers, maps or advertising requests. The index remains in memory only while the search screen is open. Opening an original passes the selected photo to an external viewer; showing a photo location on the map requests map data for that area. Change or revoke photo permissions in device app settings.</p>
+<p>Effective date: 5 November 2026. Developer: droidactor; contact: droidactor@gmail.com.</p>
+<p>GPS coordinates, accuracy, timestamps, route points, journey statistics and notes are stored in app-private storage on your device. There is no account, developer-operated server or separate analytics SDK. GPS coordinates, route history and notes are not sent to a developer server or supplied to advertising requests. Device location providers operate under their own provider terms. See &#x27;Map display&#x27; below for what the main-screen map sends to Google.</p>
+<p>Location permission is requested for current position and recording. A journey starts from the app at your request. Its location foreground service can continue while the screen is off until you pause or finish it. Notifications provide recording status and controls when allowed. ACCESS_BACKGROUND_LOCATION is not requested. Recording does not restart automatically after reboot or force stop; reopen the app to resume an interrupted journey.</p>
+<p>Location databases are excluded from Android cloud backup and device transfer by the app&#x27;s backup rules. Manufacturer-specific transfer behavior may differ. JSON backup and restore use the system file picker; restore replaces local records only after confirmation. Delete records in the app or clear app data/uninstall to remove local records. Exported copies must be managed and deleted separately.</p>
+<p>Map display: the map on the main screen is shown with Google Maps (Maps SDK for Android). To draw it, the app requests map data for the area on screen from Google, so the area around your current location may be sent to Google. The location dot, accuracy circle and route line are drawn on the device; saved coordinates, routes and memos are not attached to map requests. The Maps SDK collects device and SDK information, crash reports, IP address, an SDK-specific pseudonymous identifier and map interactions (panning, zooming) to maintain and improve Google services. Official disclosure: https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure . Map data requests are subject to the Google Privacy Policy (https://policies.google.com/privacy) and the Google Maps terms.</p>
+<p>Place search: searches in downloaded gazetteer and regional business databases run on your device without sending queries elsewhere. Data downloads and version checks request selected files from the distribution server on GitHub Pages, without attaching GPS coordinates, records, notes or queries. The server may receive connection information such as your IP address. When you separately choose online address search, the entered place name or address and app language are passed through Android Geocoder to the device search provider under that provider's policy. The app does not store queries or results in its records database. Selecting a result requests map data for the selected area as described above.</p>
+<p>Opening an external map or directions passes the selected coordinates and a short label (which can contain the first 20 characters of a note) to that provider. Copy places coordinates, date and a location link on the clipboard. Share includes notes only when selected. The location link (https://droidactor.github.io/at/) carries the coordinates, and the first 20 characters of the note's first line only when notes are included, after "#"; browsers do not send that part to the server, and the page reads it only in the recipient's browser, without analytics. The map app the recipient opens from it handles the location and name it receives under its own policy. GPX export includes journey points and notes of associated saved points. A JSON backup includes all saved records. These transfers happen when you choose the relevant action; the chosen destination handles data under its own policy.</p>
+<p>The app displays a Google AdMob banner and uses UMP privacy choices. Google Mobile Ads may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. See https://developers.google.com/admob/android/privacy/play-data-disclosure . Available ad privacy choices can be reopened in Settings. Clearing app data does not erase data already handled by Google. A house promotion can open another <span class="dotori">Dotori</span> product page when selected. There are no interstitial ads.</p>
+<p>Google Play handles updates through its own processes. It may use device metadata, app version and installed modules/asset packs to determine update availability and size; see https://developer.android.com/guide/playcore/in-app-updates#data-safety . The app does not attach coordinates, route records or notes to update requests. </p>
+<p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-morse">
+      <h3><span class="dotori">Dotori</span> Morse<span class="pkg-inline">com.droidactor.morse</span></h3>
+      <p>Effective date: 27 October 2026. <span class="dotori">Dotori</span> Morse decodes International, Korean and Japanese Wabun Morse from microphone tones, screen taps, text or a WAV file selected with the system file picker. It has no account, developer-operated server or separate analytics SDK. Input and decoded messages are not sent to a developer server or to the advertising SDK.</p>
+      <p>Microphone permission is requested only when you start listening. Audio is processed in memory while the app is in the foreground, for at most 120 seconds per session, and is not saved as a recording. Leaving the app or switching input stops the microphone. Selected WAV files are read locally and are not overwritten or uploaded. No broad storage permission is requested.</p>
+      <p>When you choose Save, the app keeps up to 30 recent messages on your device, including the Morse symbols, signal durations and any edited text. Settings are also stored locally. Delete messages in History, or clear app data or uninstall to remove local records. Android backup is disabled. Copy places only the result you select on the system clipboard; a text share is read only when you explicitly send it to this app.</p>
+      <p>The app displays a top AdMob banner and uses Google UMP for applicable privacy choices. Advertising data, including IP-derived approximate location, ad interactions, diagnostics and device identifiers, is handled as described in the general policy above and in <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google's SDK disclosure</a>. The app does not supply microphone audio or message contents to ads. Settings offers Privacy options to reopen available consent choices. A house Promo card may open another <span class="dotori">Dotori</span> product page when you choose Learn more. No interstitial ads are used.</p>
+      <p>RECORD_AUDIO is for foreground tone input and VIBRATE is for optional tap feedback. The shared ad SDK adds the network and advertising permissions listed above. Questions: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>. <a href="/apps/morse/">Product details</a>.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-hannum">
+      <h3><span class="dotori">Dotori</span> Learn Korean Numbers<span class="pkg-inline">com.droidactor.hannum</span></h3>
+      <p><span class="dotori">Dotori</span> Learn Korean Numbers teaches Korean number readings through counters, lessons and quizzes. There is no app account, sign-in or developer-operated server. Settings, lesson progress, missed rules and saved expressions stay in app-private storage on your device. The app opts out of Android automatic cloud backup. Some device manufacturers may still transfer app data during device setup according to their own settings and operating-system behavior. Clearing app data or uninstalling removes the records on that device.</p>
+      <p>Example audio is bundled with the app. For other readings, the app passes only the requested Korean text to your device's text-to-speech engine when a Korean voice is available. That engine may connect under its own settings and provider terms. Source links open in your browser only when you tap them.</p>
+      <p>The app displays a Google AdMob banner and uses UMP for applicable advertising privacy choices, as described in section 3. Google Mobile Ads may collect and share IP address, app interactions, diagnostic information and device identifiers for advertising, analytics and fraud prevention. Learning records and saved expressions are not supplied to advertising requests. Clearing app data does not delete data already held by Google. You can reopen advertising privacy options in Settings.</p>
+      <p>No camera, microphone, contacts, storage or location permission is requested. Supporting libraries add network, advertising and background-work permissions described in section 4.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="/apps/hannum/">Product details</a></p>
+    </div>
+
+    <div class="policy" id="privacy-busanmetro">
+      <h3><span class="dotori">Dotori</span> Busan Metro<span class="pkg-inline">com.droidactor.busanmetro</span></h3>
+      <p>Effective date: 30 October 2026. Search text, selected stations and lines, and label choices are processed locally. There is no account, journey-history server or separate analytics service. Android backup is disabled. Clear app storage to remove local app data.</p>
+      <p>With your permission, the app checks device location once at startup or when you select Current location to find a nearby station. Approximate location works too. Coordinates are processed on your device and are not sent to a developer server or included in advertising requests. If permission or a location fix is unavailable, the map starts at Seomyeon. There is no background location tracking.</p><p>The app uses a Google AdMob banner and UMP privacy choices. Google may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Available privacy choices can be reopened in Settings. Clearing app data does not delete information already held by Google. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK</a></p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/busanmetro/"><span class="dotori">Dotori</span> Busan Metro</a></p>
+          <p>The app supports Google Play in-app updates. Google Play may process device metadata, the app version and installed module information to check availability and size. Map data updates use signed static packs over HTTPS from droidactor.github.io; requests do not include your location, searches or selected stations/lines. GitHub Pages records visitor IP addresses for security under its hosting/privacy policy. Validated offline data remains usable when a refresh fails. <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages data collection</a></p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <div class="policy" id="privacy-daegumetro">
+      <h3><span class="dotori">Dotori</span> Daegu Metro<span class="pkg-inline">com.droidactor.daegumetro</span></h3>
+      <p>Effective date: 28 October 2026. Search text, selected stations and lines, and label choices are processed locally. There is no account, journey-history server or separate analytics service. Android backup is disabled. Clear app storage to remove local app data.</p>
+      <p>With your permission, the app checks device location once at startup or when you select Current location to find a nearby station. Approximate location works too. Coordinates are processed on your device and are not sent to a developer server or included in advertising requests. If permission or a location fix is unavailable, the map starts at Banwoldang. There is no background location tracking.</p><p>The app uses a Google AdMob banner and UMP privacy choices. Google may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Available privacy choices can be reopened in Settings. Clearing app data does not delete information already held by Google. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK</a></p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/daegumetro/"><span class="dotori">Dotori</span> Daegu Metro</a></p>
+    </div>
+
+    <div class="policy" id="privacy-tokyometro">
+<h3><span class="dotori">Dotori</span> Tokyo Metro<span class="pkg-inline">com.droidactor.tokyometro</span></h3>
+<p>Effective date: 4 November 2026. Developer: droidactor. Package: com.droidactor.tokyometro.</p>
+<h4>Map and station information</h4>
+<p><span class="dotori">Dotori</span> Tokyo Metro displays a bundled subway map and searches bundled station names on your device. Search text, departure and arrival selections, selected stations, selected lines and label choices are processed locally. The app does not send these contents to a developer-operated server or include them in advertising requests. It has no account, cloud travel history, journey tracking or separate analytics service.</p>
+<h4>Location</h4>
+<p>Location access is optional. The app asks for Android&#x27;s precise or approximate location permission so that it can move the map to the station nearest to you. Only foreground location is used; the app does not request background location.</p>
+<p>When permission is granted, the app asks Android&#x27;s location service (provided through Google Play services) for your current position once each time the app starts, and again only when you tap Current location. It compares that position with the station coordinates bundled in the app to choose the nearest station, then moves the map there. Your coordinates are used for that moment only: the app does not store them, does not send them to a developer-operated server and does not include them in advertising requests. Android and Google Play services handle location according to your device settings and Google&#x27;s own policies.</p>
+<p>If you deny permission, turn off location services or no position is available, the map opens at Shinjuku Station and all other features keep working. You can change the permission at any time in Android&#x27;s app settings.</p>
+<p>The app does not request camera, microphone, contacts or broad storage access.</p>
+<h4>Local data</h4>
+<p>Map, search, diagram-journey and display state are held on the device. Language and label preferences are saved locally. The app keeps a local record of whether it has already asked for location permission; it does not keep a location history. Recent station IDs, favorite station IDs and recent routes with their line exclusions are saved on the device. Search text and location history are not saved. Clear history removes recent stations and recent routes; favorites can be unpinned. Advertising components may keep consent information and operational data locally. Clearing app storage or uninstalling removes this app&#x27;s local data. Android automatic cloud backup is disabled; device-to-device transfer may still depend on the device manufacturer and system settings.</p>
+<h4>Advertising and privacy choices</h4>
+<p>Network access supports advertising, privacy messages, Google Play app updates and signed operational notice checks; opening an advertisement or a policy link uses the selected external service. AdMob may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Google documents TLS protection for these transmissions. These SDK practices are separate from the on-device nearest-station lookup, whose coordinates are never passed to the advertising SDK. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google&#x27;s SDK disclosure</a>.</p>
+<p>Google UMP manages privacy choices where applicable. Available choices can be reopened through Privacy choices in Settings. Android&#x27;s advertising settings also provide advertising-ID controls. These controls do not promise to stop every kind of advertising data processing. A promotional banner may link to another <span class="dotori">Dotori</span> app when selected. No interstitial or rewarded ads are planned for this release.</p>
+<h4>Retention, deletion and contact</h4>
+<p>There is no developer account database to delete. Clearing local app data does not delete data already handled by Google. Google&#x27;s retention and account controls are described in its <a href="https://policies.google.com/privacy" rel="noopener">Privacy Policy</a>. We do not promise a fixed retention period or automatic deletion of data held by the advertising provider.</p>
+<p>Deletion information: https://droidactor.github.io/#data-deletion. Questions about this app or policy: droidactor@gmail.com. This utility is not specifically designed for children. Updates to this policy will be published at the app-specific URL above with a revised effective date.</p>
+<h4>App updates</h4>
+<p>The app checks for new app versions through Google Play and downloads an update after you accept it. Google Play runs its own processes and may use device metadata, the app version, and the list of installed modules and asset packs to determine update availability and size. Google documents encrypted transmission, no transfer to third parties, and deletion after a fixed retention period. The app does not attach your personal content to update requests. See <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety" rel="noopener">Google Play update data disclosures</a>.</p>
+<h4>Map data updates</h4>
+<p>The app includes the nine Tokyo Metro and four Toei subway lines, station search and diagram journeys. It has no remote map-data endpoint. Map data changes are delivered through app updates. No ODPT developer credentials are included in the app. Optional nearest-station lookup covers Tokyo Metro and Toei stations whose geographic coordinates are bundled; schematic map positions are not geographic coordinates.</p>
+<h4>Operational notices</h4>
+<p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+<p><a href="/apps/tokyometro/"><span class="dotori">Dotori</span> Tokyo Metro</a></p>
+</div>
+
+    <div class="policy" id="privacy-gwangjumetro">
+      <h3><span class="dotori">Dotori</span> Gwangju Metro<span class="pkg-inline">com.droidactor.gwangjumetro</span></h3>
+      <p>Effective date: 28 October 2026. Search text, selected stations and lines, and label choices are processed locally. There is no account, journey-history server or separate analytics service. Android backup is disabled. Clear app storage to remove local app data.</p>
+      <p>With your permission, the app checks device location once at startup or when you select Current location to find a nearby station. Approximate location works too. Coordinates are processed on your device and are not sent to a developer server or included in advertising requests. If permission or a location fix is unavailable, the map starts at Culture Center. There is no background location tracking.</p><p>The app uses a Google AdMob banner and UMP privacy choices. Google may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Available privacy choices can be reopened in Settings. Clearing app data does not delete information already held by Google. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK</a></p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/gwangjumetro/"><span class="dotori">Dotori</span> Gwangju Metro</a></p>
+    </div>
+<div class="policy" id="privacy-daejeonmetro">
+      <h3><span class="dotori">Dotori</span> Daejeon Metro<span class="pkg-inline">com.droidactor.daejeonmetro</span></h3>
+      <p>Effective date: 13 November 2026. Search text, selected stations and lines, and label choices are processed locally. There is no account, journey-history server or separate analytics service. Android backup is disabled. Clear app storage to remove local app data.</p>
+      <p>With your permission, the app checks device location once at startup or when you select Current location to find a nearby station. Approximate location works too. Coordinates are processed on your device and are not sent to a developer server or included in advertising requests. If permission or a location fix is unavailable, the map starts at City Hall. There is no background location tracking.</p><p>The app uses a Google AdMob banner and UMP privacy choices. Google may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Available privacy choices can be reopened in Settings. Clearing app data does not delete information already held by Google. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK</a></p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/daejeonmetro/"><span class="dotori">Dotori</span> Daejeon Metro</a></p>
+    </div>
+
+    <div class="policy" id="privacy-koreametro">
+      <h3><span class="dotori">Dotori</span> Korea Metro<span class="pkg-inline">com.droidactor.koreametro</span></h3>
+      <p>Effective date: 24 November 2026. <span class="dotori">Dotori</span> Korea Metro bundles the Seoul metropolitan area, Busan, Daegu, Daejeon and Gwangju maps and station data. Map display, station search and route planning run on your device. The selected region, language and display settings, station favorites and recent stations/routes are stored in the app's local storage. Records are separated by region. No account, developer-operated journey-history server or separate analytics service is used. Android backup is disabled; clearing app storage or uninstalling removes local app data. Existing city apps have separate storage and their data is not automatically transferred.</p>
+      <p>With your permission, the app checks foreground location when starting a region or when you choose Current location, to find a nearby station in the region you selected. Approximate location works too. It does not automatically change your region or track you in the background. Coordinates are not saved, sent to a developer server or included in advertising requests. If location is unavailable or outside the usable region, the map uses its default station. You can revoke location access in Android settings.</p>
+      <p>When you request an online fare or facility lookup, the relevant station name or station identifier is sent over HTTPS to the official data provider used by that region. Coverage differs by region and line. The first version uses bundled datasets and is not configured to download remote data packs. External links open only when you choose them.</p>
+      <p>The app uses a Google AdMob banner and UMP privacy choices. Google may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention. Search text, selected routes, favorites and device coordinates are not passed to the advertising API. Available privacy choices can be reopened in Settings. Clearing app data does not delete information already held by Google. <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a></p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/koreametro/"><span class="dotori">Dotori</span> Korea Metro</a></p>
+    </div>
+
+    <div class="policy" id="privacy-alarm">
+      <h3><span class="dotori">Dotori</span> Alarm Clock<span class="pkg-inline">com.droidactor.alarm</span></h3>
+      <p>Effective date: 4 November 2026. <span class="dotori">Dotori</span> Alarm Clock schedules and rings alarms locally on your device. Alarm schedules, labels, ring duration, snooze interval, progressive snooze shrink, snooze limit, default settings, active/snoozed session state, and recent alarm completion results (up to 50 entries: dismissed, missed, cancelled or replaced) are stored in app-private storage on your device (including Direct Boot device-protected storage for reboot recovery). There is no account, sign-in, developer-operated server or separate analytics service. Alarm schedules, labels and completion results are never sent to a developer server or included in advertising requests.</p>
+      <p>When you choose a custom audio file for an alarm sound, you pick it through the Android system document picker (Storage Access Framework). The app holds a read-only URI permission for the file you selected and does not request broad storage or media library permissions. If the custom sound file cannot be played when an alarm fires (or before first unlock after reboot), the app falls back to the built-in default alarm tone. Android automatic cloud backup and device-to-device transfer are disabled.</p>
+      <p>The app uses exact alarm scheduling (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>), full-screen alarm notifications (<code>USE_FULL_SCREEN_INTENT</code>), a foreground ringing service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SYSTEM_EXEMPTED</code>), boot recovery (<code>RECEIVE_BOOT_COMPLETED</code>), notifications (<code>POST_NOTIFICATIONS</code>), vibration (<code>VIBRATE</code>) and wake lock (<code>WAKE_LOCK</code>) to trigger alarms, show the lock-screen dismiss/snooze controls, and restore enabled alarms after a reboot or app update. It does not request location, camera, microphone or contacts permissions.</p>
+      <p>The app displays a Google AdMob banner on the main alarm list screen only (never on the ringing, snooze-waiting or dismiss screens) and uses Google UMP for applicable privacy choices. Google Mobile Ads may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google SDK disclosure</a>). Available privacy choices can be reopened in Settings when ads are enabled. A house promo card may open another <span class="dotori">Dotori</span> product page when selected. The app also supports Google Play in-app updates (<a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety" rel="noopener">Play update disclosures</a>). Clearing app storage or uninstalling removes local alarm data on the device.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/alarm/"><span class="dotori">Dotori</span> Alarm Clock</a></p>
+    </div>
+
+    <div class="policy" id="privacy-mountain"><h3><span class="dotori">Dotori</span> Korea Hiking<span class="pkg-inline">com.droidactor.mountain</span></h3><p>Effective date: 26 November 2026. Dotori Korea Hiking stores mountain favorites, courses, visits, hike records and daily steps on your device. No account or developer-operated history server is provided. Daily totals use only step counts from Google Play services Recording API on mobile and device sensors; this does not require location permission.</p><p>Precise location is requested when you start a hike or open the Current location · 119 screen. A hike you start is saved with time, accuracy, altitude, speed and route segments. The Current location · 119 screen checks your location only while that screen is in the foreground and does not save it as a hike. Physical activity access records daily and hike steps. A user-started location/health foreground service and notification continue the hike while the screen is off. The app does not request background location permission. After interruption, reopen the app to resume recording.</p><p>If you choose to write a 119 rescue text, the app passes your current coordinates, the calculated national grid point number, measured accuracy and time to your messaging app as a draft. It never sends the message automatically; you complete and send it yourself. The app does not request SMS sending permission.</p><p>Private storage holds routes, step totals, synchronization ranges, saved GPX copies, visits, notes, favorites and settings. Android cloud backup and automatic device transfer are excluded. Delete saved courses, visits and finished hikes in the app; clear app storage or uninstall to remove all local records. GPX import/export uses the Android file picker. Files you export remain at the destination you choose until you delete them there. No broad photo or storage permission is requested.</p><p>Google Maps displays the base map. Map requests may reveal the viewed area, including the area around your position, to Google. The Maps SDK collects request/device metadata, SDK crash information, IP addresses and a pseudonymous Maps identifier; map camera use can send pan/zoom interaction events. This is separate from uploading the local hike database.</p><p>When you use Open in another map or pick a location on the map to open an external app, the app passes that location's coordinates and a short name. It does not pass the full GPX route or hike notes. The privacy policy of the map app you choose applies.</p><p>Google AdMob and UMP provide banner advertising and applicable privacy choices. Mobile Ads may collect and share approximate location inferred from IP, app interactions, diagnostics and device/account identifiers for ads, analytics and fraud prevention. Data is encrypted in transit. Hike paths and step records are not passed to the ad SDK. Reopen available privacy options in Settings, and use Android settings to reset/delete the advertising ID. Deleting local app data does not delete data already held by Google.</p><p>The app downloads selected signed public hiking packs, update checks and operational notices over HTTPS. No account, hike history or step database is included in these requests. GitHub Pages and Google may process standard connection metadata such as IP addresses. Local notice status and caches are removed with app data. The app is independent and does not represent a government agency; published trails and safety points do not guarantee current access or conditions.</p><p><a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads data disclosure</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/mountain/"><span class="dotori">Dotori</span> Korea Hiking</a></p></div>
+    <div class="policy" id="privacy-tuner"><h3><span class="dotori">Dotori</span> Tuner &amp; Metronome<span class="pkg-inline">com.droidactor.tuner</span></h3><p>Effective date: 25 November 2026. The microphone permission is used only by the tuner, only while the Tuner tab is on screen. Sound is analyzed in memory on this phone to find its pitch and is never recorded, saved or sent anywhere; the microphone closes when you leave the Tuner tab, open another screen or leave the app. The metronome works without the microphone. Vibration is used only for metronome beats. The flashlight (camera LED) is turned on for metronome beats only when you choose it, without camera permission and without opening the camera. Tuner and metronome settings (A4 reference, note names, transposition, instrument and tuning, tempo, time signature, accents, sound and beat signals) and notice read/cache state are kept only in the app&#x27;s private storage on this phone and are excluded from Android auto backup and device transfer. Clearing the app&#x27;s data or uninstalling the app deletes them. There is no developer account, server or cloud sync. The app does not request location, camera or contacts permissions. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include sound, settings, or device identifiers; GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Depending on your privacy choices, the ad SDK may process approximate location from the IP address, ad interactions, diagnostics and device IDs. Sound and settings are not sent to the developer or the ad SDK. You can reopen the advertising privacy options in Settings. Privacy questions: droidactor@gmail.com.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/tuner/"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a></p></div>
+<div class="policy" id="privacy-musicalnote"><h3><span class="dotori">Dotori</span> Music Notes<span class="pkg-inline">com.droidactor.musicalnote</span></h3><p>Effective date: 25 November 2026. Audio selected through Android&#x27;s document picker or shared from another app (<code>audio/*</code>) is copied to app-private storage (up to 100 MB per file). Microphone permission is requested only after you explicitly choose Record and grant access, and recordings are saved as private WAV files. Recording and playback end when you leave the app screen. A selected interval of up to 120 seconds is processed on your device with monophonic DSP to produce a score draft. Audio, scores, titles and edits are not sent to the developer or advertising SDK. There is no account, developer server or cloud sync.</p><p>Scores and their source audio remain in the local library. Deleting a score also deletes its source when no other score references it; unreadable projects can prevent cleanup. Replaced unsaved imports are cleaned up, while temporary audio left by an interrupted process may remain until app data is cleared. Clearing app data or uninstalling removes private data. Android backup and device transfer are disabled. MIDI, MusicXML and PDF exports are written to the location you choose in Android&#x27;s document picker; those copies may remain after uninstall and must be deleted in the chosen storage service.</p><p>The app does not request broad storage, location, camera or contacts access. Preferences, notice read history and caches are kept privately. Startup or manual notice refresh may fetch signed static operational notices over HTTPS from GitHub Pages without audio, scores or device identifiers; GitHub may process standard access logs such as IP addresses for security. Google AdMob/UMP and Play updates may use the network. Depending on privacy choices, the ads SDK may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Advertising privacy options can be reopened in Settings. Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="/apps/musicalnote/"><span class="dotori">Dotori</span> Music Notes</a></p></div>
+<div class="policy" id="privacy-sheetplayer"><h3><span class="dotori">Dotori</span> Sheet Music Scanner<span class="pkg-inline">com.droidactor.sheetplayer</span></h3><p>Effective date: 8 December 2026. Sheet music photos are taken with your device&#x27;s camera app (this app does not request the camera permission; it only receives the photo you take into an app-private temporary folder), or chosen by you with Android&#x27;s photo picker or document picker (up to 10 photos at a time, and the first 20 pages of a PDF). Photos and PDFs are read on your device by an on-device recognition model that finds staves and notes. They are not sent to the developer or any third party. A photo you take is used only for recognition and is deleted before the next capture. There is no account, developer server or cloud sync.</p><p>Scores created from recognition (notes, key, time signature and tempo) are kept in app-private storage so you can reopen them from the library. Deleting a score in the library removes it. Clearing app data or uninstalling deletes this data, and it is excluded from Android auto backup and device-to-device transfer. MIDI, MusicXML and PDF exports are saved where you choose in Android&#x27;s create-document screen. Those copies can remain after uninstalling and are deleted by you from that storage.</p><p>This app does not request location, contacts, microphone, broad storage or Advertising ID permissions. Settings, notice-read records and caches stay in app-private storage. Version 1.0.0 does not use third-party advertising networks (Google AdMob/UMP); the top banner shows only house ads introducing other Dotori apps by this developer. When you open the app or refresh notices, it may check signed static JSON service notices and the developer app list on GitHub Pages (droidactor.github.io) and Google Play in-app updates over HTTPS. Those requests contain no photos, scores or device identifiers; GitHub may process ordinary access logs such as IP addresses for security. Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="/apps/sheetplayer/"><span class="dotori">Dotori</span> Sheet Music Scanner</a></p></div>
+<div class="policy" id="privacy-hud"><h3><span class="dotori">Dotori</span> GPS Speedometer HUD<span class="pkg-inline">com.droidactor.hud</span></h3><p>Effective date: 10 December 2026. <span class="dotori">Dotori</span> GPS Speedometer HUD uses your device&#x27;s location (GPS) only while the app is open on screen to calculate live speed, heading, altitude and session trip statistics. Location data is processed strictly on your device and is never sent to or stored on any developer or third-party server. Session distance, moving time, average speed and max speed stay in memory while the app runs and are cleared when the app closes. There is no account, sign-in or cloud sync.</p><p>This app does not request camera, microphone, contacts, storage, background location, overlay or Advertising ID permissions. Gauge settings and notice-read caches stay in app-private storage and are excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). Clearing app data or uninstalling deletes all local settings.</p><p>Version 1.0.0 does not use third-party advertising networks (Google AdMob/UMP). Driving gauge and HUD mirror screens contain no ads; only the Help and Settings screens show a top house-ad banner introducing other Dotori apps by this developer. When you open the app or refresh notices, it may check signed static JSON service notices and the developer app list on GitHub Pages (droidactor.github.io) and Google Play in-app updates over HTTPS. Those requests contain no location data or device identifiers; GitHub may process ordinary access logs such as IP addresses for security. Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/hud/"><span class="dotori">Dotori</span> GPS Speedometer HUD</a></p></div>
+<div class="policy" id="privacy-compass"><h3><span class="dotori">Dotori</span> Compass<span class="pkg-inline">com.droidactor.compass</span></h3><p>Effective date: 10 December 2026. While the screen is open, <span class="dotori">Dotori</span> Compass reads your device&#x27;s built-in orientation, accelerometer, and magnetic field sensors on the device to compute heading, 2-axis tilt, and magnetic field strength. Location permission (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) is optional and is used only while the app is open on screen to calculate local magnetic declination for True North, display GNSS satellite signal strength (C/N0 and sky plot), apply offline EGM96 geoid sea-level altitude correction (MSL), show GPS speed, and display your current coordinates (decimal, DMS, and Korea National Point Number). Without location permission, the Magnetic North compass, bubble level, and magnetic diagnostics continue to work.</p><p>Location, sensor, altitude, speed, and coordinate readings are processed only in memory on your device while the app is in the foreground. They are not uploaded to a developer server or third-party service and are not stored as a location history. The app does not use background location or foreground services. Your coordinates leave the app only when you explicitly tap Copy, Share, or Open in map app.</p><p>This app does not request camera, microphone, contacts, storage, or Advertising ID permissions. Display preferences and notice-read caches stay in app-private storage and are excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). Clearing app data or uninstalling deletes all locally stored settings and caches.</p><p>Version 1.0.0 does not use third-party advertising networks (Google AdMob/UMP); the top banner shows only house ads introducing other Dotori apps by this developer. When you open the app or refresh notices, it may check signed static JSON service notices and the developer app list on GitHub Pages (droidactor.github.io) and Google Play in-app updates over HTTPS. Those requests contain no location, sensor data, or device identifiers; GitHub may process ordinary access logs such as IP addresses for security. Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/compass/"><span class="dotori">Dotori</span> Compass</a></p></div>
+<div class="policy" id="privacy-clock"><h3><span class="dotori">Dotori</span> AOD &amp; Widget Clock<span class="pkg-inline">com.droidactor.clock</span></h3><p>Effective date: 10 December 2026. <span class="dotori">Dotori</span> AOD &amp; Widget Clock renders analog, digital, and hybrid watch faces, an official Android Screen Saver (DreamService), and native home screen clock widgets strictly on your device using only the local system clock, local battery status broadcast, and the built-in ambient light sensor (when auto brightness is enabled on supported devices). The app does not collect, transmit, or store personal data on developer or third-party servers. There are no user accounts, sign-in, analytics trackers, or cloud sync.</p><p>This app requests zero dangerous or special permissions (no location, camera, microphone, contacts, phone, storage, overlay, accessibility, or Advertising ID permissions). Watch face settings, user presets, per-widget settings, and notice-read caches stay in app-private storage and are excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). Clearing app data or uninstalling deletes all locally stored settings and presets.</p><p>Version 1.0.0 does not use third-party advertising networks (Google AdMob/UMP). The full-screen AOD clock, Android Screen Saver, and home screen widgets contain no ads; only the Customize, Settings, and Help screens show a top house-ad banner introducing other Dotori apps by this developer. When you open the app or refresh notices, it may check signed static JSON operational notices and the developer app list on GitHub Pages (droidactor.github.io) and Google Play in-app updates over HTTPS. Those requests contain no device identifiers or user data; GitHub as a hosting provider may log standard connection metadata such as IP addresses for security. Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/clock/"><span class="dotori">Dotori</span> AOD &amp; Widget Clock</a></p></div>
+    <div class="policy" id="privacy-calc"><h3><span class="dotori">Dotori</span> Voice Calculator<span class="pkg-inline">com.droidactor.calc</span></h3><p>Effective date: 10 December 2026. Keypad expressions, calculations, and history (formulas, results, memos, and optional voice transcripts) are stored locally in app-private storage on your device. Clearing history or uninstalling the app removes this data, and it is excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). There is no account, developer server, or cloud sync.</p><p>Voice input (Android 12 and later) requests the microphone permission (<code>RECORD_AUDIO</code>) only when you start voice recognition. Audio is processed on your device by Google ML Kit Speech Recognition (and, on supported devices, Gemini Nano Prompt API via Android AICore) and is not sent to a developer server; optional voice response reads results aloud using installed offline device TTS voices without external transmission. Photo expression scanning requests the camera permission (<code>CAMERA</code>) only when you open the camera; photos are read in memory by on-device ML Kit Text Recognition (and optional Gemini Nano on supported devices) and are discarded without saving to your gallery. Gallery selection and keypad calculation do not require camera or microphone permissions.</p><p>Initial 1.0 releases do not use third-party advertising networks (Google AdMob/UMP) and remove Advertising ID permissions; the top banner on non-camera screens shows only house ads introducing other Dotori apps by this developer. When you open the app or refresh notices, it may check signed static JSON service notices and the developer app list on GitHub Pages (droidactor.github.io) and Google Play in-app updates over HTTPS. On-device recognition does not mean zero SDK diagnostics: ML Kit may download on-device models and collects anonymized SDK diagnostics, usage interactions, and installation/device identifiers over HTTPS per Google ML Kit disclosure (not shared with third parties). Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p><p><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/calc/"><span class="dotori">Dotori</span> Voice Calculator</a></p></div>
+    <div class="policy" id="privacy-magnifier"><h3><span class="dotori">Dotori</span> Magnifier<span class="pkg-inline">com.droidactor.magnifier</span></h3><p>Effective: 26 November 2026. <span class="dotori">Dotori</span> Magnifier uses the camera to magnify small print, freeze a frame and read text on your device in large type or with an offline voice. There is no app account, login, cloud sync or developer-operated server.</p><p>Camera access (<code>CAMERA</code>) is used only for the live magnifier preview, freezing a frame and on-device text recognition. Frozen images stay in memory only and are never saved automatically. When you tap Save, a JPEG copy is saved to <code>Pictures/DotoriMagnifier</code> (on Android 9 and earlier, <code>WRITE_EXTERNAL_STORAGE</code> is requested only when saving). When you tap Share, the app passes an already saved file or a temporary cache file via Android&#x27;s system share sheet to the app you pick, and subsequent handling follows that app&#x27;s policy. The app does not request location, microphone or contacts permissions.</p><p>Text recognition runs on-device on the unfiltered frozen frame using bundled ML Kit (<code>text-recognition-korean</code>); images and recognized text are never uploaded to a developer server or passed to ad requests, and recognized text is not logged. Read-aloud uses only installed offline device TTS voices, and can open the device&#x27;s voice data installer when offline voice data is missing. Preferences and operational notice read/display state and cache are stored only in app-private storage excluded from Android cloud backup and device transfer (<code>allowBackup=false</code>). Clearing app data or uninstalling deletes settings, notice records and temporary share cache; photos you saved to <code>Pictures/DotoriMagnifier</code>, copies already shared to other apps and third-party SDK records are separate.</p><p>Local recognition does not mean the entire app has zero data collection. ML Kit separately collects technical diagnostics and usage data, including installation identifiers, over HTTPS and documents no transfer to third parties. Banner ads appear only on Settings and Help (never on the magnifier, freeze or large-text screens) through Google AdMob and UMP; depending on your privacy choices, the ad SDK may collect and share approximate location from IP, app interactions, diagnostics and device or other IDs for advertising, analytics and fraud prevention over TLS. You can reopen advertising privacy options in Settings. Google Play In-App Updates and signed static operational notice checks from <code>droidactor.github.io</code> (GitHub Pages) also use HTTPS without attaching photos, recognized text, settings or device identifiers; GitHub may log standard access metadata such as IP addresses for security purposes.</p><p><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads data disclosure</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/magnifier/"><span class="dotori">Dotori</span> Magnifier</a></p></div>
+<div class="policy" id="privacy-bike"><h3><span class="dotori">Dotori</span> Korea Bike<span class="pkg-inline">com.droidactor.bike</span></h3><p>Effective date: 25 November 2026. <span class="dotori">Dotori</span> Korea Bike stores rides, ride memos, favorite paths, saved GPX routes, personal section progress and settings on your device. No account or sign-in is required, and there is no developer-operated server for ride data. National path, certification center and facility data are built into the app.</p><p>Precise location is requested when you start a ride or allow it on the Current Location · 119 screen. While a ride is recording, location is saved with time, accuracy, altitude, speed and heading, and is used on the device to follow a selected path, to warn when you leave it, to detect when you approach a certification center and to calculate distances to upcoming centers and facilities. A foreground location service and its notification, started by you, keep recording while the screen is off, with pause, resume and finish controls. Off-route and approach notifications can be turned off in Settings. The app does not request background location or physical activity permission.</p><p>The Current Location · 119 screen reads location only while it is open and does not save it as a ride. It shows your coordinates, Korea National Point Number, accuracy and measurement time. You can copy them, or open an editable text draft addressed to 119 in your messaging app; you add the situation and send it yourself. The app does not send messages or place calls on its own.</p><p>Rides, memos, favorites, section status, imported GPX copies, settings, notice status and caches are kept in app-private storage and are excluded from Android cloud backup and device transfer. Delete rides and saved GPX routes in the app; clear app storage or uninstall to remove all local data. GPX import and export use the Android file picker, and no broad storage or photo permission is requested. Files you export remain at the location you choose until you delete them there.</p><p>Google Maps displays the base map. Map requests may reveal the viewed area, including the area around your position, to Google. The Maps SDK collects request/device metadata, SDK crash information, IP addresses and a pseudonymous Maps identifier; map camera use can send pan/zoom interaction events. This is separate from your local ride database, which is not uploaded. If you choose to open a point in an external map app, that point&#x27;s coordinates and name are passed to the app you pick.</p><p>Google AdMob and UMP provide banner advertising and applicable privacy choices. Mobile Ads may collect and share approximate location inferred from IP, app interactions, diagnostics and device/account identifiers for ads, analytics and fraud prevention. Data is encrypted in transit. Ride routes and records are not passed to the ad SDK. Reopen available privacy options in Settings, and use Android settings to reset/delete the advertising ID. Deleting local app data does not delete data already held by Google.</p><p>Google Play update checks and signed operational notices from droidactor.github.io use HTTPS; these requests include no ride data. GitHub Pages and Google may process standard connection metadata such as IP addresses. The app checks whether the official MOIS Bicycle Happy Sharing app is installed so that it can open it with a normal launch or open its Google Play page; no ride data is passed to that app, to any government agency or to another third party. <span class="dotori">Dotori</span> Korea Bike is an independent app built on Korean public data. It does not represent and is not affiliated with MOIS, K-water or any other government agency, it is not the official certification app, and its personal section progress is separate from official cyber certification.</p><p><a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads data disclosure</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/bike/"><span class="dotori">Dotori</span> Korea Bike</a></p></div>
+<div class="policy" id="privacy-trail"><h3><span class="dotori">Dotori</span> Korea Trails<span class="pkg-inline">com.droidactor.trail</span></h3><p>Effective date: 26 November 2026. <span class="dotori">Dotori</span> Korea Trails stores walking tracks, memos, favorites, saved GPX files, personal course completion snapshots, version archives, step records and settings locally on your device. No account or sign-in is required, and there is no developer-operated server for walking records. Bundled official trail courses and verified facility coordinates are stored inside the app.</p><p>Precise location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) is requested when you start a walk or open the Current Location · 119 screen. While recording, location is saved with time, accuracy, altitude and speed, and used on-device for course following, off-route alerts, start/end approach notifications and distances to verified upcoming restrooms and tourist info centers. A foreground service (<code>FOREGROUND_SERVICE_LOCATION</code>, <code>FOREGROUND_SERVICE_HEALTH</code>) started by you keeps recording distance and steps with a notification while the screen is off. Background location (<code>ACCESS_BACKGROUND_LOCATION</code>) is not requested.</p><p>Physical activity permission (<code>ACTIVITY_RECOGNITION</code>) is optional and used only to measure Today steps (via device step counter and Google Play Services Recording API) and per-course walking steps separately; they are never summed, and denying this permission still allows full GPS distance recording. Notification permission (<code>POST_NOTIFICATIONS</code>) is used for active recording status, off-route alerts and start/end approach alerts. Official app buttons only launch Durunubi or Olle Pass normally and do not transfer your records. Current Location · 119 reads location only while open and prepares an editable 119 SMS draft only when you tap it.</p><p>All app data is kept in app-private storage excluded from Android cloud backup and device transfer (<code>allowBackup=false</code>). Deleting records inside the app or uninstalling deletes this local data. Network access is used for Google Maps tiles, Google AdMob/UMP banner ads (hidden in full-screen walking map mode), Google Play In-App Updates and signed static operational notices from <code>droidactor.github.io</code> (GitHub Pages). Map requests may reveal the viewed map area to Google; depending on your privacy choices, AdMob/UMP may process IP-derived approximate location, ad interactions, diagnostics and device identifiers over TLS, and GitHub may log standard access metadata for security.</p><p><a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads data disclosure</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/trail/"><span class="dotori">Dotori</span> Korea Trails</a></p></div>
+<div class="policy" id="privacy-noise"><h3><span class="dotori">Dotori</span> Sound Meter &amp; Spectrum<span class="pkg-inline">com.droidactor.noise</span></h3><p>Effective date: 26 November 2026. The microphone permission is used only while the Measure screen is visible on screen to calculate live sound levels (dB) and frequency band spectrum. Audio is analyzed in memory on this phone and discarded immediately; raw audio files are never recorded, saved or sent anywhere. Moving to the Records tab, opening Settings or Help, leaving the app, or turning the screen off closes the microphone (the app does not measure or record in the background). Interval session records that you start manually (1-second numeric summaries such as min/average/max dB, frequency band levels, calibration metadata and optional notes), calibration offset, app settings and notice read/cache state are kept only in the app&#x27;s private storage on this phone and are excluded from Android auto backup and device transfer. Deleting a record, clearing app data or uninstalling the app removes them from the device. Exporting a CSV file or summary image (PNG) happens only when you choose a save location or target app, and nothing is sent to a developer server. There is no developer account, server or cloud sync, and the app does not request location, camera, contacts or storage permissions. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from <code>droidactor.github.io</code> (GitHub Pages) over HTTPS to check for operational notices. This request does not include audio, measurement records, settings or device identifiers; GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Depending on your privacy choices, the ad SDK may process approximate location from the IP address, ad interactions, diagnostics and device IDs. Audio, measurement records and settings are not sent to the developer or the ad SDK. You can reopen the advertising privacy options in Settings. Privacy questions: droidactor@gmail.com.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/noise/"><span class="dotori">Dotori</span> Sound Meter &amp; Spectrum</a></p></div>
+    <div class="policy" id="privacy-textscanner"><h3><span class="dotori">Dotori</span> Text Scanner<span class="pkg-inline">com.droidactor.textscanner</span></h3><p>Effective date: 27 November 2026. <span class="dotori">Dotori</span> Text Scanner recognizes text on your device in an image you take with the camera, pick from your gallery or share from another app, and lets you copy or share the text blocks you pick. There is no developer account, login, cloud sync or developer-operated server.</p><p>Camera permission (<code>CAMERA</code>) is used only for taking photos. Photos you take stay in the app&#x27;s memory only and are never saved to your gallery or a file. A gallery photo is read only when you pick it in the system photo picker, and a shared image is read only with the permission granted by the app that shared it; the app requests no storage permission and does not keep a copy of the original. The app does not request location, microphone or contacts permissions.</p><p>Text recognition (OCR) runs on-device using bundled ML Kit (<code>text-recognition-korean</code>). Images and recognized text are never sent to a developer server or passed to ad requests, and recognized text is not logged. When you tap Copy, the picked text goes to the system clipboard; when you tap Share, it goes only to the app you choose in the system share sheet, and what happens next follows that receiving app&#x27;s policy. Local recognition does not mean the entire app has zero data collection: ML Kit separately collects technical diagnostics and usage information, including installation identifiers, over HTTPS and documents no transfer to third parties.</p><p>Join lines, shutter sound, font size, language, theme and screen orientation settings, notice read/display records and caches are kept only in this phone&#x27;s app-private storage and are excluded from Android cloud backup and device transfer (<code>allowBackup=false</code>). Photos and recognition results leave memory when you close the app or retake a photo, and clearing app data or uninstalling removes settings and notice records; text you already copied or shared and third-party SDK records are separate.</p><p>A single banner ad appears at the top of every screen; there are no full-screen or rewarded ads. Google AdMob and UMP, Google Play In-App Updates and operational notice checks may use the network. Depending on your privacy choices, the ad SDK may collect and share approximate location from IP, app interactions, diagnostics and device IDs for advertising, analytics and fraud prevention, encrypted in transit with TLS. You can reopen advertising privacy options in Settings. When you open the app or refresh notices in Settings, the app may fetch a signed static JSON file from <code>droidactor.github.io</code> (GitHub Pages) over HTTPS to check for operational notices. This request contains no photos, recognized text, settings or device identifiers; GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p><p><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads data disclosure</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety">Play update disclosures</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p><p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/textscanner/"><span class="dotori">Dotori</span> Text Scanner</a></p></div>
+    <div class="policy" id="privacy-pedometer">
+      <h3><span class="dotori">Dotori</span> Pedometer<span class="pkg-inline">com.droidactor.pedometer</span></h3>
+      <p>Effective date: 16 November 2026. <span class="dotori">Dotori</span> Pedometer records daily and named-interval steps and routes. Daily totals use the accountless Recording API on mobile in Google Play services and the phone's step sensors; the app subscribes only to step counts, not distance or calories. There is no account, sign-in, developer-operated history server or separate analytics service. Existing daily step history remains available without location history. When you enable daily or interval measurement, precise location is used to record its route.</p>
+      <p>Private device storage contains daily totals, synchronization time ranges, recording settings and gaps, display preferences, record names and references to original samples. Daily and interval route samples include coordinates, times, accuracy, speeds, altitudes, route segments, distance, duration and steps. Simultaneous measurements share samples; stopping either leaves the other running. Step and route records are not uploaded to a developer server or passed to the advertising SDK. Android cloud backup and device transfer are excluded. Finished interval records can be deleted in the app; samples still referenced by another record are retained. Clearing app storage or uninstalling removes local records and preferences, but not data held separately by Google services or advertising providers. Before daily automatic recording is turned off, available unsynced step history is saved and the subscription is ended; previously saved records remain. The Recording API retains up to ten days of provider history, subject to subscription, permissions and service availability.</p>
+      <p>Physical activity access (<code>ACTIVITY_RECOGNITION</code>) records and reads steps. Starting or resuming daily or interval measurement requests location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>); route recording requires precise location. A user-started foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>, <code>FOREGROUND_SERVICE_HEALTH</code>) continues recording with a notification while another app is open or the screen is off. Use the app to control measurement; after process termination or reboot interrupts recording, reopen the app to resume it. <code>POST_NOTIFICATIONS</code> is used where applicable. The app does not request <code>ACCESS_BACKGROUND_LOCATION</code>, contacts, camera, microphone or broad photo/storage access. Permissions can be revoked in Android Settings. Maps, advertising, consent, Play updates and signed operational notice checks use Internet/network access; the advertising SDK may merge <code>AD_ID</code>.</p>
+      <p>Google Maps SDK for Android displays maps and walking routes and requires a network connection. Map requests can reveal the area around your current position to Google. Google documents collection of request/device metadata, SDK crash information, IP addresses, a Maps SDK identifier and, depending on use, map interaction events. This is separate from uploading the walking-record database. See <a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure" rel="noopener">Maps SDK data disclosure</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+      <p>The Measure, Records and Settings tabs share one Google AdMob banner placement at the top, and Google UMP manages applicable advertising privacy choices. Google Mobile Ads may collect and share IP addresses (which may be used to estimate approximate location), app interactions, diagnostics and device or other identifiers (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google SDK disclosure</a>). When privacy options are available, reopen them in Settings → Privacy options; you can also reset or delete your advertising ID in Android Settings. Step and route records are not included in ad requests. The app also uses Google Play in-app updates (<a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety" rel="noopener">Play update disclosures</a>); step history is not attached to update requests.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/pedometer/"><span class="dotori">Dotori</span> Pedometer</a></p>
+    </div>
+    <div class="policy" id="privacy-lunar"><h4><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</h4><p>2026-11-12. Birth dates, conversion inputs, date ranges and extra holidays are processed on the device and are not sent to a developer server or ad SDK. Drafts use Android saved screen state; theme, language and orientation preferences stay local. Automatic backup and device transfer are excluded. There is no account, sign-in, calendar or location permission. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Under available privacy choices, advertising may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Reopen available choices in Settings. Clear app data or uninstall to remove local preferences.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/lunar/"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a></p></div>
+    <div class="policy" id="privacy-vault"><h4><span class="dotori">Dotori</span> File Vault</h4><p>2026-11-13. Files, file names, folders and previews are encrypted in the app&#x27;s private storage on this phone. Vault passwords, recovery keys and file contents are not sent to the developer or advertising SDK. Android handles fingerprint authentication; the app does not receive fingerprint images. There is no developer account or cloud sync. System pickers and Share provide access only to files you choose; broad storage, location, contacts, camera and microphone permissions are not requested. If you save a backup or export through a cloud document provider, that provider may upload it at your request. Files opened in another app may be copied by that app. Automatic Android backup and device transfer are excluded. Uninstalling or clearing app data deletes the local vault; only an earlier backup can restore it. External backups and exported files must be deleted where you saved them. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Under available privacy choices, the ad SDK may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Settings offers available advertising privacy options. Contact droidactor@gmail.com for privacy questions.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="/apps/vault/"><span class="dotori">Dotori</span> File Vault</a></p></div>
+    <div class="policy" id="privacy-qr"><h4><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</h4><p>2026-11-18. The camera view, photos and shared images are used only to read codes on this phone; they are not stored or sent anywhere. Scan history is kept only in the app&#x27;s private storage on this phone and is excluded from automatic Android backup and device transfer. You can turn off saving history in Settings, and history is deleted from the history screen or when you uninstall the app. Codes you create are made on this phone; creating a code does not use the network. Created codes for which you tap Share or Save to gallery are added to the same history. If you choose Save to gallery, the code image is saved to a photo album (DotoriQR). Apps with access to your photos can see it, and it stays after you uninstall the app, so delete it in your gallery. When you tap Look up product on a product barcode result, the barcode number is sent to Open Food Facts, Open Beauty Facts and Open Products Facts as needed. Those services also receive your IP address, app version and app language. Images, other QR content and scan history are not sent. Lookup never starts automatically. Product results are processed only in app memory, not in files or scan history. Up to 32 recent results are reused for 10 minutes. The providers process requests under their own <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>. The optional accessibility service is used only when you tap Share current Wi-Fi. After reading and accepting the explanation in the app, you must enable it yourself in Android settings. It temporarily reads network names, connection status, buttons, and other Wi-Fi settings screen content on the device, then taps the connected network and QR sharing button and stops. Screen information is not saved or sent anywhere, and content on other apps' screens is not read. Device authentication, saving the QR image, and sending it are not automated. You can turn the service off in Accessibility settings at any time. Access is optional: you can still create a QR code by entering the Wi-Fi name and password. There is no developer account, developer server or cloud sync. The only runtime permission requested is the camera; location, contacts, calendar, broad storage and microphone permissions are not requested. Saving a contact, event or Wi-Fi network, calling, texting, emailing, opening a map, searching the web and sharing hand the content to a system app or an app you choose, and that app&#x27;s own policy applies afterwards. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Under available privacy choices, the ad SDK may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Settings offers advertising privacy options. Contact droidactor@gmail.com for privacy questions.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="/apps/qr/"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a></p></div>
+    <div class="policy" id="privacy-counter"><h4><span class="dotori">Dotori</span> Tally Counter</h4><p>2026-11-14. Counts, counter names, undo history, the amount per finger count and feedback settings are kept only in the app&#x27;s private storage on this phone and are excluded from automatic Android backup and device transfer. They are deleted when you clear the app&#x27;s data or uninstall the app. There is no developer account, server or cloud sync. The app itself declares only VIBRATE, for count feedback; the ad SDK adds the network and advertising permissions listed in section 4. Location, camera, microphone, contacts and storage permissions are not requested. Sharing or copying results hands the text to the system share sheet or clipboard when you tap it, and the app you choose applies its own policy afterwards. Counts and counter names are not sent to the developer or the ad SDK. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Google AdMob/UMP and Play updates may use the network. Under available privacy choices, the ad SDK may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Settings offers advertising privacy options. Contact droidactor@gmail.com for privacy questions.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="/apps/counter/"><span class="dotori">Dotori</span> Tally Counter</a></p></div>
+    <div class="policy" id="privacy-light"><h4><span class="dotori">Dotori</span> Flashlight Camera</h4><p>2026-11-20. The flashlight turns on without camera permission. Camera permission is requested only when you open the photo screen; photos are saved only to the phone&#x27;s photo folder (Pictures/DotoriLight) and are not sent anywhere by the app. On Android 9 and earlier, storage permission is requested when a photo is saved. Sharing a photo hands it to the app you choose in the system share sheet, and that app&#x27;s own policy applies afterwards. Notification permission is used only to show that the flashlight is on and the time left on the timer. A foreground service keeps the light on while the screen is off, and a wake lock is held only while an auto-off timer runs. Brightness, timer, startup, shutter sound settings, and notice read/cache state are kept only in the app&#x27;s private storage on this phone and are excluded from automatic Android backup and device transfer. Clearing the app&#x27;s data or uninstalling the app deletes these settings and notice records; photos in Pictures/DotoriLight stay in your gallery until you delete them. There is no developer account, server or cloud sync. Location, microphone and contacts permissions are not requested. When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include photos, settings, or device identifiers; GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes. Photos and flashlight settings are not sent to the developer or the ad SDK. Google AdMob/UMP and Play updates may use the network. Under available privacy choices, the ad SDK may process IP-derived approximate location, ad interactions, diagnostics and device identifiers. Settings offers advertising privacy options. Contact droidactor@gmail.com for privacy questions.</p><p><a href="https://policies.google.com/privacy">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google SDK disclosure</a> · <a href="/apps/light/"><span class="dotori">Dotori</span> Flashlight Camera</a></p></div>
+
+    <div class="policy" id="privacy-seoulmetro">
+      <h3><span class="dotori">Dotori</span> Seoul Metro<span class="pkg-inline">com.droidactor.seoulmetro</span></h3>
+      <p>Effective date: 28 October 2026. <span class="dotori">Dotori</span> Seoul Metro displays a subway map and station names that are bundled with the app, and searches them on your device. Search text, selected stations and lines, and label choices are processed locally and are not sent to a developer-operated server or included in advertising requests. There is no account, journey tracking, saved search history or separate analytics service. Language and label preferences are saved locally. Android backup is disabled; clearing app data or uninstalling removes the app's local data.</p>
+      <p>With your permission, the app requests one location fix at startup or when you select Current location, and uses it only on your device to find the nearest station. Approximate location works too. Without permission or a fix, the initial map starts at Gangnam. Coordinates are not saved, sent to a developer server or included in advertising requests. There is no background location tracking; permission can be revoked in Android settings. Camera, microphone, contacts and broad storage access are not requested. The shared ad SDK adds the network and advertising permissions described in section 4. Links such as this policy open in your browser only when you tap them.</p>
+      <p>The app displays a Google AdMob banner at the top of the screen and uses Google UMP for applicable privacy choices, as described in section 3. Google Mobile Ads may collect and share IP-derived approximate location, app interactions, diagnostics and device identifiers for advertising, analytics and fraud prevention (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google's SDK disclosure</a>). Clearing app data does not delete data already held by Google. You can reopen the advertising privacy choices from Settings (gear) &rarr; Privacy choices. A house promo banner may open another <span class="dotori">Dotori</span> product page when selected. No interstitial or rewarded ads are used.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p>Questions: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.</p>
+      <p><a href="/apps/seoulmetro/">Product details</a></p>
+    </div>
+
+    <div class="policy" id="privacy-remote">
+      <h3><span class="dotori">Dotori</span> PC Video Remote<span class="pkg-inline">com.droidactor.bt_remote</span></h3>
+      <p>Effective date: 12 November 2026. <span class="dotori">Dotori</span> PC Video Remote (com.droidactor.bt_remote) sends the media shortcut keys you select directly to your chosen PC over Bluetooth HID. Key inputs and host history are not sent to a developer-operated server or to the advertising SDK. There is no app account or separate analytics service.</p>
+      <p>The selected host address and name, connection history and app preferences are kept in private storage on the phone to restore connections. Android cloud backup is disabled. Device-to-device transfer behavior can vary with the Android version and device manufacturer. Clearing app data or uninstalling removes these local records and preferences. Bluetooth permissions support pairing and connecting; a foreground service and its notification maintain the selected connection. The app does not request location, contacts, camera, microphone or broad storage access.</p>
+      <p>One Google AdMob banner placement and Google UMP privacy messaging are included. Google Mobile Ads may collect and share IP-derived approximate location, app interactions, diagnostics and device or other identifiers for advertising, analytics and fraud prevention. Host information and key inputs are not passed to the advertising SDK. Where required, ad requests wait for the applicable consent flow; available privacy choices can be reopened in Settings. Clearing local app data does not delete information held separately by Google.</p>
+      <p>Google Play in-app updates may process device metadata, app version and installed module lists over encrypted transport to check for updates and download an update with your approval. Bluetooth host history and key inputs are not included in update requests.</p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+      <p><a href="https://policies.google.com/privacy" rel="noopener">Google privacy policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google SDK disclosure</a> · <a href="https://developer.android.com/guide/playcore/in-app-updates#data-safety" rel="noopener">Play update disclosures</a> · <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> · <a href="/apps/remote/"><span class="dotori">Dotori</span> PC Video Remote</a></p>
+    </div>
+
+    <div class="policy" id="privacy-unitconverter">
+      <h3><span lang="ko">단위 변환기</span><span class="pkg-inline">com.app.unitconverter</span></h3>
+      <p>
+        The app converts the numbers you type from one unit to another. Those numbers stay on your
+        device. There is no account, no sign-in and no server of ours to send them to, and
+        uninstalling the app removes them. The app asks for no location permission.
+      </p>
+      <p>
+        Banner ads are shown. Google serves them, and what the Google Mobile Ads SDK
+        collects for that purpose is described in section 3 above.
+      </p>
+      <p>When you open the app or manually refresh notices in Settings, the app may fetch a signed static JSON file from droidactor.github.io (GitHub Pages) over HTTPS to check for operational notices. This request does not include app content, settings, accounts, or device identifiers, and notice read/display records and cache stay only in the app&#x27;s private storage on this device (removed when clearing app data or uninstalling). GitHub, as the hosting provider, may log standard access metadata such as IP addresses for security purposes.</p>
+    </div>
+
+    <h3>8. Changes, and contact</h3>
+    <p>
+      If this policy changes, the updated version is posted on this page with a new date
+      above. Questions about privacy go to
+      <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a>.
+    </p>
+  </section>
+
+  <footer>
+    <p>Android apps by droidactor.</p>
+    <p><a href="/apps/">Apps</a> · <a href="/manual/">User manuals</a> · <a href="/tech-notes/">Tech notes</a> · <a href="/blog/">Field notes</a> · <a href="/ko/privacy/" hreflang="ko" lang="ko">한국어</a> · <a href="/app-ads.txt">app-ads.txt</a></p>
+    <p class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
