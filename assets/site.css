@@ -449,3 +449,163 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 @media (max-width: 600px) {
   .manual-toc ol { columns: 1; }
 }
+
+/* ---- home page (body.home) ------------------------------------------------ */
+/* Only / and /ko/ carry body.home. The home is the one page laid out wider than the
+   880px reading column, so the apps grid gets three columns; the long-form support and
+   privacy text below it is held back to the reading width so its lines stay readable. */
+.home .wrap { max-width: 1080px; }
+/* Korean wraps between words, not mid-word ("튜너·메트 / 로놈"); no effect on English. */
+.home { word-break: keep-all; overflow-wrap: break-word; }
+.home #support > *, .home .legal > * { max-width: 840px; }
+
+/* Header menu — home only. Hidden on phones, where the hero button and the footer
+   links cover the same ground. */
+.menu { display: flex; gap: 18px; margin: 0 8px 0 auto; font-size: 14px; }
+.menu a { color: var(--fg-dim); text-decoration: none; }
+.menu a:hover { color: var(--fg); }
+@media (max-width: 640px) { .menu { display: none; } }
+
+/* Hero: copy on the left, a mosaic of app icons on the right. */
+.home-hero {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 44px; align-items: center;
+  padding: 64px 0 56px; border-bottom: 1px solid var(--line);
+}
+.home-hero .kicker { margin: 0 0 14px; font-size: 14px; font-weight: 600; color: var(--fg-dim); }
+.home-hero h1 {
+  margin: 0 0 16px; font-size: clamp(30px, 4.4vw, 46px);
+  line-height: 1.14; letter-spacing: -0.025em;
+}
+.home-hero .sub { margin: 0 0 20px; max-width: 52ch; color: var(--fg-dim); font-size: 18px; }
+.trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; }
+.trust li {
+  margin: 0; padding: 4px 12px; font-size: 13px; color: var(--fg-dim);
+  background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px;
+}
+.trust li::before { content: "✓"; margin-right: 6px; color: var(--accent); font-weight: 700; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.btn {
+  display: inline-block; padding: 11px 22px; border-radius: 10px;
+  background: var(--accent); color: var(--bg); font-weight: 700; text-decoration: none;
+}
+.btn:hover { filter: brightness(1.08); }
+/* The badge PNG carries its own clear space, so 56px renders about as tall as .btn. */
+.cta .play-badge img { height: 56px; }
+
+.mosaic {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;
+  padding: 26px 26px 38px; border: 1px solid var(--line); border-radius: 24px;
+  background: var(--bg-soft);
+  background:
+    radial-gradient(circle at 18% 12%, color-mix(in srgb, var(--dot-5) 24%, transparent), transparent 55%),
+    radial-gradient(circle at 88% 85%, color-mix(in srgb, var(--dot-6) 22%, transparent), transparent 55%),
+    radial-gradient(circle at 85% 8%, color-mix(in srgb, var(--dot-2) 16%, transparent), transparent 50%),
+    var(--bg-soft);
+}
+.mosaic img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1;
+  border-radius: 22%; box-shadow: 0 6px 18px rgb(0 0 0 / 0.28);
+}
+.mosaic img:nth-child(even) { transform: translateY(12px); }
+
+/* App icons everywhere on the home use the launcher-like rounded square. */
+.home .ico { flex: none; width: 48px; height: 48px; border-radius: 22%; }
+
+/* Featured: three large cards with the top of a phone screenshot peeking up. */
+/* Wide screens put every featured card on one row, however many there are (three or
+   four read well); narrower screens fall back to two columns, then one. */
+.feats { display: grid; gap: 18px; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+@media (max-width: 960px) { .feats { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .feats { grid-template-columns: minmax(0, 1fr); } }
+.feat {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: 16px;
+}
+.feat-shot {
+  display: block; height: 290px; overflow: hidden; padding: 24px 24px 0;
+  background: var(--bg-soft);
+  background:
+    radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
+    var(--bg-soft);
+  border-bottom: 1px solid var(--line);
+}
+.feat-shot img {
+  display: block; width: 64%; max-width: 220px; height: auto; margin: 0 auto;
+  border: 1px solid var(--line); border-bottom: 0; border-radius: 14px 14px 0 0;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.3);
+}
+.feat-body {
+  flex: 1; display: grid; grid-template-columns: 48px minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto; /* links sit on the card's bottom edge in every card */
+  column-gap: 12px; padding: 18px 20px 20px;
+}
+.feat-body h3 { align-self: center; margin: 0; font-size: 18px; line-height: 1.3; }
+.feat-body h3 a, .app h4 a { color: var(--fg); text-decoration: none; }
+.feat-body h3 a:hover, .app h4 a:hover { text-decoration: underline; }
+.feat-body p { grid-column: 1 / -1; margin: 12px 0 14px; color: var(--fg-dim); font-size: 14.5px; }
+.feat-body .links { grid-column: 1 / -1; }
+
+/* Category chips and category blocks. The six dot colours reuse the Dotori wordmark. */
+.cat-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px; }
+.cat-nav a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px;
+  font-size: 14px; color: var(--fg); text-decoration: none;
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: 999px;
+}
+.cat-nav a:hover { border-color: var(--accent-dim); }
+.cat-nav i, .cat-head i { flex: none; display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+.c1 { background: var(--dot-1); } .c2 { background: var(--dot-2); } .c3 { background: var(--dot-3); }
+.c4 { background: var(--dot-4); } .c5 { background: var(--dot-5); } .c6 { background: var(--dot-6); }
+
+.cat { padding: 14px 0 26px; }
+.cat-head { margin: 0 0 14px; }
+.cat-head h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 4px; font-size: 21px; }
+.cat-head p { margin: 0; color: var(--fg-dim); font-size: 14.5px; }
+
+.apps { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.app {
+  display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px;
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.app:hover { border-color: var(--accent-dim); }
+.app-body { flex: 1; min-width: 0; align-self: stretch; display: flex; flex-direction: column; }
+.app h4 { margin: 2px 0 4px; font-size: 15.5px; line-height: 1.35; }
+.app p { flex: 1; margin: 0 0 10px; color: var(--fg-dim); font-size: 13.5px; line-height: 1.5; }
+.app.wide { grid-column: 1 / -1; }
+.app.mini { align-items: center; }
+.app.mini h4 { margin-bottom: 6px; }
+
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 13px; }
+/* Text link to the store listing. The official badge artwork appears once, in the hero;
+   a plain labelled link keeps 48 cards from turning into a wall of badges. It stays plain
+   text on purpose — no border or button shape — so it never reads as a home-made Play
+   badge, which Google's badge guidelines forbid. */
+.gp { font-weight: 600; text-decoration: none; }
+.gp::after { content: " ↗"; }
+.gp:hover { text-decoration: underline; }
+
+/* Guides strip */
+.guides { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+.guide {
+  display: block; padding: 18px 20px; color: var(--fg-dim); text-decoration: none; font-size: 14px;
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.guide strong { display: block; margin-bottom: 4px; color: var(--fg); font-size: 17px; }
+.guide strong::after { content: " →"; color: var(--accent); }
+.guide:hover { border-color: var(--accent-dim); }
+
+/* Privacy policy copy kept for clients without JS (see the comment at the top of
+   index.html). Wording, size and colour stay as on /privacy/: apps whose Play listing still
+   points at /#privacy-<key> are reviewed against this copy, so it must not be de-emphasised.
+   Only the per-app link list is set in columns. */
+.privacy-moved { columns: 3 220px; column-gap: 28px; }
+.privacy-moved li { break-inside: avoid; margin-bottom: 4px; }
+
+@media (max-width: 760px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 40px 0 36px; }
+  .mosaic { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; padding: 14px; border-radius: 16px; }
+  .mosaic img:nth-child(n+9) { display: none; }
+  .mosaic img:nth-child(even) { transform: none; }
+  .feat-shot { height: 210px; }
+}

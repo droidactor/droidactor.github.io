@@ -14,19 +14,24 @@
        change that copy together with /privacy/.
     3. the host for /app-ads.txt (that file lives at the repo root, not here)
 
+  Layout (2026-12-13): hero, #featured (hand-picked <article class="feat"> cards), #apps (one
+  <div class="cat"> per category, one <article class="app"> per app), #guides, #support, then the
+  privacy copy above. The official Google Play badge appears once, in the hero (developer page);
+  app cards link to the store with a plain text link, <a class="gp">Google Play</a>.
+
   Do not rename or remove the #privacy-* ids (installed apps and older store listings open them) or
   #data-deletion (Mobile docs and the policy text link to it).
 
   When an app goes live, do all of this for it — wifi-scout went live 2026-08-10 and is the
   worked example to copy from:
-    - replace its <span class="badge soon">Coming soon</span> with the Google Play badge:
-      <a class="play-badge"> around assets/google-play-badge-{en,ko}.png, pointing at
-      play.google.com/store/apps/details?id=<package>&hl=en (hl=ko under /ko/).
-      Write the separator as &amp;hl= inside an HTML attribute; never &amp; inside a
+    - here and in /ko/index.html, replace the app card's <span class="badge soon">Coming soon</span>
+      (출시 예정 under /ko/) with the text link <a class="gp" href="...">Google Play</a>, pointing at
+      play.google.com/store/apps/details?id=<package>&hl=en&referrer=utm_source%3Dsite (hl=ko under /ko/).
+      Write the separator as &amp; inside an HTML attribute; never &amp; inside a
       <script type="application/ld+json"> block, which is not entity-decoded.
-      The badge PNG is -en on this tree, -ko under /ko/.
-    - here, in /ko/index.html, and on both product pages for that app — where the spec
-      table's Status row also stops saying "Not yet published on Google Play"
+    - on both product pages for that app, replace it with the Google Play badge:
+      <a class="play-badge"> around assets/google-play-badge-{en,ko}.png (-en on the English tree,
+      -ko under /ko/) — the spec table's Status row also stops saying "Not yet published on Google Play"
     - also at the end of .manual-actions on both user manuals for that app, and in the
       closing CTA box of every blog post that lands on that app — the manuals are the ones
       that get forgotten, and the number of blog posts differs per app (wifi-scout has three,
@@ -39,7 +44,7 @@
     - the store URL is fixed by the package name alone, so it can be written before the app
       is public — but it 404s for the public until then, which is why the badge goes up only
       once the app is actually live on production
-  Still Coming soon (store URL 404 on 2026-12-02): yt-downloader, macropad.
+  Still Coming soon on 2026-12-13: yt-downloader, clock.
   bike, magnifier and daejeonmetro returned 200 in both English and Korean on 2026-12-02.
 -->
 <html lang="en">
@@ -80,7 +85,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dotori apps — free Android apps by droidactor">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261213-home">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,6 +124,12 @@
       "@type": "ItemList",
       "name": "Android apps by droidactor",
       "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dotori GPS Tracker",
+          "url": "https://droidactor.github.io/apps/gps/"
+        },
         {
           "@type": "ListItem",
           "position": 2,
@@ -407,11 +418,17 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 
 <header class="top">
   <div class="wrap">
     <div class="brand"><a href="/">droid<span>actor</span></a></div>
+    <nav class="menu" aria-label="Site">
+      <a href="#apps">Apps</a>
+      <a href="#guides">Guides</a>
+      <a href="/blog/">Blog</a>
+      <a href="#support">Support</a>
+    </nav>
     <nav class="langs" aria-label="Language">
       <a class="lang-btn" href="/" aria-current="page" hreflang="en">EN</a>
       <a class="lang-btn" href="/ko/" hreflang="ko" lang="ko">한국어</a>
@@ -421,307 +438,530 @@
 
 <div class="wrap">
 
-  <div class="hero">
-    <h1>Small Android tools that do one thing well.</h1>
-    <p>Bluetooth HID remotes and on-site network utilities. No accounts, no sign-in,
-      and no server of ours that your data passes through.</p>
+  <div class="home-hero">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dotori">Dotori</span> apps by droidactor</p>
+      <h1>Android apps with no account and no subscription.</h1>
+      <p class="sub">No server of ours that your data passes through. Small tools that each do one job well — remotes, scanners, music, maps and everyday utilities.</p>
+      <ul class="trust">
+        <li>Every feature free</li>
+        <li>No in-app purchase</li>
+        <li>40+ apps</li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="#apps">Browse apps</a>
+        <a class="play-badge" href="https://play.google.com/store/apps/developer?id=Dotori+Collector&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="/assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
+      </div>
+    </div>
+    <!-- Decorative. The last eight are hidden under 760px; lazy keeps phones from downloading them. -->
+    <div class="mosaic" aria-hidden="true">
+      <img src="/assets/icons/bt-keyboard.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/sheetplayer.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/koreametro.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/tuner.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/compass.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/receipt.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/hangul.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/mountain.png" width="64" height="64" alt="" decoding="async" fetchpriority="low">
+      <img src="/assets/icons/qr.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/calc.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/noise.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/seoulmetro.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/idphoto.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/hud.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/bike.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+      <img src="/assets/icons/magnifier.png" width="64" height="64" alt="" decoding="async" fetchpriority="low" loading="lazy">
+    </div>
   </div>
 
+  <!-- ==================== FEATURED ==================== -->
+  <!-- Featured apps: one <article class="feat"> each, shown in this order on one row on wide
+       screens. Swap or reorder freely; three or four cards need no CSS change. -->
+  <section id="featured">
+    <h2>Featured</h2>
+    <div class="feats">
+      <article class="feat">
+        <a class="feat-shot" href="/apps/musicalnote/"><img src="/assets/shots/musicalnote/en-US/en-01-home.webp" width="800" height="1422" alt="Import audio or record a melody" loading="lazy" decoding="async"></a>
+        <div class="feat-body">
+          <img class="ico" src="/assets/icons/musicalnote.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+          <h3><a href="/apps/musicalnote/"><span class="dotori">Dotori</span> Music Notes</a></h3>
+          <p>Turn an unaccompanied melody into a score draft. Edit, listen and export MIDI, MusicXML or PDF.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/musicalnote/">Details</a></div>
+        </div>
+      </article>
+      <article class="feat">
+        <a class="feat-shot" href="/apps/alarm/"><img src="/assets/shots/alarm/en-US/01-alarm-list.webp" width="800" height="1422" alt="Tap a quick nap duration on the main screen" loading="lazy" decoding="async"></a>
+        <div class="feat-body">
+          <img class="ico" src="/assets/icons/alarm.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+          <h3><a href="/apps/alarm/"><span class="dotori">Dotori</span> Alarm Clock</a></h3>
+          <p>Tap a quick nap duration on the main screen. Customize each alarm's snooze settings and preview upcoming ring times.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.alarm&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/alarm/">Details</a></div>
+        </div>
+      </article>
+      <article class="feat">
+        <a class="feat-shot" href="/apps/tuner/"><img src="/assets/shots/tuner/en-US/04-metronome.webp" width="800" height="1422" alt="Metronome at 120 BPM in 4/4 with subdivisions and sounds" loading="lazy" decoding="async"></a>
+        <div class="feat-body">
+          <img class="ico" src="/assets/icons/tuner.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+          <h3><a href="/apps/tuner/"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a></h3>
+          <p>Tune guitar, ukulele, bass, violin, viola or cello, and practice with a steady metronome.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.tuner&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/tuner/">Details</a></div>
+        </div>
+      </article>
+      <article class="feat">
+        <a class="feat-shot" href="/apps/noise/"><img src="/assets/shots/noise/en-US/en-01-measure.webp" width="800" height="1422" alt="Live decibel readout, 60-second trend graph and Low/Mid/High bands" loading="lazy" decoding="async"></a>
+        <div class="feat-body">
+          <img class="ico" src="/assets/icons/noise.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+          <h3><a href="/apps/noise/"><span class="dotori">Dotori</span> Sound Meter &amp; Spectrum</a></h3>
+          <p>A decibel meter (dBA, dBC, dBZ) with a 60-second history, spectrum bands and CSV export. No raw audio is saved.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.noise&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/noise/">Details</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- ==================== APPS ==================== -->
+  <!-- Apps by category. A new app gets one <article class="app"> in its <div class="cat">
+       (README "고칠 때"). The Korea Metro card is .wide and the city metro apps are .mini. -->
   <section id="apps">
     <h2>Apps</h2>
-    <p class="lead">All apps are Android. Published apps link straight to Google Play; the rest get a link as they go live.</p>
-
-    <div class="cards">
-
-      <article class="card"><div class="icon" aria-hidden="true">📍</div><h3><a href="/apps/gps/"><span class="dotori">Dotori</span> GPS Tracker</a></h3><p class="pkg">com.droidactor.gps</p><p class="desc">Trail maps and recipient map choices. Trip step recording is coming in an upcoming update.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.gps&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" alt="Get it on Google Play" height="60"></a><a href="/apps/gps/">Details</a><a href="/privacy/#privacy-gps">Privacy</a></div></article>
-<article class="card">
-        <div class="icon" aria-hidden="true">⌨️</div>
-        <h3><a href="/apps/bt-keyboard/"><span class="dotori">Dotori</span> Bluetooth Keyboard</a></h3>
-        <div class="pkg">com.droidactor.bt_keyboard</div>
-        <p class="desc">
-          Turns the phone into a Bluetooth HID keyboard and mouse, so a PC or TV can be
-          driven with nothing installed on the other side. Includes a trackpad, horizontal scroll and
-          Korean jamo-decomposed key transmission.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_keyboard&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/bt-keyboard/">Details</a>
-          <a href="/privacy/#privacy-keyboard">Privacy</a>
+    <p class="lead">Grouped by what they help you do. Each name opens the product page with requirements, privacy and support.</p>
+    <nav class="cat-nav" aria-label="App categories">
+      <a href="#remotes"><i class="c1"></i>PC &amp; TV remotes</a>
+      <a href="#camera"><i class="c2"></i>Camera &amp; scanners</a>
+      <a href="#sound"><i class="c3"></i>Sound &amp; music</a>
+      <a href="#outdoors"><i class="c4"></i>Outdoors &amp; GPS</a>
+      <a href="#subway"><i class="c5"></i>Subway maps</a>
+      <a href="#everyday"><i class="c6"></i>Everyday tools</a>
+      <a href="#learn"><i class="c1"></i>Learn</a>
+      <a href="#network"><i class="c2"></i>Network tools</a>
+    </nav>
+    <div class="cat" id="remotes">
+      <div class="cat-head"><h3><i class="c1"></i>PC &amp; TV remotes</h3><p>Use your phone as a Bluetooth HID keyboard, mouse, presenter or remote. The PC, tablet or TV needs nothing installed.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/bt-keyboard.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/bt-keyboard/"><span class="dotori">Dotori</span> Bluetooth Keyboard</a></h4>
+          <p>Use your phone as a Bluetooth keyboard and trackpad for a PC, TV or tablet.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_keyboard&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/bt-keyboard/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">📊</div>
-        <h3><a href="/apps/bt-ppt/"><span class="dotori">Dotori</span> Bluetooth PPT Remote</a></h3>
-        <div class="pkg">com.droidactor.bt_ppt</div>
-        <p class="desc">
-          A presentation clicker, deliberately limited to five actions over Bluetooth HID — next,
-          previous, start from the beginning, start from the current slide, and exit. Nothing to
-          mis-tap while you are speaking.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_ppt&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/bt-ppt/">Details</a>
-          <a href="/privacy/#privacy-ppt">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/bt-mouse.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/bt-mouse/"><span class="dotori">Dotori</span> Bluetooth Mouse</a></h4>
+          <p>A Bluetooth mouse with a trackpad, three buttons and two-way scrolling.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_mouse2&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/bt-mouse/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">🖱️</div>
-        <h3><a href="/apps/bt-mouse/"><span class="dotori">Dotori</span> Bluetooth Mouse</a></h3>
-        <div class="pkg">com.droidactor.bt_mouse2</div>
-        <p class="desc">
-          Turns the phone into a Bluetooth HID mouse with a trackpad, three buttons, vertical and
-          horizontal scrolling and adjustable pointer sensitivity.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_mouse2&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/bt-mouse/">Details</a>
-          <a href="/privacy/#privacy-mouse">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/bt-ppt.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/bt-ppt/"><span class="dotori">Dotori</span> Bluetooth PPT Remote</a></h4>
+          <p>A presentation clicker limited to the five slideshow actions you need.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_ppt&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/bt-ppt/">Details</a></div>
         </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">🔢</div>
-        <h3><a href="/apps/numpad/"><span class="dotori">Dotori</span> Bluetooth Numpad</a></h3>
-        <div class="pkg">com.droidactor.bt_numpad</div>
-        <p class="desc">
-          The 17 keys a tenkeyless keyboard leaves out, sent over Bluetooth HID. Reads the host's own
-          Num Lock and Caps Lock lights instead of guessing.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_numpad&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/numpad/">Details</a>
-          <a href="/privacy/#privacy-numpad">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/numpad.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/numpad/"><span class="dotori">Dotori</span> Bluetooth Numpad</a></h4>
+          <p>The 17 numpad keys a tenkeyless keyboard leaves out.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_numpad&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/numpad/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">📡</div>
-        <h3><a href="/apps/wifi-scout/"><span class="dotori">Dotori</span> WiFi Scanner</a></h3>
-        <div class="pkg">com.droidactor.wifi_scout</div>
-        <p class="desc">
-          Sweeps the private subnet of the Wi-Fi you are on and identifies which devices
-          answer, listing each as IP, kind and note. Built for walking into an unfamiliar site.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.wifi_scout&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/wifi-scout/">Details</a>
-          <a href="/privacy/#privacy-wifi">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/macropad.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/macropad/"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></h4>
+          <p>Custom Bluetooth shortcuts and key sequences for your PC.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_macropad&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/macropad/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">🔐</div>
-        <h3><a href="/apps/ssh-scout/"><span class="dotori">Dotori</span> SSH Terminal</a></h3>
-        <div class="pkg">com.droidactor.ssh_scout</div>
-        <p class="desc">
-          SSH connections, a terminal, and trust-on-first-use host key management.
-          Can be entered straight from a <span class="dotori">Dotori</span> WiFi Scanner result via deep link.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.ssh_scout&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/ssh-scout/">Details</a>
-          <a href="/privacy/#privacy-ssh">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/remote.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/remote/"><span class="dotori">Dotori</span> PC Video Remote</a></h4>
+          <p>A Bluetooth remote for YouTube in your PC's browser.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_remote&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/remote/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">🏛️</div>
-        <h3><a href="/apps/roman/"><span class="dotori">Dotori</span> Roman Numerals</a></h3>
-        <div class="pkg">com.droidactor.roman</div>
-        <p class="desc">
-          Converts Arabic and Roman numerals both ways as you type, with the classical overline for
-          values past 3999 and a help page that teaches the notation.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.roman&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/roman/">Details</a>
-          <a href="/privacy/#privacy-roman">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/lgtv.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/lgtv/"><span class="dotori">Dotori</span> LG TV Remote</a></h4>
+          <p>Drive an LG webOS TV over the local network instead of infrared.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.lgtv&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/lgtv/">Details</a></div>
         </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">💱</div>
-        <h3><a href="/apps/currency/"><span class="dotori">Dotori</span> Currency Converter</a></h3>
-        <div class="pkg">com.droidactor.currency</div>
-        <p class="desc">
-          Converts 30 currencies at once at the European Central Bank's official daily rates. Edit any
-          row and the rest follow; the stored rates keep working offline.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.currency&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/currency/">Details</a>
-          <a href="/privacy/#privacy-currency">Privacy</a>
+      </div>
+    </div>
+    <div class="cat" id="camera">
+      <div class="cat-head"><h3><i class="c2"></i>Camera &amp; scanners</h3><p>Read receipts, business cards, text and codes on your device, make ID photos, and magnify or light up what is in front of you.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/textscanner.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/textscanner/"><span class="dotori">Dotori</span> Text Scanner</a></h4>
+          <p>Tap just the text blocks you need in a photo and copy them, on your device.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.textscanner&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/textscanner/">Details</a></div>
         </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">⬇️</div>
-        <h3><a href="/apps/yt-downloader/"><span class="dotori">Dotori</span> YouTube Downloader</a></h3>
-        <div class="pkg">com.droidactor.ytdownloader</div>
-        <p class="desc">
-          Downloads videos and playlists to the location you choose. Requests go from your
-          device to the source directly — never through a server of ours.
-        </p>
-        <div class="foot">
-          <span class="badge soon">Coming soon</span>
-          <a href="/apps/yt-downloader/">Details</a>
-          <a href="/privacy/#privacy-ytdl">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/receipt.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/receipt/"><span class="dotori">Dotori</span> Receipt Scanner</a></h4>
+          <p>Read receipts on your device and share confirmed records as CSV.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.receipt&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/receipt/">Details</a></div>
         </div>
       </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true">📺</div>
-        <h3><a href="/apps/lgtv/"><span class="dotori">Dotori</span> LG TV Remote</a></h3>
-        <div class="pkg">com.droidactor.lgtv</div>
-        <p class="desc">
-          A remote for LG webOS TVs that drives the set over the local network instead of
-          infrared — trackpad pointer, keys, direct channel entry and power through the TV's own
-          control protocol. Text entry is out of scope for the first version.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.lgtv&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/lgtv/">Details</a>
-          <a href="/privacy/#privacy-lgtv">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/namecard.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/namecard/"><span class="dotori">Dotori</span> Business Card Scanner</a></h4>
+          <p>Read business cards on your device and add them to Contacts.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.namecard&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/namecard/">Details</a></div>
         </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">📏</div>
-        <h3><a href="/apps/unit/"><span class="dotori">Dotori</span> Unit Converter</a></h3>
-        <div class="pkg">com.droidactor.unit</div>
-        <p class="desc">
-          Choose from eight categories and compare units on one screen, with automatic unit selection and Korean traditional measures. Conversion works offline from first use.
-        </p>
-        <div class="foot">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.unit&amp;hl=en&amp;referrer=utm_source%3Dsite"><img
-            src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a>
-          <a href="/apps/unit/">Details</a>
-          <a href="/privacy/#privacy-unit">Privacy</a>
+      <article class="app">
+        <img class="ico" src="/assets/icons/qr.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/qr/"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a></h4>
+          <p>Scan QR codes and barcodes, and see where a link goes before you open it.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.qr&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/qr/">Details</a></div>
         </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/receipt.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/receipt/"><span class="dotori">Dotori</span> Receipt Scanner</a></h3>
-        <div class="pkg">com.droidactor.receipt</div>
-        <p class="desc">Read Korean and English receipts on your device, review amounts and currencies, and share confirmed records as CSV. This month’s totals stay separate by currency.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.receipt&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/receipt/">Details</a><a href="/privacy/#privacy-receipt">Privacy</a></div>
+      <article class="app">
+        <img class="ico" src="/assets/icons/idphoto.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/idphoto/"><span class="dotori">Dotori</span> ID Photo Maker</a></h4>
+          <p>Crop a portrait to Korean passport, driver's license and ID card sizes.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.idphoto&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/idphoto/">Details</a></div>
+        </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/namecard.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/namecard/"><span class="dotori">Dotori</span> Business Card Scanner</a></h3>
-        <div class="pkg">com.droidactor.namecard</div>
-        <p class="desc">Read Korean and English business cards on your device, review each detail, then add it to Contacts or share a vCard. Card data stays in the app.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.namecard&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/namecard/">Details</a><a href="/privacy/#privacy-namecard">Privacy</a></div>
+      <article class="app">
+        <img class="ico" src="/assets/icons/magnifier.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/magnifier/"><span class="dotori">Dotori</span> Magnifier</a></h4>
+          <p>A large-button magnifier with LED light, color filters and read-aloud.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.magnifier&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/magnifier/">Details</a></div>
+        </div>
       </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/idphoto.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/idphoto/"><span class="dotori">Dotori</span> ID Photo Maker</a></h3>
-        <div class="pkg">com.droidactor.idphoto</div>
-        <p class="desc">Crop a portrait to Korean passport, driver’s license and ID card sizes on your device, then save it to your gallery or as a 4×6 print sheet.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.idphoto&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/idphoto/">Details</a><a href="/privacy/#privacy-idphoto">Privacy</a></div>
+      <article class="app">
+        <img class="ico" src="/assets/icons/light.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/light/"><span class="dotori">Dotori</span> Flashlight Camera</a></h4>
+          <p>Keep the flashlight on while you take photos.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.light&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/light/">Details</a></div>
+        </div>
       </article>
-      <article class="card"><div class="icon" aria-hidden="true">·−·</div><h3><a href="/apps/morse/"><span class="dotori">Dotori</span> Morse</a></h3><div class="pkg">com.droidactor.morse</div><p class="desc">Read International, Korean and Japanese Morse from sound, taps or text.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.morse&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/morse/">Details</a><a href="/privacy/#privacy-morse">Privacy</a></div></article>
+      </div>
+    </div>
+    <div class="cat" id="sound">
+      <div class="cat-head"><h3><i class="c3"></i>Sound &amp; music</h3><p>Tune and keep time, measure sound, decode Morse, and turn a melody or a printed score into notes you can edit.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/sheetplayer.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/sheetplayer/"><span class="dotori">Dotori</span> Sheet Music Scanner</a></h4>
+          <p>Scan printed single-line sheet music, play it back and fix wrong notes.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.sheetplayer&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/sheetplayer/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/musicalnote.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/musicalnote/"><span class="dotori">Dotori</span> Music Notes</a></h4>
+          <p>Turn an unaccompanied melody into a score draft you can edit.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/musicalnote/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/tuner.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/tuner/"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a></h4>
+          <p>A chromatic and instrument tuner with a steady metronome.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.tuner&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/tuner/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/noise.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/noise/"><span class="dotori">Dotori</span> Sound Meter &amp; Spectrum</a></h4>
+          <p>A decibel meter (dBA, dBC, dBZ) with spectrum view and CSV export.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.noise&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/noise/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/morse.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/morse/"><span class="dotori">Dotori</span> Morse</a></h4>
+          <p>Read International, Korean and Japanese Morse from sound, taps or text.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.morse&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/morse/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cat" id="outdoors">
+      <div class="cat-head"><h3><i class="c4"></i>Outdoors &amp; GPS</h3><p>Hiking, cycling and walking routes across Korea, plus a compass, a speedometer HUD and a step counter.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/mountain.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/mountain/"><span class="dotori">Dotori</span> Korea Hiking</a></h4>
+          <p>100 Korean mountains and 607 courses, with hike recording and GPX import.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.mountain&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/mountain/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/bike.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/bike/"><span class="dotori">Dotori</span> Korea Bike</a></h4>
+          <p>Korea's 13 cross-country bike paths, with path following and certification centers.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.bike&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/bike/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/trail.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/trail/"><span class="dotori">Dotori</span> Korea Trails</a></h4>
+          <p>Korea's Dullegil and National Forest Trails, with off-route alerts.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.trail&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/trail/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/gps.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/gps/"><span class="dotori">Dotori</span> GPS Tracker</a></h4>
+          <p>Record routes, save places like a parking spot, and share a location link.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.gps&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/gps/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/compass.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/compass/"><span class="dotori">Dotori</span> Compass</a></h4>
+          <p>A bezel compass with true north, a bubble level and GPS satellite signal.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.compass&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/compass/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/hud.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/hud/"><span class="dotori">Dotori</span> GPS Speedometer HUD</a></h4>
+          <p>Speedometer clusters and a windshield HUD mirror mode.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.hud&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/hud/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/pedometer.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/pedometer/"><span class="dotori">Dotori</span> Pedometer</a></h4>
+          <p>Today's steps in large numbers, with the last seven days.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.pedometer&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/pedometer/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cat" id="subway">
+      <div class="cat-head"><h3><i class="c5"></i>Subway maps</h3><p>Subway maps and station search for five Korean cities and Tokyo — all of Korea in one app, or one app per city.</p></div>
+      <div class="apps">
+      <article class="app wide">
+        <img class="ico" src="/assets/icons/koreametro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/koreametro/"><span class="dotori">Dotori</span> Korea Metro</a></h4>
+          <p>Choose the Seoul metropolitan area, Busan, Daegu, Daejeon or Gwangju in Settings. Maps, station search and routes stay together in one app.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.koreametro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/koreametro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/seoulmetro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/seoulmetro/"><span class="dotori">Dotori</span> Seoul Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.seoulmetro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/seoulmetro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/busanmetro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/busanmetro/"><span class="dotori">Dotori</span> Busan Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.busanmetro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/busanmetro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/daegumetro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/daegumetro/"><span class="dotori">Dotori</span> Daegu Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.daegumetro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/daegumetro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/daejeonmetro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/daejeonmetro/"><span class="dotori">Dotori</span> Daejeon Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.daejeonmetro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/daejeonmetro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/gwangjumetro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/gwangjumetro/"><span class="dotori">Dotori</span> Gwangju Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.gwangjumetro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/gwangjumetro/">Details</a></div>
+        </div>
+      </article>
+      <article class="app mini">
+        <img class="ico" src="/assets/icons/tokyometro.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/tokyometro/"><span class="dotori">Dotori</span> Tokyo Metro</a></h4>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.tokyometro&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/tokyometro/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cat" id="everyday">
+      <div class="cat-head"><h3><i class="c6"></i>Everyday tools</h3><p>Calculators, converters, calendars, alarms, a desk clock and an encrypted file vault.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/calc.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/calc/"><span class="dotori">Dotori</span> Voice Calculator</a></h4>
+          <p>Speak a calculation, hear the answer, or scan a printed formula.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.calc&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/calc/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/unit.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/unit/"><span class="dotori">Dotori</span> Unit Converter</a></h4>
+          <p>Compare units in eight categories on one screen, including Korean traditional measures.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.unit&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/unit/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/currency.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/currency/"><span class="dotori">Dotori</span> Currency Converter</a></h4>
+          <p>Convert 30 currencies at once at the European Central Bank's daily rates.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.currency&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/currency/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/lunar.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/lunar/"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a></h4>
+          <p>Korean lunar dates, three ages and business-day counts.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.lunar&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/lunar/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/calendar.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/calendar/"><span class="dotori">Dotori</span> Lunar Calendar</a></h4>
+          <p>A Korean lunar calendar where lunar birthdays land on the right date every year.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.DrCalendar&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/calendar/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/alarm.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/alarm/"><span class="dotori">Dotori</span> Alarm Clock</a></h4>
+          <p>Quick nap alarms and snooze settings for each alarm.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.alarm&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/alarm/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/clock.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/clock/"><span class="dotori">Dotori</span> AOD &amp; Widget Clock</a></h4>
+          <p>An always-on desk clock, screen saver and home screen clock widgets.</p>
+          <div class="links"><span class="badge soon">Coming soon</span><a href="/apps/clock/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/counter.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/counter/"><span class="dotori">Dotori</span> Tally Counter</a></h4>
+          <p>Tap anywhere to count; more fingers add more.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.counter&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/counter/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/vault.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/vault/"><span class="dotori">Dotori</span> File Vault</a></h4>
+          <p>Encrypt photos, videos and documents on your phone.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.vault&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/vault/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cat" id="learn">
+      <div class="cat-head"><h3><i class="c1"></i>Learn</h3><p>The Korean alphabet, Korean numbers and Roman numerals, step by step.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/hangul.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/hangul/"><span class="dotori">Dotori</span> Learn Hangul</a></h4>
+          <p>Learn the Korean alphabet from its 1446 design.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.hangul&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/hangul/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/hannum.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/hannum/"><span class="dotori">Dotori</span> Learn Korean Numbers</a></h4>
+          <p>Korean numbers through meaning, counters, audio and short practice.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.hannum&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/hannum/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/roman.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/roman/"><span class="dotori">Dotori</span> Roman Numerals</a></h4>
+          <p>Convert Arabic and Roman numerals both ways as you type.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.roman&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/roman/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cat" id="network">
+      <div class="cat-head"><h3><i class="c2"></i>Network tools</h3><p>Find the devices on a site's Wi-Fi, open an SSH session, and download videos to your phone.</p></div>
+      <div class="apps">
+      <article class="app">
+        <img class="ico" src="/assets/icons/wifi-scout.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/wifi-scout/"><span class="dotori">Dotori</span> WiFi Scanner</a></h4>
+          <p>Scan the Wi-Fi you are on and identify the devices that answer.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.wifi_scout&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/wifi-scout/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/ssh-scout.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/ssh-scout/"><span class="dotori">Dotori</span> SSH Terminal</a></h4>
+          <p>An SSH terminal with trust-on-first-use host keys.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.ssh_scout&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/ssh-scout/">Details</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/yt-downloader.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/yt-downloader/"><span class="dotori">Dotori</span> YouTube Downloader</a></h4>
+          <p>Download videos and playlists to the location you choose.</p>
+          <div class="links"><span class="badge soon">Coming soon</span><a href="/apps/yt-downloader/">Details</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
 
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/hannum.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/hannum/"><span class="dotori">Dotori</span> Learn Korean Numbers</a></h3>
-        <p class="pkg">com.droidactor.hannum</p>
-        <p class="desc">Understand Korean numbers through meaning, counters, audio and short practice.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.hannum&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/hannum/">Product details</a><a href="/privacy/#privacy-hannum">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/hangul.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/hangul/"><span class="dotori">Dotori</span> Learn Hangul</a></h3>
-        <p class="pkg">com.droidactor.hangul</p>
-        <p class="desc">Learn the Korean alphabet from its 1446 design: letter shapes, sounds and real words.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.hangul&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/hangul/">Details</a><a href="/privacy/#privacy-hangul">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/seoulmetro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/seoulmetro/"><span class="dotori">Dotori</span> Seoul Metro</a></h3>
-        <p class="pkg">com.droidactor.seoulmetro</p>
-        <p class="desc">Explore the Seoul metropolitan subway map and find stations in Korean, English, Japanese or Chinese. The map works offline.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.seoulmetro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/seoulmetro/">Details</a><a href="/privacy/#privacy-seoulmetro">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/busanmetro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/busanmetro/"><span class="dotori">Dotori</span> Busan Metro</a></h3><p class="pkg">com.droidactor.busanmetro</p>
-        <p class="desc">Explore Busan Lines 1–4, the Donghae Line and Busan–Gimhae Light Rail. Search station names and use the map offline.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.busanmetro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/busanmetro/">Details</a><a href="/privacy/#privacy-busanmetro">Privacy</a></div>
-      </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/daegumetro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/daegumetro/"><span class="dotori">Dotori</span> Daegu Metro</a></h3><p class="pkg">com.droidactor.daegumetro</p>
-        <p class="desc">Explore Daegu Metro Lines 1–3. Search station names and use the map offline.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.daegumetro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/daegumetro/">Details</a><a href="/privacy/#privacy-daegumetro">Privacy</a></div>
-      </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/gwangjumetro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/gwangjumetro/"><span class="dotori">Dotori</span> Gwangju Metro</a></h3><p class="pkg">com.droidactor.gwangjumetro</p>
-        <p class="desc">Explore Gwangju Metro Line 1. Search station names and use the map offline.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.gwangjumetro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/gwangjumetro/">Details</a><a href="/privacy/#privacy-gwangjumetro">Privacy</a></div>
-      </article>
-<article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/daejeonmetro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/daejeonmetro/"><span class="dotori">Dotori</span> Daejeon Metro</a></h3><p class="pkg">com.droidactor.daejeonmetro</p>
-        <p class="desc">Explore Daejeon Line 1 with offline routes, official departure times and first/last trains.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.daejeonmetro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/daejeonmetro/">Details</a><a href="/privacy/#privacy-daejeonmetro">Privacy</a></div>
-      </article>
-
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/tokyometro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/tokyometro/"><span class="dotori">Dotori</span> Tokyo Metro</a></h3><p class="pkg">com.droidactor.tokyometro</p>
-        <p class="desc">Explore 13 Tokyo subway lines, search multilingual station names and plan offline diagram routes.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.tokyometro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/tokyometro/">Details</a><a href="/privacy/#privacy-tokyometro">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/koreametro.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/koreametro/"><span class="dotori">Dotori</span> Korea Metro</a></h3><p class="pkg">com.droidactor.koreametro</p>
-        <p class="desc">Choose the Seoul metropolitan area, Busan, Daegu, Daejeon or Gwangju in Settings. Keep maps, station search and routes together in one app.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.koreametro&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/koreametro/">Details</a><a href="/privacy/#privacy-koreametro">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/alarm.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/alarm/"><span class="dotori">Dotori</span> Alarm Clock</a></h3><p class="pkg">com.droidactor.alarm</p>
-        <p class="desc">Tap a quick nap duration on the main screen. Customize each alarm’s snooze settings and preview upcoming ring times.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.alarm&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" alt="Get it on Google Play" height="60"></a><a href="/apps/alarm/">Details</a><a href="/privacy/#privacy-alarm">Privacy</a></div>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><img src="/assets/icons/pedometer.png" width="48" height="48" alt="" decoding="async"></div>
-        <h3><a href="/apps/pedometer/"><span class="dotori">Dotori</span> Pedometer</a></h3><p class="pkg">com.droidactor.pedometer</p>
-        <p class="desc">See today’s steps in large numbers and review the last seven days. Automatic recording is on by default and can be turned off in Settings.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.pedometer&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/pedometer/">Details</a><a href="/privacy/#privacy-pedometer">Privacy</a></div>
-      </article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/lunar.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/lunar/"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a></h3><p class="pkg">com.droidactor.lunar</p><p class="desc">Convert Korean lunar dates, compare three ages and calculate Korean business days on your phone.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.lunar&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/lunar/">Details</a><a href="/privacy/#privacy-lunar">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/vault.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/vault/"><span class="dotori">Dotori</span> File Vault</a></h3><p class="pkg">com.droidactor.vault</p><p class="desc">Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.vault&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/vault/">Details</a><a href="/privacy/#privacy-vault">Privacy</a></div></article>
-
-      <article class="card">
-        <div class="icon"><img src="/assets/icons/remote.png" width="64" height="64" alt="" loading="lazy"></div>
-        <h3><a href="/apps/remote/"><span class="dotori">Dotori</span> PC Video Remote</a></h3>
-        <div class="pkg">com.droidactor.bt_remote</div>
-        <p class="desc">Bluetooth remote for YouTube on your PC.</p>
-        <div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_remote&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" alt="Get it on Google Play" height="60"></a><a href="/apps/remote/">Apps</a><a href="/privacy/#privacy-remote">Privacy</a></div>
-      </article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/qr.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/qr/"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a></h3><p class="pkg">com.droidactor.qr</p><p class="desc">Scan QR codes and barcodes with the camera, a photo or a shared image. See where a link goes before you open it.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.qr&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/qr/">Details</a><a href="/privacy/#privacy-qr">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/macropad.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/macropad/"><span class="dotori">Dotori</span> Bluetooth Macro Pad</a></h3><p class="pkg">com.droidactor.bt_macropad</p><p class="desc">Custom Bluetooth shortcuts and key sequences for your PC.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bt_macropad&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/macropad/">Details</a><a href="/privacy/#privacy-macropad">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/counter.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/counter/"><span class="dotori">Dotori</span> Tally Counter</a></h3><p class="pkg">com.droidactor.counter</p><p class="desc">Tap anywhere to count. Two fingers add 5 and four add 10, and you can change the amount for each finger count.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.counter&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/counter/">Details</a><a href="/privacy/#privacy-counter">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/light.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/light/"><span class="dotori">Dotori</span> Flashlight Camera</a></h3><p class="pkg">com.droidactor.light</p><p class="desc">Keep the flashlight on while you take photos. LED brightness on supported devices, an auto-off timer with notification controls and a quick settings tile.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.light&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/light/">Details</a><a href="/privacy/#privacy-light">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/mountain.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/mountain/"><span class="dotori">Dotori</span> Korea Hiking</a></h3><p class="pkg">com.droidactor.mountain</p><p class="desc">Explore 100 Korean mountains and 607 courses. Record hikes, import GPX and view daily steps separately.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.mountain&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a> <a href="/apps/mountain/"><span class="dotori">Dotori</span> Korea Hiking</a> <a href="/privacy/#privacy-mountain">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/tuner.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/tuner/"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a></h3><p class="pkg">com.droidactor.tuner</p><p class="desc">Tune your instrument and practice with a steady metronome. A chromatic and instrument tuner for guitar, ukulele, bass, violin, viola and cello, with every feature free.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.tuner&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/tuner/">Details</a><a href="/privacy/#privacy-tuner">Privacy</a></div></article>
-<article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/musicalnote.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/musicalnote/"><span class="dotori">Dotori</span> Music Notes</a></h3><p class="pkg">com.droidactor.musicalnote</p><p class="desc">Turn an unaccompanied melody into a score draft. Edit, listen and export MIDI, MusicXML or PDF.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.musicalnote&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/musicalnote/"><span class="dotori">Dotori</span> Music Notes</a> <a href="/privacy/#privacy-musicalnote">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/bike.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/bike/"><span class="dotori">Dotori</span> Korea Bike</a></h3><p class="pkg">com.droidactor.bike</p><p class="desc">Ride Korea&#x27;s 13 national cross-country bike paths with path following, certification centers and facilities, a large-font cycle computer and personal section progress. No account.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.bike&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/bike/">Details</a><a href="/privacy/#privacy-bike">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/magnifier.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/magnifier/"><span class="dotori">Dotori</span> Magnifier</a></h3><p class="pkg">com.droidactor.magnifier</p><p class="desc">Large-button magnifier with rear LED light, 4 color filters, freeze zoom, on-device text recognition and offline read-aloud. No account.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.magnifier&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/magnifier/">Details</a><a href="/privacy/#privacy-magnifier">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/calendar.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/calendar/"><span class="dotori">Dotori</span> Lunar Calendar</a></h3><p class="pkg">com.droidactor.DrCalendar</p><p class="desc">Korean lunar calendar with the 24 solar terms, Sambok, Son-free days and Ganji. Register a lunar birthday or ancestral rite once and it lands on the right solar date every year through 2100.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.DrCalendar&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/calendar/">Details</a><a href="/privacy/#privacy-calendar">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/trail.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/trail/"><span class="dotori">Dotori</span> Korea Trails</a></h3><p class="pkg">com.droidactor.trail</p><p class="desc">Walk Korea&#x27;s Dullegil and 6 National Forest Trails (230 official GPX courses) with multi-day section union, off-route alerts, verified nearby facilities and separate Today vs Course steps. No account.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.trail&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/trail/">Details</a><a href="/privacy/#privacy-trail">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/noise.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/noise/"><span class="dotori">Dotori</span> Sound Meter &amp; Spectrum</a></h3><p class="pkg">com.droidactor.noise</p><p class="desc">Free decibel meter (dBA, dBC, dBZ) with 60-second history, 3-band and 28-band spectrum, 0.1 dB calibration and free CSV/image export. No raw audio saved.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.noise&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/noise/">Details</a><a href="/privacy/#privacy-noise">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/textscanner.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/textscanner/"><span class="dotori">Dotori</span> Text Scanner</a></h3><p class="pkg">com.droidactor.textscanner</p><p class="desc">Free image to text OCR on your device. Tap just the text blocks you need in a photo, gallery image or screenshot and copy them in the order you picked. No account or scan limit.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.textscanner&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/textscanner/">Details</a><a href="/privacy/#privacy-textscanner">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/sheetplayer.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/sheetplayer/"><span class="dotori">Dotori</span> Sheet Music Scanner</a></h3><p class="pkg">com.droidactor.sheetplayer</p><p class="desc">Scan printed single-line sheet music (treble or bass clef) from photos or a PDF on your device, play it back right away, tap wrong notes to fix them and export MIDI, MusicXML or PDF.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.sheetplayer&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/sheetplayer/">Details</a><a href="/privacy/#privacy-sheetplayer">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/hud.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/hud/"><span class="dotori">Dotori</span> GPS Speedometer HUD</a></h3><p class="pkg">com.droidactor.hud</p><p class="desc">Automotive analog cluster, 64-LED sport arc, oversized digital cockpit and pure-black OLED windshield HUD mirror with custom vehicle scales and ad-free driving screens.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.hud&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/hud/">Details</a><a href="/privacy/#privacy-hud">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/compass.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/compass/"><span class="dotori">Dotori</span> Compass</a></h3><p class="pkg">com.droidactor.compass</p><p class="desc">Precision bezel compass with True/Magnetic North, target bearing lock, magnetic diagnostics, 2-axis bubble level, live GPS satellite signal strength, offline EGM96 sea-level altitude and speed.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.compass&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/compass/">Details</a><a href="/privacy/#privacy-compass">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/clock.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/clock/"><span class="dotori">Dotori</span> AOD &amp; Widget Clock</a></h3><p class="pkg">com.droidactor.clock</p><p class="desc">Analog, digital and hybrid AOD desk clock, official Android Screen Saver (DreamService), ambient light and night schedule dimming, and native home screen clock widgets. No clock ads, zero dangerous permissions.</p><div class="foot"><span class="badge soon">Coming soon</span><a href="/apps/clock/">Details</a><a href="/privacy/#privacy-clock">Privacy</a></div></article>
-      <article class="card"><div class="icon" aria-hidden="true"><img src="/assets/icons/calc.png" width="48" height="48" alt="" decoding="async"></div><h3><a href="/apps/calc/"><span class="dotori">Dotori</span> Voice Calculator</a></h3><p class="pkg">com.droidactor.calc</p><p class="desc">Speak math on-device (Android 12+) and hear results read aloud offline, with a color-coded bracket editor, BigDecimal batch calculation, searchable memo history and printed formula photo scan.</p><div class="foot"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.droidactor.calc&amp;hl=en&amp;referrer=utm_source%3Dsite"><img src="assets/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" decoding="async"></a><a href="/apps/calc/">Details</a><a href="/privacy/#privacy-calc">Privacy</a></div></article>
+  <!-- ==================== GUIDES ==================== -->
+  <section id="guides">
+    <h2>Guides &amp; notes</h2>
+    <div class="guides">
+      <a class="guide" href="/manual/"><strong>User manuals</strong><span>Step-by-step guides with the real screens, settings and troubleshooting.</span></a>
+      <a class="guide" href="/tech-notes/"><strong>Tech notes</strong><span>How the Bluetooth HID, network and on-device scanner apps are built.</span></a>
+      <a class="guide" href="/blog/"><strong>Field notes</strong><span>Articles on using the apps in real situations.</span></a>
     </div>
   </section>
 
@@ -738,7 +978,7 @@
   </section>
 
   <!-- ==================== PRIVACY ==================== -->
-  <section id="privacy">
+  <section id="privacy" class="legal">
     <h2>Privacy policy</h2>
     <p><strong>This privacy policy now has its own page: <a href="/privacy/">droidactor.github.io/privacy/</a>.</strong></p>
     <p class="lead">
@@ -1141,7 +1381,7 @@
 
   <footer>
     <p>Android apps by droidactor.</p>
-    <p><a href="/apps/">Apps</a> · <a href="/manual/">User manuals</a> · <a href="/tech-notes/">Tech notes</a> · <a href="/blog/">Field notes</a> · <a href="/ko/" hreflang="ko" lang="ko">한국어</a> · <a href="/app-ads.txt">app-ads.txt</a></p>
+    <p><a href="/apps/">Apps</a> · <a href="/privacy/">Privacy policy</a> · <a href="/manual/">User manuals</a> · <a href="/tech-notes/">Tech notes</a> · <a href="/blog/">Field notes</a> · <a href="/ko/" hreflang="ko" lang="ko">한국어</a> · <a href="/app-ads.txt">app-ads.txt</a></p>
     <p class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </footer>
 
