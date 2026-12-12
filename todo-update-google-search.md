@@ -1,6 +1,6 @@
 # Google Search Console 운영 문서 — droidactor.github.io
 
-마지막 갱신 2026-12-10 11:44 KST 도토리 나침반 신규 4건 접수(`a2e4ee1` · sitemap 286개 · 원장 266 · 대기 0·보류 1 · 다음 정기 회차 12-11 11:49 KST 이후). 보고서 기준일 **12-04**(12-10 07:26 확인 변동 없음): 색인 **225**·미색인 **40**, 직전 대비 색인 진입 1(`/manual/`)·이탈 0. 원본 `.review/gsc-20261210/1142/`.
+마지막 갱신 2026-12-12 19:08 KST 새 묶음 가이드 2건 접수(`2621b2d` · sitemap 283개 · 원장 278 · 대기 0·보류 1 · 다음 정기 회차 12-13 19:12 KST 이후). 보고서 기준일 **12-07**(12-12 19:05 확인 변동 없음): 색인 **227**·미색인 **40**, 직전(12-04) 대비 색인 진입 2(`(ko/)blog/products/edit-a-melody-score-draft/`)·이탈 0. 원본 `.review/gsc-20261212/1900/`.
 
 이 문서에는 **다음 작업에 필요한 것만** 담는다. 지난 회차 기록·판독 근거·철회된 해석은 git 이력에 있다.
 
@@ -14,24 +14,24 @@
 
 ---
 
-## 1. 현재 상태 (2026-12-10)
+## 1. 현재 상태 (2026-12-12)
 
 | 항목 | 값 |
 |---|---|
 | 속성 | `https://droidactor.github.io/` (URL 접두어). 새 속성은 만들지 않는다 |
-| live sitemap | **278개**. 12-10 07:26 KST 재대조: fetch 후 HEAD = origin/main = **`418a3b6`**. 직전 `dd5d14e` 뒤 커밋 6개(`d313843` macropad 출시 배지·QR·배너·`lastmod`, `9c7b572` macropad 한·영 블로그 글 2건 추가, `33e5c9a` `README.md` 발행·GSC 기록, `a575e24` 채널별 QR·배너 34개, `767f828` 이 문서 갱신, `418a3b6` macropad YouTube QR) 중 새 `<loc>` 2개(`(ko/)blog/products/bluetooth-macro-pad-app/`)·삭제 0이며, 로컬 두 파일의 LF 정규화 바이트와 live 두 파일이 HEAD blob과 일치한다(각 173,958바이트). 신규 2건 사전 점검·hreflang 상호 참조 2/2 통과. 다른 세션 기록 1,927개 파일 해시 감사에서도 `README.md`의 12-09 macropad 홍보글 GSC 기록(국문 15:52 KST `QUEUED` → §4 원장 이관, 영문 요청 클릭 뒤 결과 감지 창 절단 `TIMEOUT` → 12-10 07:37 사용자 예외 승인으로 재요청·접수 완료) 외 추가 접수·시도 기록은 없다(원본 `.review/gsc-20261210/0726/`·`.review/gsc-20261210/0737/`). |
-| Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-04 주간 재확인, §7.1). 원본 `.review/gsc-20261204/0941/sitemaps-tree.txt` |
-| Page indexing 보고서 | 기준일 **12-04**(12-08 21:06~21:07 KST 전수 재집계, 12-09 12:05·12-10 07:26 KST 확인 때도 `최종 업데이트: 26. 12. 4.`이라 재집계 안 함), 색인 **225** · 미색인 **40** (리디렉션 4 · 크롤링됨 34 · 다른 표준 2). 확인 계정 `droidactor@gmail.com`, 원본 `.review/gsc-20261208/2105/report-overview-tree.txt`·`.review/gsc-20261210/0726/report-overview-tree.txt` |
-| 최근 접수 URL 검사 | **12-10 07:37~07:38 KST**(사용자 시각 규칙 예외 승인, `ego lite`) 영문 macropad 홍보글 `/blog/products/bluetooth-macro-pad-app/` 요청 직전 `아직 알려지지 않은 URL` 확인, **07:37:55** 접수(`우선순위 크롤링 대기열`), 닫기 뒤 4초 재확인(**07:38:00**) 할당량·오류 없음(원본 `.review/gsc-20261210/0737/requests.jsonl`). 앞서 12-10 07:26 KST 읽기 전용 검사에서 12-09 15:52 KST 접수된 국문 `/ko/blog/products/bluetooth-macro-pad-app/`은 `URL이 Google에 등록되어 있음`(색인 완료) 확인(`.review/gsc-20261210/0726/inspect-ko-tree.txt`). 12-08~10 접수분은 보고서 기준일(12-04) 뒤라 보고서 합계에 합산하지 않는다 |
+| live sitemap | **283개**. 12-12 19:01 KST 재대조: fetch 후 HEAD = origin/main = **`2621b2d`**. 직전 기준 `e25b101` 뒤 커밋 5개(`2fd7111` tuner Medium QR·배너 그림, `fa1dec5` 홈 처리방침 본문을 `/privacy/`로 이동·홈 `lastmod`, `883b44a` 2순위 앱 9개 FAQ·추천 절·경제 글 11편 삭제·옛 처리방침 링크 정리·새 묶음 가이드, `e9b62aa` 1순위 앱 5개 국문 FAQ, `2621b2d` lunar·koreametro 스크린샷 교체) 중 새 `<loc>` 2개(`(ko/)blog/products/free-android-tools-no-account/`)·삭제 11개(`/ko/blog/trending/economy/*`, live 11/11 `404`)이며, 로컬 두 파일의 LF 정규화 바이트와 live 두 파일이 HEAD blob과 일치한다(각 179,719바이트). 신규 2건 사전 점검·hreflang 상호 참조 2/2 통과. 다른 세션 기록 2,103개 파일 해시 감사에서 추가 접수·시도 기록은 없다(묶음 가이드는 `mobile/master/todo/ai-search-followup.md` 5번에 사이트 생성 기록만 있다). 원본 `.review/gsc-20261212/1900/`. |
+| Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-10 주간 재확인, §7.1). 원본 `.review/gsc-20261210/1525/sitemaps-tree.txt` |
+| Page indexing 보고서 | 기준일 **12-07**(12-10 15:27~15:28 KST 전수 재집계, 12-11 16:34·12-12 19:05 KST 확인 때도 `최종 업데이트: 26. 12. 7.`이라 재집계 안 함), 색인 **227** · 미색인 **40** (리디렉션 4 · 크롤링됨 34 · 다른 표준 2). 확인 계정 `droidactor@gmail.com`, 원본 `.review/gsc-20261210/1525/report-overview-tree.txt` |
+| 최근 접수 URL 검사 | **12-12 19:05~19:06 KST**(`ego lite`) 새 묶음 가이드 2건(`(ko/)blog/products/free-android-tools-no-account/`): 요청 직전 2건 모두 `아직 알려지지 않은 URL`, 2건 모두 `우선순위 크롤링 대기열` 접수 후 닫기 4초 뒤 재확인에서 할당량·오류 없음(`.review/gsc-20261212/1900/requests.jsonl`). 12-08~12 접수분은 보고서 기준일(12-07) 뒤라 보고서 합계에 합산하지 않는다 |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
 | 네이버 서치어드바이저 | **11-17 로그인 계정 일치 확인·등록 사이트 0개**. 기존 사이트 요약에 직접 접근해도 `접근권한이 없습니다`. 8-10 등록 당시와 동일 계정인지는 기록 부족으로 미확정이며 sitemap 처리 결과도 미확인 |
-| 접수 원장 | **266개** (§4). 12-10 11:41~11:43 KST 도토리 나침반 신규 4건(`(ko/)apps/compass/`·`(ko/)blog/products/digital-compass-level-gps-app/`) 추가 접수 |
-| 남은 요청 | 미접수 **0개**(`compass` 기준; `hud` 4건은 별도 확인) + 보류 **1개** (§2.1) |
-| 마지막 제출 시도 | **12-10 11:43:25 KST** 시도 → **11:43:35 접수**(`/ko/blog/products/digital-compass-level-gps-app/`, 닫기 확인 11:43:39; `ego lite`, 12-10 `compass` 신규 4건 전수 접수, 직전 24시간 창 안 시도 9건). 다음 정기 회차는 **12-11 11:49 KST 이후**(마지막 시도 + 24시간 + 여유 5분). 두 계정 합산 규칙은 계속 적용한다 |
+| 접수 원장 | **278개** (§4). 12-12 19:05~19:06 KST 새 묶음 가이드 2건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다 |
+| 남은 요청 | 미접수 **0개** + 보류 **1개** (§2.1) |
+| 마지막 제출 시도 | **12-12 19:06:40 KST** 시도 → **19:06:49 접수**(`/ko/blog/products/free-android-tools-no-account/`, 닫기 확인 19:06:53; `ego lite`, 이번 회차 2건, 직전 24시간 창 안 시도 2건). 다음 정기 회차는 **12-13 19:12 KST 이후**(마지막 시도 + 24시간 + 여유 5분). 두 계정 합산 규칙은 계속 적용한다 |
 
-11-30 → 12-04 보고서 재대조: 색인 225개 전수 중 live sitemap(276개) 안 **221개**, 밖 4개(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/`)다. sitemap 중 색인 목록에 없는 URL은 **55개**(12-08 신규 4개 포함)다. 직전 대비 색인 진입 **1개**·이탈 **0개**로 순증 1개다. 진입은 `/manual/`(`12-01` 크롤, `크롤링됨`에서 이동)이다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)로 변동이 없다. 크롤링됨은 `/manual/`이 색인으로 옮겨지고 12-04 접수한 `(ko/)blog/techs/wezterm-color-scheme-theme/` 2개가 `12-04` 크롤 후 새로 진입해 **34개**(진입 2·이탈 1)다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다.
+12-04 → 12-07 보고서 재대조: 색인 227개 전수 중 live sitemap(292개) 안 **223개**, 밖 4개(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/`)다. sitemap 중 색인 목록에 없는 URL은 **69개**(12-08~10 신규 18개 포함)다. 직전 대비 색인 진입 **2개**·이탈 **0개**로 순증 2개다. 진입은 12-08 다른 세션이 접수한 `(ko/)blog/products/edit-a-melody-score-draft/` 2개(각 `12-08` 크롤)다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **34개**(최신 크롤 12-04), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)로 세 미색인 사유 모두 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다.
 
-그 사이 12-04 색인 요청 2건, 12-08 다른 세션 색인 요청 2건, 12-07~08 새 배포(처리방침·`utm_source=site`·채보 글·악보 스캐너 제품 페이지·QR/배너)가 함께 진행됐다. 오늘 12-08 다른 세션이 접수한 채보 글 2건은 보고서 기준일(12-04) 뒤라 보고서 합계에 더하지 않았다. 드릴다운에는 기준일 뒤인 **12-05 크롤**이 섞여 있다(색인 최신 12-05, 크롤링됨 12-04, 리디렉션 11-26, 다른 표준 08-13). 색인 표는 100행씩 3쪽(100/100/25), 크롤링됨 표는 100행 1쪽(34), 리디렉션 4행·다른 표준 2행을 전수 수집했다. 셀의 아이콘 글꼴 문자(U+E000~F8FF)를 제거하고 중복·사유 간 겹침 0을 검사했다. 원본·전수 목록·차이는 `.review/gsc-20261208/2105/`에 있다. §2.3의 과거 관찰 기록보다 이 재집계가 최신이며, 기존 URL은 자동 재요청하지 않는다.
+그 사이 12-08~10 색인 요청 14건(채보 글 2·`sheetplayer` 2·`macropad` 2·`compass` 4·`hud` 4)과 새 배포(`sheetplayer`·`macropad`·`hud`·`compass`·`clock`·`calc`, AI 검색 `llms.txt`/GEO 메타 정정, RSS 피드, 채널별 QR·배너)가 함께 진행됐다. 드릴다운에는 기준일(12-07) 뒤인 **12-08 크롤**이 섞여 있다(색인 최신 12-08, 크롤링됨 12-04, 리디렉션 11-26, 다른 표준 08-13). 색인 표는 100행씩 3쪽(100/100/27), 크롤링됨 표는 100행 1쪽(34), 리디렉션 4행·다른 표준 2행을 전수 수집했다. 셀의 아이콘 글꼴 문자(U+E000~F8FF)를 제거하고 중복·사유 간 겹침 0을 검사했다. 원본·전수 목록·차이는 `.review/gsc-20261210/1525/`에 있다. §2.3의 과거 관찰 기록보다 이 재집계가 최신이며, 기존 URL은 자동 재요청하지 않는다.
 
 실적 비교(각 28일, **페이지 표 전수 합**): 옛·새 URL은 §5.1의 7개 제품 한·영 쌍만 센다. 첫 구간은 9-17 기록과 이번 재조회 결과가 일치한다.
 
@@ -53,7 +53,7 @@
 |---|---|
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **사용자 결정 없이 재요청하지 않는다** |
 
-12-10 07:26 재대조(`418a3b6`, 새 `<loc>` 2개: `(ko/)blog/products/bluetooth-macro-pad-app/`)에서 신규 2건의 사전 점검(HTTP 200·최종 URL 동일·self canonical·`noindex`/`X-Robots-Tag` 없음·live sitemap 포함·hreflang 상호 참조) 2/2 통과를 확인했다. 국문 `/ko/blog/products/bluetooth-macro-pad-app/`은 다른 세션 12-09 15:52 KST 접수(`QUEUED`) 및 12-10 07:26 색인 완료를 확인해 §4 원장으로 이관했고, 12-09 `TIMEOUT`으로 접수 미확정이었던 영문 `/blog/products/bluetooth-macro-pad-app/`은 사용자 결정 및 시각 규칙 예외 승인으로 **12-10 07:37:55 KST** 접수·닫기 후 재확인(`07:38:00`)까지 완료해 **대기 0건·보류 1건**이 됐다. 원본은 `.review/gsc-20261210/0726/`·`.review/gsc-20261210/0737/`. 새 배포로 생긴 URL만 이 표 끝에 더하고, 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. 다음 신규 후보는 §2.2의 사전 점검·시각 조건(12-11 09:00 KST 이후)을 확인한 뒤 제출한다.
+12-12 19:01 재대조(`2621b2d`, `e25b101` 이후 새 `<loc>` 2개 `(ko/)blog/products/free-android-tools-no-account/`, 삭제 11개는 경제 글)에서 신규 2건의 사전 점검(HTTP 200·최종 URL 동일·self canonical·`noindex`/`X-Robots-Tag` 없음·live sitemap 포함·hreflang 상호 참조)을 2/2 통과했고, **12-12 19:05~19:06 KST** 2건 접수·닫기 후 재확인까지 마쳐 **대기 0건·보류 1건**이 됐다. 원본은 `.review/gsc-20261212/1900/`. 처리방침 페이지 `/privacy/`·`/ko/privacy/`는 여전히 sitemap 밖이라 후보가 아니다. sitemap에 들어오면 새 후보로 본다. 새 배포로 생긴 URL만 이 표 끝에 더하고, 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. 다음 정기 회차는 **12-13 19:12 KST 이후**다.
 
 ### 2.2 회차 절차 (daily 재대조 포함)
 
@@ -76,7 +76,7 @@
 | 오래 미발견(11-23 보고서에도 없음) | `(ko/)manual/bt-keyboard/`(08-17) · `(ko/)tech-notes/{bt-ppt,bt-mouse,wifi-scout,ssh-scout}/`(08-31) · `(ko/)apps/yt-downloader/`(09-05) · `(ko/)blog/use-android-phone-as-{bluetooth-mouse,powerpoint-remote}/`(09-10) · `(ko/)blog/products/learn-korean-numbers/`(10-30) |
 | 11-23 보고서에서 새로 크롤링됨 | `/ko/blog/products/photo-document-file-vault/`(11-18 요청·크롤, 영문은 색인) |
 | 11-16 보고서에서 새로 크롤링됨(11-23 유지) | `(ko/)blog/techs/everything-file-search-guide/`(11-17 요청·크롤) · `/ko/apps/counter/`(11-15 요청, 영문은 색인) · `/ko/manual/lgtv/`(11-17 크롤) |
-| 그 밖의 크롤링됨 | 허브 `/apps/`·`/ko/apps/`·`/manual/` · `/ko/blog/` · `/ko/tech-notes/bt-keyboard/`와 상세 4편 · `/ko/tech-notes/receipt/` · 국문 기술 글 6편 · `/blog/techs/what-to-delegate-to-ai/` · 경제 트렌딩 4편 · `/sitemap.xml` · 옛 스텁 `/ko/bt-ppt/`. 전수 목록은 `.review/gsc-20261127/0900/crawled-rows.json` |
+| 그 밖의 크롤링됨 | 허브 `/apps/`·`/ko/apps/`·`/manual/` · `/ko/blog/` · `/ko/tech-notes/bt-keyboard/`와 상세 4편 · `/ko/tech-notes/receipt/` · 국문 기술 글 6편 · `/blog/techs/what-to-delegate-to-ai/` · 경제 트렌딩 4편(12-11 삭제, live 404) · `/sitemap.xml` · 옛 스텁 `/ko/bt-ppt/`. 전수 목록은 `.review/gsc-20261127/0900/crawled-rows.json` |
 
 국문만 미색인이고 영문 짝은 색인된 묶음이 많다. 원인은 확인되지 않았다.
 
@@ -98,7 +98,7 @@
 | 4 | `/blog/techs/`·`/ko/blog/techs/`가 live 404 | 설계상 갈래 index가 없다. 후보: 그대로 / `meta refresh`로 `/blog/` / 목록 페이지 신설 |
 | 5 | `(ko/)manual/roman/`에 `manual-meta`(앱 버전 점검 문구) 추가 | 점검하지 않아 넣지 않았다 |
 | 6 | sitemap 이미지 확장(`image:image`) | 넣지 않는다. sitemap 처리부터 성공해야 의미가 있다 |
-| 7 | `datePublished` 규약(배포일)과 기술 글 28편·경제 트렌딩 11편(초고일)의 차이 | 09-17 결정 "그대로 둔다". 다음 글을 낼 때 규약이나 배포본 중 하나로 맞춘다 |
+| 7 | `datePublished` 규약(배포일)과 기술 글 28편·경제 트렌딩 11편(초고일)의 차이 | 09-17 결정 "그대로 둔다". 경제 11편은 12-11 삭제돼 기술 글 28편만 남았다. 다음 글을 낼 때 규약이나 배포본 중 하나로 맞춘다 |
 | 8 | 홍보글 `(ko/)blog/products/id-photo-app/`에 AI 고지 없음 | `blogger` 원고 쌍에서 나와 네이버·Medium에도 나간 글이라 따로 정한다 |
 | 9 | 공지 페이지 `/notices/`·`/ko/notices/`(`ea11f83`, 11-20) | live 200 · self canonical · hreflang 상호 참조 · `noindex` 없음이지만 sitemap에 없어 후보가 아니다. 후보: sitemap에 넣고 색인 요청 / 앱 내부 공지 전용으로 보고 그대로 둠(필요하면 `noindex`) |
 
@@ -169,9 +169,9 @@
 
 ## 4. 요청 원장 — 재요청 금지 판정의 유일한 근거
 
-**고유 URL 262개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
+**고유 URL 278개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
 거절·실패·접수 불명(`/hi/blog/`)은 원장에 넣지 않는다. 중복 요청 3건(08-24 2건, 09-14 1건)은 합계에서 뺐다.
-12-10 재검산(근거 `.review/gsc-20261210/0737/ledger-check.json`): 행 합계 262 = 고유 262, 전부 live sitemap(278개) 안에 있다. sitemap에서 원장 밖인 16개는 보류 1(`/hi/blog/`)·요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 다른 세션의 `Mobile light/docs/todo-google-search.md`에 기록된 손전등 홍보글 한·영 2건은 이미 합산돼 있다. 영문은 첫 시도 결과를 못 받은 뒤 버튼 라벨로 미접수라고 보고 재시도한 기록이 있으나, §3.2대로 라벨은 접수 판정 근거가 아니다. 성공 기록은 고유 URL당 한 번만 센다.
+12-12 19:08 재검산(근거 `.review/gsc-20261212/1900/ledger-check.json`): 행 합계 278 = 고유 278. 267개는 live sitemap(283개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 16개는 보류 1(`/hi/blog/`) · 요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 다른 세션의 `Mobile light/docs/todo-google-search.md`에 기록된 손전등 홍보글 한·영 2건은 이미 합산돼 있다. 영문은 첫 시도 결과를 못 받은 뒤 버튼 라벨로 미접수라고 보고 재시도한 기록이 있으나, §3.2대로 라벨은 접수 판정 근거가 아니다. 성공 기록은 고유 URL당 한 번만 센다.
 
 | 날짜 (KST) | 접수 | URL |
 |---|---|---|
@@ -188,8 +188,8 @@
 | 09-17 | 10 | `/blog/techs/{windirstat-find-disk-hogs,windows-package-manager,makefile-as-command-list,explorer-vs-terminal,claude-desktop-vs-code-cli,alias-function-script,git-bash-windows-symlink,wezterm-unix-domain-persistence,wezterm-leader-cheatsheet,what-to-delegate-to-ai}/` |
 | 09-18 | 10 | `/blog/techs/{wezterm-windows-korean-tmux,git-worktree-linear-merge,git-worktree-basics,claude-codex-shared-instructions}/` · `/ko/blog/techs/{windirstat-find-disk-hogs,windows-package-manager,makefile-as-command-list,explorer-vs-terminal,claude-desktop-vs-code-cli,alias-function-script}/` |
 | 09-19 | 8 | `/ko/blog/techs/{git-bash-windows-symlink,wezterm-unix-domain-persistence,wezterm-leader-cheatsheet,what-to-delegate-to-ai,wezterm-windows-korean-tmux,git-worktree-linear-merge,git-worktree-basics,claude-codex-shared-instructions}/` |
-| 09-22 | 10 | `/ko/blog/trending/economy/{gift-tax-exemption-limit,deposit-protection-combination,crypto-tax-timing,nonghyup-short-term-deposit,civil-servant-pay-raise-2027,tontine-pension-explained,parking-account-rates,irp-account-opening,early-reemployment-allowance,us-stock-market-hours}/` |
-| 09-23 아침 | 2 | `/ko/blog/trending/economy/severance-pay-calculation-check/` · `/tech-notes/bt-keyboard/voice-input-over-bluetooth-hid.html` |
+| 09-22 | 10 | `/ko/blog/trending/economy/{gift-tax-exemption-limit,deposit-protection-combination,crypto-tax-timing,nonghyup-short-term-deposit,civil-servant-pay-raise-2027,tontine-pension-explained,parking-account-rates,irp-account-opening,early-reemployment-allowance,us-stock-market-hours}/` — 12-11 글 삭제(live 404) |
+| 09-23 아침 | 2 | `/ko/blog/trending/economy/severance-pay-calculation-check/` · `/tech-notes/bt-keyboard/voice-input-over-bluetooth-hid.html` — 경제 글은 12-11 삭제(live 404) |
 | 09-23 저녁 | 8 | `/ko/tech-notes/bt-keyboard/voice-input-over-bluetooth-hid.html` · `(ko/)apps/{receipt,namecard}/` · `(ko/)tech-notes/receipt/` · `/tech-notes/namecard/` |
 | 09-25 | 10 | `/ko/tech-notes/namecard/` · `(ko/)blog/products/{scan-receipts-on-android-without-uploading,scan-business-cards-into-android-contacts}/` · `(ko/)apps/idphoto/` · `(ko/)tech-notes/idphoto/` · `/blog/products/make-korean-id-photos-on-android/` |
 | 09-26 | 7 | `/ko/blog/products/make-korean-id-photos-on-android/` · `(ko/)blog/products/{receipt-scanner-app,business-card-scanner-app,id-photo-app}/` |
@@ -219,6 +219,9 @@
 | 12-09 15:52 | 1 | `/ko/blog/products/bluetooth-macro-pad-app/` — 다른 세션(`README.md` `33e5c9a`, 12-10 07:26 URL 검사 색인 완료 확인). 같은 회차 영문 글은 `TIMEOUT` 접수 미확정으로 보류 후 12-10 접수 |
 | 12-10 07:37 | 1 | `/blog/products/bluetooth-macro-pad-app/` — `ego lite`, 사용자 결정 및 시각 규칙 예외 승인 |
 | 12-10 11:41~11:43 | 4 | `(ko/)apps/compass/` · `(ko/)blog/products/digital-compass-level-gps-app/` — `ego lite`, 4/4 접수·닫기 재확인 완료(`.review/gsc-20261210/1142/`) |
+| 12-10 12:05~12:06 | 4 | `(ko/)apps/hud/` · `(ko/)blog/products/gps-speedometer-hud-app/` — 다른 세션(`README.md` `315b2a8`, `QUEUED` 확인) |
+| 12-11 16:28~16:33 | 6 | `(ko/)apps/{clock,calc}/` · `(ko/)blog/products/expression-voice-photo-calculator-app/` — `ego lite`, 6/6 접수·닫기 재확인 완료(`.review/gsc-20261211/1630/`) |
+| 12-12 19:05~19:06 | 2 | `(ko/)blog/products/free-android-tools-no-account/` — `ego lite`, 2/2 접수·닫기 재확인 완료(`.review/gsc-20261212/1900/`) |
 
 ---
 
