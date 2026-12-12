@@ -118,7 +118,7 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 |---|---|
 | `index.html` · `ko/index.html` | 홈(2026-12-13 개편). 히어로·대표 앱(`#featured`)·분류별 앱 카드(`#apps` 의 `<div class="cat">`)·가이드·지원. 옛 처리방침 주소(`/#privacy-<key>`)를 `/privacy/` 로 보내는 스크립트와 앱별 `<li id="privacy-<key>">` 를 둔다(아래 "등록하는 URL") |
 | `privacy/index.html` · `ko/privacy/index.html` | **개인정보 처리방침 전문**. 처리방침 앵커의 정본이다(2026-12-11 홈에서 옮김) |
-| `apps/index.html` · `ko/apps/index.html` | 21종 제품 목록 허브. 제품 상세와 7종 매뉴얼로 연결하고, 출시 앱 중 11종은 카드에 스크린샷 2장을 싣는다(각 장이 그 앱의 Play 스토어 링크) |
+| `apps/index.html` · `ko/apps/index.html` | 제품 목록 허브. 홈과 같은 8개 분류(`<div class="cat">`, 2026-12-13)로 카드를 묶는다. 제품 상세와 매뉴얼·기술 노트로 연결하고, 출시 앱 카드에는 스크린샷 2장을 싣는다(각 장이 그 앱의 Play 스토어 링크) |
 | `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 앵커로 링크**한다(중복 금지). 링크는 `/privacy/#privacy-<key>`(한국어 페이지는 `/ko/privacy/#privacy-<key>`)다. 옛 홈 앵커(`/#privacy-<key>`)는 2026-12-11 모두 새 주소로 바꿨고, 밖에 남은 옛 링크는 홈 스크립트가 옮겨 준다 |
 | `manual/index.html` · `ko/manual/index.html` | 7종 사용 설명서 목록 허브. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
 | `manual/<앱>/index.html` · `ko/manual/<앱>/index.html` | 7종 앱의 한·영 사용 설명서. 실제 UI 문구·검증 앱 버전·빠른 시작·설정·문제 해결을 담고 해당 제품·기술 글과 상호 링크한다. `yt-downloader`·`numpad`·`currency` 는 대상이 아니다 |
@@ -250,7 +250,8 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
   홈의 CSS 링크에 `?v=20261213-home` 를 달았다. 한 줄 설명은 기존 홈 카드 문구를 줄인 것이다. 히어로 제목은 처리방침(앱이
   이 사이트에서 공지 JSON 을 받는다)과 어긋나지 않게 "계정도 구독도 없는" 으로 두고, 서버 이야기는 "데이터가 지나가는 자체 서버를
   두지 않는다" 는 옛 단서 그대로 부제에 둔다. 같은 날 블루투스 앱 스크린샷 24장의 PC 이름을 `MY-PC` 로 바꿨다(아래 "고칠 때").
-  앱 허브(`/apps/`) 분류 적용은 다음 단계다.
+  같은 날 앱 허브(`/apps/`·`/ko/apps/`)도 같은 8개 분류로 묶고(카드 원문은 그대로, 순서와 묶음만), 개수가 틀려 있던 소개 문구를
+  개수 없는 문구로 바꿨다.
 - [x] **calc(도토리 수식 계산기) 출시 배지 교체·공용 QR·블로그 배너·하우스 광고 카탈로그·한영 홍보글 반영 (2026-12-10).** 로그아웃 Play `200`(한·영, `1.0.0+1`) 및 Console 프로덕션 활성(`1 (1.0.0)`, `최근 게시일: 2026년 12월 10일`, 178개 국가/지역, 검토·미제출 0건) 확인 후 홈 2(`index.html`·`ko/index.html`)·제품 페이지 2(`apps/calc/`·`ko/apps/calc/`)에 한·영 Google Play 배지(`utm_source=site`)·상태 행·제품 푸터 상표 고지를 반영했다. 앱 허브 2(`apps/index.html`·`ko/apps/index.html`)의 `badge soon`을 떼고 기존 800px WebP 샷 2장(`01-editor.webp`·`02-history.webp`, `utm_source=site`)을 연결했다. 매뉴얼·CTA 블로그 글은 없다. 손댄 6개 URL(`/`, `/ko/`, `/apps/`, `/ko/apps/`, `/apps/calc/`, `/ko/apps/calc/`)의 `sitemap.xml`·`sitemap-all.xml` `<lastmod>`는 `2026-12-10` 동일함을 확인했고, `make site-geo-sync`(JSON-LD·`llms.txt`)·`site-geo-check`를 통과했다. 공용 Play QR 사본(`assets/qr/calc/play-store-qr.png`), QR 합성 블로그 배너 한·영(`assets/banner/{,en/}calc-qr.png`, blogger `make_banner.py calc`), 서명된 하우스 광고 카탈로그(`data/house-ads/catalog.json` revision 5 · 46개 앱)를 반영했다(`9b971db`). 이어서 `blogger` 한·영 원고 쌍(`2026-12-10-expression-voice-photo-calculator-app.md`)으로 `/blog/products/expression-voice-photo-calculator-app/`·`/ko/blog/products/expression-voice-photo-calculator-app/`, 목록·사이트맵·RSS·512px 아이콘(`blog/expression-voice-photo-calculator-app/assets/icon.png`), 채널 QR·배너(`site`·`naver_blog`·`blogger`·`medium`) 및 네이버 `half/` 축소본 6장을 반영(`7ec40fd`)해 공개 HTTP 200과 IndexNow 핑(HTTP 200)을 확인했다. [네이버](https://blog.naver.com/kwak52/224511230357)·[Blogger](https://zzunkong.blogspot.com/2026/12/expression-calculator-voice-photo.html) 발행 후 공개본 read-back을 확인해 `blogger/publish-ledger.json`에 기록했다(Medium은 최근 24시간 2편 한도로 2026-12-10 15:49 KST 해제 대기). 데모 영상과 Google Search Console 신규 2 URL 색인 요청은 후속 작업이다.
 
 - [x] **hud(도토리 HUD 속도계) 사이트 등재·공용 QR·배너·하우스 광고 카탈로그·한영 홍보글 반영 (2026-12-10).** 로그아웃 Play `200`(한·영) 및 Console 프로덕션 게시(`최근 게시일: 2026년 12월 10일`, 대기·검토 0건) 확인 후 한·영 제품 페이지(`/apps/hud/`·`/ko/apps/hud/`, 800px WebP 4장·JSON-LD·`og:image`·Google Play 배지 `utm_source=site`·상표 고지·1.0.0 하우스 광고 전용 안내), 홈·앱 허브 카드(카드 샷 2장 `01-cluster.webp`·`02-hud-mirror.webp`·`ItemList` 45번·`numberOfItems` 45), `#privacy-hud` 제품 링크, 86개 역방향 링크, 아이콘(`assets/icons/hud.png`), 800px WebP 14장(`assets/shots/hud/{en-US,ko-KR}/`), 공용 Play QR 사본(`assets/qr/hud/play-store-qr.png`), 서명된 하우스 광고 카탈로그(`data/house-ads/catalog.json` revision 3 · 43개 앱)를 반영했다. 이어서 QR 합성 블로그 배너 한·영(`assets/banner/{,en/}hud-qr.png`, blogger `make_banner.py hud`)과 `blogger` 한·영 원고 쌍(`2026-12-10-gps-speedometer-hud-app.md`)으로 `/blog/products/gps-speedometer-hud-app/`·`/ko/blog/products/gps-speedometer-hud-app/`, 목록·사이트맵·512px 아이콘(`blog/gps-speedometer-hud-app/assets/icon.png`), 채널 QR·배너(`site`·`naver_blog`·`blogger`·`medium`) 및 네이버 `half/` 축소본 5장을 반영(`6016c25`)해 공개 HTTP 200을 확인했다. [네이버](https://blog.naver.com/kwak52/224510953042)·[Blogger](https://zzunkong.blogspot.com/2026/12/gps-speedometer-hud-app-for-android.html) 발행 후 공개본 read-back을 확인해 `blogger/publish-ledger.json`에 기록했다(Medium은 최근 24시간 2편 한도로 2026-12-10 15:49 KST 해제 대기). Google Search Console 색인 요청은 신규 4 URL(`/apps/hud/` 12:05 KST, `/ko/apps/hud/`·`/blog/products/gps-speedometer-hud-app/`·`/ko/blog/products/gps-speedometer-hud-app/` 12:06 KST) 모두 `색인 생성 요청됨`(우선순위 크롤링 대기열 추가 `QUEUED`)을 확인했으며 기존 URL과 위 4 URL은 재요청하지 않는다.
@@ -563,7 +564,9 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 - **앱을 추가하면** 다음을 한 묶음으로 처리한다. 하나라도 빠지면 링크가 깨지거나 색인에서 누락된다.
   1. 홈 카드 2개 — `index.html`, `ko/index.html` 의 맞는 분류 `<div class="cat">` 안에 `<article class="app">`
      (아이콘 `assets/icons/<키>.png`·이름·한 줄 설명·`<div class="links">`). 맞는 분류가 없으면 새 `<div class="cat">` 과
-     `nav.cat-nav` 칩을 함께 더한다. 대표 앱(`#featured`)은 따로 골라 두는 자리라 새 앱마다 고치지 않는다
+     `nav.cat-nav` 칩을 함께 더한다. 대표 앱(`#featured`)은 따로 골라 두는 자리라 새 앱마다 고치지 않는다.
+     앱 허브 2곳(`apps/index.html`, `ko/apps/index.html`)도 같은 분류 `<div class="cat">` 의 `<div class="cards shots">`
+     안에 `<article class="card">` 를 넣는다 — 분류를 새로 만들면 홈과 허브 4곳에 같은 id 로 만든다
   2. 처리방침 앱별 항목 2개 — `privacy/index.html`, `ko/privacy/index.html` 의 `<div class="policy" id="privacy-…">`.
      홈 두 파일 7절의 `<ul class="privacy-moved">` 에도 `<li id="privacy-…">` 를 하나씩 더한다
   3. 제품 페이지 2개 — `apps/<앱>/index.html`, `ko/apps/<앱>/index.html`
@@ -677,8 +680,11 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 - **블루투스 앱 스크린샷의 PC 이름은 `MY-PC` 다**(2026-12-13). 원래 캡처에는 개발 PC 의 실제 이름이 찍혀 있어
   발행 이미지 24장(`assets/shots/{bt-keyboard,bt-mouse,bt-numpad}/` 의 한·영 18장과
   `blog/use-android-phone-as-bluetooth-mouse/assets/` 의 한·영 6장)에서 글자를 `MY-PC` 로 다시 그렸다(Roboto, 뒤 글자는
-  당겨 붙임). `_media/screenshot` 원본과 Play 등록 스크린샷은 고치지 않았으므로 **이 앱들의 축소본을 원본에서 다시 만들면
-  이름이 되살아난다** — 다시 만들 때 같은 처리를 하고, 새로 찍을 때는 PC 이름을 일반 이름으로 바꾼 뒤 찍는다.
+  당겨 붙임). 같은 날 Play 등록용 `_media/screenshot/{bt-keyboard,bt-mouse,bt-numpad}/` 의 원본 18장(27곳)도 같은 방법으로
+  고치고 `tools/store-screenshots/render.py` 로 액자본을 다시 만들었다(이름이 없던 카드는 바이트까지 같게 나왔다). 바꾸기 전
+  파일은 각 앱 폴더의 `_backup_pcname-20261213/` 에 있다. 이제 `<로케일>/` 원본에서 다시 만들어도 이름이 되살아나지 않지만,
+  `_backup_*` 폴더(`_backup_legacy`·`_backup_2340` 포함)의 옛 캡처에는 이름이 그대로 있으니 거기서 뽑지 않는다. 새로 찍을 때는
+  PC 이름을 일반 이름으로 바꾼 뒤 찍는다.
 - **축소본을 만들거나 다시 만들 때**는 정본인 `<Mobile-worktree>/../_media/screenshot/<원본폴더>/<로케일>/`에서 뽑는다.
   `magick <src>.png -resize 800x -strip -quality 88 <dst>.webp` (가로 캡처만 `-resize 1200x`).
   허브와 제품 페이지가 이 한 벌을 공유하므로 같은 그림이 두 해상도로 갈리지 않는다. 이 명령의 정본은
