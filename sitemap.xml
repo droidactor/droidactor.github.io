@@ -583,7 +583,7 @@
   -->
   <url>
     <loc>https://droidactor.github.io/blog/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/"/>
@@ -601,7 +601,7 @@
   </url>
   <url>
     <loc>https://droidactor.github.io/ko/blog/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/"/>
@@ -2027,7 +2027,7 @@
 
   <url>
     <loc>https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/"/>
@@ -2036,7 +2036,7 @@
   </url>
   <url>
     <loc>https://droidactor.github.io/ko/blog/techs/claude-codex-shared-instructions/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/"/>

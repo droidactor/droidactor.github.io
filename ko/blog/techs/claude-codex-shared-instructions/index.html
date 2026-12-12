@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/">
 <link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/techs/claude-codex-shared-instructions/">
 <link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/techs/claude-codex-shared-instructions/">
+<link rel="alternate" type="application/rss+xml" title="droidactor 현장 노트" href="https://droidactor.github.io/ko/feed.xml">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="droidactor">
@@ -22,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dotori apps — free Android apps by droidactor">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../../../../assets/site.css?v=20260817-blog-play-link">
+<link rel="stylesheet" href="../../../../assets/site.css?v=20261029-multilingual-posts">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,7 +35,7 @@
       "url": "https://droidactor.github.io/ko/blog/techs/claude-codex-shared-instructions/",
       "mainEntityOfPage": "https://droidactor.github.io/ko/blog/techs/claude-codex-shared-instructions/",
       "datePublished": "2026-08-23",
-      "dateModified": "2026-09-16",
+      "dateModified": "2026-12-13",
       "inLanguage": "ko",
       "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
       "author": { "@id": "https://droidactor.github.io/#publisher" },
@@ -57,7 +58,7 @@
   <div class="brand"><a href="/ko/">droid<span>actor</span></a></div>
   <nav class="langs" aria-label="언어">
     <a class="lang-btn" href="/blog/techs/claude-codex-shared-instructions/" hreflang="en" lang="en">EN</a>
-    <a class="lang-btn" href="/ko/blog/techs/claude-codex-shared-instructions/" aria-current="page" hreflang="ko">한국어</a>
+    <a class="lang-btn" href="/ko/blog/techs/claude-codex-shared-instructions/" aria-current="page" hreflang="ko" lang="ko">한국어</a>
   </nav>
 </div></header>
 
@@ -65,16 +66,18 @@
   <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>Claude Code 와 Codex 를 지침 파일 한 벌로 쓰기</nav>
   <div class="hero">
     <h1>Claude Code 와 Codex 를 지침 파일 한 벌로 쓰기</h1>
-    <p class="post-meta"><time datetime="2026-08-23">2026년 8월 23일</time></p>
+    <p class="post-meta"><time datetime="2026-08-23">2026년 8월 23일</time> · 수정 <time datetime="2026-12-13">2026년 12월 13일</time></p>
   </div>
 
   <article class="post-body">
+
+
 
     <div class="note">
       <p><strong>요약.</strong> AI 코딩 에이전트를 두 개 쓰기 시작하면 지침 파일도 두 개가 됩니다. Claude Code 는 <code>CLAUDE.md</code> 를 읽고 Codex 는 <code>AGENTS.md</code> 를 읽기 때문입니다. 두 벌을 각각 관리하는 순간 어긋나기 시작합니다. 원본을 하나만 두고 나머지가 그것을 가리키게 하는 배치, 그리고 그 한 파일 안에서 에이전트별로 갈라 쓰는 방법을 정리했습니다.</p>
     </div>
     <div class="post-banner">
-      <a href="https://play.google.com/store/apps/details?id=com.droidactor.bt_numpad&amp;hl=ko&amp;referrer=utm_source%3Dsite"><img src="/assets/banner/bt-numpad.webp" width="800" height="200" loading="lazy" decoding="async" alt="도토리 블루투스 넘패드 - 폰을 PC 의 17키 숫자패드로"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.droidactor.lgtv&amp;hl=ko&amp;referrer=utm_source%3Dsite"><img src="/assets/banner/lgtv-qr-site.png" width="800" height="200" loading="lazy" decoding="async" alt="Google Play QR + 도토리 LG TV 리모컨 - 폰을 LG TV 의 리모컨으로"></a>
       <p>제가 만든 무료 앱입니다. 많이 써 주세요.</p>
     </div>
 
@@ -90,7 +93,7 @@
       <table>
         <thead><tr><th>항목</th><th>Claude Code</th><th>Codex CLI</th></tr></thead>
         <tbody>
-          <tr><td>읽는 파일</td><td><code>CLAUDE.md</code> (<code>AGENTS.md</code> 는 읽지 않습니다)</td><td><code>AGENTS.override.md</code> → <code>AGENTS.md</code> → fallback</td></tr>
+          <tr><td>읽는 파일</td><td><code>CLAUDE.md</code> (없으면 <code>AGENTS.md</code>, v2.1.277 부터)</td><td><code>AGENTS.override.md</code> → <code>AGENTS.md</code> → fallback</td></tr>
           <tr><td>전역 경로</td><td><code>~/.claude/CLAUDE.md</code></td><td><code>~/.codex/AGENTS.md</code></td></tr>
           <tr><td>다른 파일 임포트</td><td><code>@경로</code> 지원, 최대 4홉</td><td>없습니다 (제안 단계)</td></tr>
           <tr><td>다른 이름 인식</td><td>없습니다</td><td><code>project_doc_fallback_filenames</code></td></tr>
@@ -102,7 +105,7 @@
 
 ## Claude Code 전용
 - 여기부터는 Claude 만 읽는 내용입니다.</code></pre>
-    <p><code>CLAUDE.md</code> 를 이렇게 두 줄로 만들면 공통 지침은 <code>AGENTS.md</code> 한 곳에만 존재합니다. 임포트 아래에 Claude 전용 내용을 이어 쓸 수 있다는 점이 symlink 와 다릅니다.</p>
+    <p><code>CLAUDE.md</code> 를 이렇게 두 줄로 만들면 공통 지침은 <code>AGENTS.md</code> 한 곳에만 존재합니다. 임포트 아래에 Claude 전용 내용을 이어 쓸 수 있다는 점이 symlink 와 다릅니다. 이 대체 읽기는 Claude 쪽 파일이 없을 때만 동작하므로, Claude 전용 내용을 두는 순간 공통 파일을 끌어오는 것은 이 임포트 한 줄입니다.</p>
     <p>반대로 원본이 이미 <code>CLAUDE.md</code> 인 환경이라면 Codex 쪽 설정을 고칩니다. <code>~/.codex/config.toml</code> 에 한 줄입니다.</p>
     <pre><code>project_doc_fallback_filenames = [&quot;CLAUDE.md&quot;]</code></pre>
     <p>Codex 는 디렉터리마다 한 파일만 집습니다. <code>AGENTS.override.md</code>, <code>AGENTS.md</code>, fallback 순으로 보고 먼저 걸린 것 하나만 씁니다. 따라서 <code>AGENTS.md</code> 가 옆에 있는 디렉터리에서는 <code>CLAUDE.md</code> 가 읽히지 않습니다. 두 파일을 같은 폴더에 두고 둘 다 읽히기를 기대하면 안 됩니다.</p>
