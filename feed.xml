@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vibration Meter App: Hz, RPM &amp; CSV Logs</title>
+      <link>https://droidactor.github.io/blog/products/vibration-meter-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/vibration-meter-app/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Vibration Meter reads your phone's accelerometer while the phone lies flat: vibration level (RMS), peak, three axes, velocity RMS and the main frequency in Hz and RPM, with every measurement saved as a per-second record you can export as CSV or a PNG report for free.</description>
+    </item>
     <item>
       <title>No-Account, No-Subscription Android Apps</title>
       <link>https://droidactor.github.io/blog/products/free-android-tools-no-account/</link>

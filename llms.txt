@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 46 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 47 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -45,6 +45,7 @@
 - [Dotori File Vault](https://droidactor.github.io/apps/vault/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vault), `com.droidactor.vault`: Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.
 - [Dotori LG TV Remote](https://droidactor.github.io/apps/lgtv/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lgtv), `com.droidactor.lgtv`: A phone remote for LG webOS TVs that works over your home Wi-Fi instead of infrared. Trackpad, number pad, volume and channel rockers, and power on by Wake-on-LAN.
 - [Dotori Tally Counter](https://droidactor.github.io/apps/counter/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.counter), `com.droidactor.counter`: Tap anywhere to count. Two fingers add 5 and four add 10, and you can change the amount for each finger count.
+- [Dotori Vibration Meter](https://droidactor.github.io/apps/vibration/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vibration), `com.droidactor.vibration`: Free vibration meter and analyzer that uses your phone's accelerometer: live vibration level (RMS), 1-second peak, three axes, velocity RMS and main frequency in Hz and RPM, with records and CSV/PNG export. No account.
 
 ## Outdoors, GPS & Fitness
 - [Dotori Compass](https://droidactor.github.io/apps/compass/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.compass), `com.droidactor.compass`: Clean digital compass with True/Magnetic North switch, target bearing lock, magnetic interference check, 2-axis bubble level & inclinometer, live GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed and coordinates.

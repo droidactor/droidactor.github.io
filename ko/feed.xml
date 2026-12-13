@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>진동측정기 어플, 세탁기·자동차 진동을 폰으로 재고 기록하기</title>
+      <link>https://droidactor.github.io/ko/blog/products/vibration-meter-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/vibration-meter-app/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>폰을 잴 물체 위에 내려놓고 진동 크기(RMS)·순간 최대·3축, 주요 주파수(Hz·RPM)와 속도 RMS를 재고, 측정마다 저장되는 1초 기록을 CSV·PNG로 무료 내보내는 도토리 진동 측정기를 소개합니다.</description>
+    </item>
     <item>
       <title>계정·구독 없는 무료 안드로이드 앱 11가지</title>
       <link>https://droidactor.github.io/ko/blog/products/free-android-tools-no-account/</link>
