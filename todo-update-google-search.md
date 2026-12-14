@@ -22,12 +22,12 @@
 | live sitemap | **283개**. 12-12 19:01 KST 재대조: fetch 후 HEAD = origin/main = **`2621b2d`**. 직전 기준 `e25b101` 뒤 커밋 5개(`2fd7111` tuner Medium QR·배너 그림, `fa1dec5` 홈 처리방침 본문을 `/privacy/`로 이동·홈 `lastmod`, `883b44a` 2순위 앱 9개 FAQ·추천 절·경제 글 11편 삭제·옛 처리방침 링크 정리·새 묶음 가이드, `e9b62aa` 1순위 앱 5개 국문 FAQ, `2621b2d` lunar·koreametro 스크린샷 교체) 중 새 `<loc>` 2개(`(ko/)blog/products/free-android-tools-no-account/`)·삭제 11개(`/ko/blog/trending/economy/*`, live 11/11 `404`)이며, 로컬 두 파일의 LF 정규화 바이트와 live 두 파일이 HEAD blob과 일치한다(각 179,719바이트). 신규 2건 사전 점검·hreflang 상호 참조 2/2 통과. 다른 세션 기록 2,103개 파일 해시 감사에서 추가 접수·시도 기록은 없다(묶음 가이드는 `mobile/master/todo/ai-search-followup.md` 5번에 사이트 생성 기록만 있다). 원본 `.review/gsc-20261212/1900/`. |
 | Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-10 주간 재확인, §7.1). 원본 `.review/gsc-20261210/1525/sitemaps-tree.txt` |
 | Page indexing 보고서 | 기준일 **12-07**(12-10 15:27~15:28 KST 전수 재집계, 12-11 16:34·12-12 19:05 KST 확인 때도 `최종 업데이트: 26. 12. 7.`이라 재집계 안 함), 색인 **227** · 미색인 **40** (리디렉션 4 · 크롤링됨 34 · 다른 표준 2). 확인 계정 `droidactor@gmail.com`, 원본 `.review/gsc-20261210/1525/report-overview-tree.txt` |
-| 최근 접수 URL 검사 | **12-12 19:05~19:06 KST**(`ego lite`) 새 묶음 가이드 2건(`(ko/)blog/products/free-android-tools-no-account/`): 요청 직전 2건 모두 `아직 알려지지 않은 URL`, 2건 모두 `우선순위 크롤링 대기열` 접수 후 닫기 4초 뒤 재확인에서 할당량·오류 없음(`.review/gsc-20261212/1900/requests.jsonl`). 12-08~12 접수분은 보고서 기준일(12-07) 뒤라 보고서 합계에 합산하지 않는다 |
+| 최근 접수 URL 검사 | **12-14 09:02~09:06 KST**(`ego lite`) 도토리 진동 측정기 4건(`(ko/)apps/vibration/` · `(ko/)blog/products/vibration-meter-app/`): 요청 직전 4건 모두 `URL이 Google에 등록되어 있지 않음`, 4건 모두 `우선순위 크롤링 대기열` 접수 후 닫기 4초 뒤 재확인에서 할당량·오류 문구 없음. 원본 `.review/gsc-20261214/0902/requests.jsonl` |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
 | 네이버 서치어드바이저 | **11-17 로그인 계정 일치 확인·등록 사이트 0개**. 기존 사이트 요약에 직접 접근해도 `접근권한이 없습니다`. 8-10 등록 당시와 동일 계정인지는 기록 부족으로 미확정이며 sitemap 처리 결과도 미확인 |
-| 접수 원장 | **278개** (§4). 12-12 19:05~19:06 KST 새 묶음 가이드 2건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다 |
+| 접수 원장 | **282개** (§4). 12-14 09:02~09:06 KST 진동 측정기 4건 접수 반영. 12-12 19:05~19:06 KST 새 묶음 가이드 2건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다 |
 | 남은 요청 | 미접수 **0개** + 보류 **1개** (§2.1) |
-| 마지막 제출 시도 | **12-12 19:06:40 KST** 시도 → **19:06:49 접수**(`/ko/blog/products/free-android-tools-no-account/`, 닫기 확인 19:06:53; `ego lite`, 이번 회차 2건, 직전 24시간 창 안 시도 2건). 다음 정기 회차는 **12-13 19:12 KST 이후**(마지막 시도 + 24시간 + 여유 5분). 두 계정 합산 규칙은 계속 적용한다 |
+| 마지막 제출 시도 | **12-14 09:05:54 KST** 시도 → **09:06:15 접수**(`/ko/blog/products/vibration-meter-app/`, 닫기 확인 09:06:19; `ego lite`, 이번 회차 4건, 직전 24시간 창 안 시도 4건). 다음 정기 회차는 **12-15 09:11 KST 이후**(마지막 시도 09:05:54 + 24시간 + 여유 5분) |
 
 12-04 → 12-07 보고서 재대조: 색인 227개 전수 중 live sitemap(292개) 안 **223개**, 밖 4개(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/`)다. sitemap 중 색인 목록에 없는 URL은 **69개**(12-08~10 신규 18개 포함)다. 직전 대비 색인 진입 **2개**·이탈 **0개**로 순증 2개다. 진입은 12-08 다른 세션이 접수한 `(ko/)blog/products/edit-a-melody-score-draft/` 2개(각 `12-08` 크롤)다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **34개**(최신 크롤 12-04), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)로 세 미색인 사유 모두 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다.
 
@@ -222,6 +222,7 @@
 | 12-10 12:05~12:06 | 4 | `(ko/)apps/hud/` · `(ko/)blog/products/gps-speedometer-hud-app/` — 다른 세션(`README.md` `315b2a8`, `QUEUED` 확인) |
 | 12-11 16:28~16:33 | 6 | `(ko/)apps/{clock,calc}/` · `(ko/)blog/products/expression-voice-photo-calculator-app/` — `ego lite`, 6/6 접수·닫기 재확인 완료(`.review/gsc-20261211/1630/`) |
 | 12-12 19:05~19:06 | 2 | `(ko/)blog/products/free-android-tools-no-account/` — `ego lite`, 2/2 접수·닫기 재확인 완료(`.review/gsc-20261212/1900/`) |
+| 12-14 09:02~09:06 | 4 | `(ko/)apps/vibration/` · `(ko/)blog/products/vibration-meter-app/` — `ego lite`, 4/4 접수·닫기 재확인 완료(`.review/gsc-20261214/0902/`) |
 
 ---
 
