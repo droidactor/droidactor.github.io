@@ -822,3 +822,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 진동 측정기 출시 준비 (2026-12-13)
 
 `apps/vibration/`·`ko/apps/vibration/` 제품 페이지(출시 예정 상태, 샷 4장 `assets/shots/vibration/`), 처리방침 `#privacy-vibration`(한·영, 권한 표 `HIGH_SAMPLING_RATE_SENSORS` 행 신설), 홈·허브 생활 도구 카드·JSON-LD·역방향 링크·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — 1.0.1 에서 AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 코골이·잠꼬대 녹음 출시 준비 (2026-12-14)
+
+`apps/snore/`·`ko/apps/snore/` 제품 페이지(출시 예정 상태, 샷 4장 `assets/shots/snore/` — 원본 `_media/screenshot/snore/` 의 `01-result`·`02-precheck`·`03-play`·`06-stopped`), 처리방침 `#privacy-snore`(한·영, 권한 표 `FOREGROUND_SERVICE_MICROPHONE` 행 신설, `RECORD_AUDIO`·`POST_NOTIFICATIONS`·`FOREGROUND_SERVICE`·`INTERNET`/`ACCESS_NETWORK_STATE` 행에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 50번·역방향 링크·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
