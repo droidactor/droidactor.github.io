@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 47 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 48 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -15,6 +15,7 @@
 ## Audio & Music
 - [Dotori Music Notes](https://droidactor.github.io/apps/musicalnote/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.musicalnote), `com.droidactor.musicalnote`: Turn unaccompanied melody audio or recordings into editable sheet music drafts on your phone, compare with the original audio, and export MIDI, MusicXML or PDF.
 - [Dotori Sheet Music Scanner](https://droidactor.github.io/apps/sheetplayer/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.sheetplayer), `com.droidactor.sheetplayer`: Read a printed single-line melody (treble or bass clef) from photos or a PDF on your phone, play it back right away, tap wrong notes to fix them, and export MIDI, MusicXML or PDF.
+- [Dotori Snore & Sleep Recorder](https://droidactor.github.io/apps/snore/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.snore), `com.droidactor.snore`: Free snore recorder and sleep talk recorder: it listens all night, saves a clip only when a sound is louder than the background noise, labels possible snoring and talking on the device, and lets you play and save every clip as m4a. No account.
 - [Dotori Sound Meter & Spectrum](https://droidactor.github.io/apps/noise/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.noise), `com.droidactor.noise`: Free decibel meter (dBA, dBC, dBZ, Fast/Slow), 60-second history graph, 3-band and 28-band audio spectrum analyzer, 0.1 dB calibration and free CSV/image export. No raw audio saved.
 - [Dotori Tuner & Metronome](https://droidactor.github.io/apps/tuner/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.tuner), `com.droidactor.tuner`: Tune your instrument and practice with a steady metronome. A chromatic and instrument tuner for guitar, ukulele, bass, violin, viola and cello, with every feature free.
 
