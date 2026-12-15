@@ -83,7 +83,7 @@
 - [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
 
 ## Coming Soon (Not Yet on Google Play)
-- [Dotori AOD & Widget Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog, digital and hybrid AOD desk clock, official Android Screen Saver (DreamService), ambient & scheduled night dimming, and native home screen clock widgets. No clock ads, zero dangerous permissions.
+- [Dotori Stylish Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog (8 faces), digital (5 faces) and hybrid desk clock, ambient & scheduled night dimming, and native home screen clock widgets. Zero dangerous permissions, no login.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact
