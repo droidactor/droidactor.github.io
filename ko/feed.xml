@@ -16,6 +16,14 @@
       <description>읽기만 할 사진을 갤러리에 남기지 않는 도토리 돋보기. 화면을 멈춰 확대하고 큰 글씨·오프라인 음성으로 읽으며, 필요한 사진만 따로 저장합니다.</description>
     </item>
     <item>
+      <title>악보를 찍어 듣고, 틀린 음은 고치는 도토리 악보 스캐너</title>
+      <link>https://droidactor.github.io/ko/blog/products/scan-sheet-music-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/scan-sheet-music-app/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>인쇄된 단선율 악보를 사진·PDF에서 읽어 재생하고, 틀린 음을 고쳐 MIDI·MusicXML·PDF로 저장하는 무료 앱 도토리 악보 스캐너를 소개합니다.</description>
+    </item>
+    <item>
       <title>코골이 어플, 녹음 전부 듣고 m4a로 저장하기</title>
       <link>https://droidactor.github.io/ko/blog/products/snore-sleep-recorder/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/snore-sleep-recorder/</guid>
