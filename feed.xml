@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Magnifier App: Skip the Photo Cleanup</title>
+      <link>https://droidactor.github.io/blog/products/magnifier-small-print-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/magnifier-small-print-app/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Read small print without adding a photo to your gallery. Dotori Magnifier freezes the view, enlarges text and reads it aloud, with photos saved only when you choose Save.</description>
+    </item>
     <item>
       <title>Snore recorder: hear every clip free</title>
       <link>https://droidactor.github.io/blog/products/snore-sleep-recorder/</link>

@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>돋보기 어플, 사진 저장 없이 확대하고 읽기</title>
+      <link>https://droidactor.github.io/ko/blog/products/magnifier-small-print-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/magnifier-small-print-app/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>읽기만 할 사진을 갤러리에 남기지 않는 도토리 돋보기. 화면을 멈춰 확대하고 큰 글씨·오프라인 음성으로 읽으며, 필요한 사진만 따로 저장합니다.</description>
+    </item>
     <item>
       <title>코골이 어플, 녹음 전부 듣고 m4a로 저장하기</title>
       <link>https://droidactor.github.io/ko/blog/products/snore-sleep-recorder/</link>
