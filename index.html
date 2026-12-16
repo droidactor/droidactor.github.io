@@ -426,6 +426,12 @@
           "position": 50,
           "url": "https://droidactor.github.io/apps/snore/",
           "name": "Dotori Snore & Sleep Recorder"
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "url": "https://droidactor.github.io/apps/mycar/",
+          "name": "Dotori Find My Car"
         }
       ]
     }
@@ -784,6 +790,14 @@
           <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.droidactor.pedometer&amp;hl=en&amp;referrer=utm_source%3Dsite">Google Play</a><a href="/apps/pedometer/">Details</a></div>
         </div>
       </article>
+      <article class="app">
+        <img class="ico" src="/assets/icons/mycar.png" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <div class="app-body">
+          <h4><a href="/apps/mycar/"><span class="dotori">Dotori</span> Find My Car</a></h4>
+          <p>Save parked cars and spots, and find back by arrow, distance or navigation apps.</p>
+          <div class="links"><span class="badge soon">Coming soon</span><a href="/apps/mycar/">Details</a></div>
+        </div>
+      </article>
       </div>
     </div>
     <div class="cat" id="subway">
@@ -1021,7 +1035,7 @@
     <h2>Privacy policy</h2>
     <p><strong>This privacy policy now has its own page: <a href="/privacy/">droidactor.github.io/privacy/</a>.</strong></p>
     <p class="lead">
-      Effective date: 15 December 2026 · Developer: droidactor (individual developer) ·
+      Effective date: 16 December 2026 · Developer: droidactor (individual developer) ·
       Contact: <a href="mailto:droidactor@gmail.com">droidactor@gmail.com</a> ·
       Applies to every app listed in section 7 below.
       <br><a href="/ko/privacy/" hreflang="ko" lang="ko">한국어 개인정보 처리방침</a>
@@ -1167,8 +1181,8 @@
           <tr><td><code>RECORD_AUDIO</code></td><td><a href="#privacy-keyboard"><span class="dotori">Dotori</span> Bluetooth Keyboard</a> · <a href="#privacy-morse"><span class="dotori">Dotori</span> Morse</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a> · <a href="#privacy-snore"><span class="dotori">Dotori</span> Snore &amp; Sleep Recorder</a></td><td>Requests microphone access when you enable voice input. Speech is recognized on the device; audio is not sent to a server or the connected host. Morse processes steady tones locally without recording or uploading audio. Tuner &amp; Metronome uses the microphone only while its Tuner tab is on screen and analyzes pitch in memory on the phone; sound is not recorded, saved or sent. Music Notes saves user-started recordings as private WAV files and processes them on the device. Voice Calculator requests the microphone only when you start Android 12+ on-device voice input and does not send audio to a developer server. Snore &amp; Sleep Recorder listens only from when you press Start until the recording ends (12 hours at most), saves a clip as a private m4a file only when a sound is louder than the background noise, and labels it on the device; audio is not uploaded.</td></tr>
           <tr>
             <td><code>CAMERA</code></td>
-            <td><a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> · <a href="#privacy-qr"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a> · <a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a></td>
-            <td>ID Photo Maker requests it only when you choose to take a photo; the captured photo is processed on the device and is not sent to a server. QR &amp; Barcode Scanner requests it to scan and reads codes from the camera preview on the device; camera frames are not stored or sent. Flashlight Camera requests it only when you open its photo screen; photos are saved on the phone and are not sent anywhere. Magnifier uses it for the live magnifier preview, freezing a frame and on-device text recognition; frozen frames stay in memory unless you tap Save or Share. Text Scanner uses it only for taking photos; photos stay in memory, are never saved to the gallery or a file, and gallery or shared images can be read without it. Voice Calculator requests it only when you open printed-formula photo scanning; photos are processed in memory and not saved to your gallery, and gallery selection works without it.</td>
+            <td><a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> · <a href="#privacy-qr"><span class="dotori">Dotori</span> QR &amp; Barcode Scanner</a> · <a href="#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a> · <a href="#privacy-mycar"><span class="dotori">Dotori</span> Find My Car</a></td>
+            <td>ID Photo Maker requests it only when you choose to take a photo; the captured photo is processed on the device and is not sent to a server. QR &amp; Barcode Scanner requests it to scan and reads codes from the camera preview on the device; camera frames are not stored or sent. Flashlight Camera requests it only when you open its photo screen; photos are saved on the phone and are not sent anywhere. Magnifier uses it for the live magnifier preview, freezing a frame and on-device text recognition; frozen frames stay in memory unless you tap Save or Share. Text Scanner uses it only for taking photos; photos stay in memory, are never saved to the gallery or a file, and gallery or shared images can be read without it. Voice Calculator requests it only when you open printed-formula photo scanning; photos are processed in memory and not saved to your gallery, and gallery selection works without it. Find My Car requests it optionally only when you choose to take a parking pillar or spot photo; captured photos stay in app-private storage (never added to your public gallery or uploaded), and saving spots, guidance and picking photos work without it.</td>
           </tr>
           <tr>
             <td><code>WRITE_EXTERNAL_STORAGE</code><br>(Android 9 and earlier)</td>
@@ -1177,7 +1191,7 @@
           </tr>
           <tr>
             <td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
-            <td>All, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a>. These apps get these declarations through the advertising library. · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-lunar"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-sheetplayer"><span class="dotori">Dotori</span> Sheet Music Scanner</a> · <a href="#privacy-hud"><span class="dotori">Dotori</span> GPS Speedometer HUD</a> · <a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a> · <a href="#privacy-clock"><span class="dotori">Dotori</span> Stylish Clock</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a> · <a href="#privacy-vibration"><span class="dotori">Dotori</span> Vibration Meter</a> · <a href="#privacy-snore"><span class="dotori">Dotori</span> Snore &amp; Sleep Recorder</a></td>
+            <td>All, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a>. These apps get these declarations through the advertising library. · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-lunar"><span class="dotori">Dotori</span> Date &amp; Lunar Calculator</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a> · <a href="#privacy-sheetplayer"><span class="dotori">Dotori</span> Sheet Music Scanner</a> · <a href="#privacy-hud"><span class="dotori">Dotori</span> GPS Speedometer HUD</a> · <a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a> · <a href="#privacy-clock"><span class="dotori">Dotori</span> Stylish Clock</a> · <a href="#privacy-calc"><span class="dotori">Dotori</span> Voice Calculator</a> · <a href="#privacy-vibration"><span class="dotori">Dotori</span> Vibration Meter</a> · <a href="#privacy-snore"><span class="dotori">Dotori</span> Snore &amp; Sleep Recorder</a> · <a href="#privacy-mycar"><span class="dotori">Dotori</span> Find My Car</a></td>
             <td>To reach the devices or sources you asked for, fetch ads, check for Google Play app updates, and fetch signed operational notices and the list of our apps for Promo cards from droidactor.github.io. The HID
               remotes send your input over Bluetooth, not over the internet. <a href="#privacy-currency"><span class="dotori">Dotori</span> Currency
               Converter</a> fetches the daily exchange-rate table, and the amounts you type are not
@@ -1259,8 +1273,8 @@
           </tr>
           <tr>
             <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td>
-            <td><a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a></td>
-            <td>Optional foreground-only access while the app is open on screen for local magnetic declination (True North), GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed, and current coordinates. No background location or foreground service; the Magnetic North compass and bubble level work without it.</td>
+            <td><a href="#privacy-compass"><span class="dotori">Dotori</span> Compass</a> · <a href="#privacy-mycar"><span class="dotori">Dotori</span> Find My Car</a></td>
+            <td>Optional foreground-only access while the app is open on screen for local magnetic declination (True North), GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed, and current coordinates. No background location or foreground service; the Magnetic North compass and bubble level work without it. Find My Car uses foreground-only location while the app is open on screen to acquire GPS fixes for saving spots and to compute straight-line distance, bearing arrow and magnetic declination, with no background location or foreground service.</td>
           </tr>
           <tr>
             <td><code>HIGH_SAMPLING_RATE_SENSORS</code></td>
@@ -1274,7 +1288,7 @@
           </tr>
           <tr>
             <td><code>AD_ID</code></td>
-            <td>Every ad-supported app, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a> (not <span class="dotori">Dotori</span> YouTube Downloader, <span class="dotori">Dotori</span> Sheet Music Scanner 1.0.0, <span class="dotori">Dotori</span> GPS Speedometer HUD 1.0.0, <span class="dotori">Dotori</span> Compass 1.0.0, <span class="dotori">Dotori</span> Vibration Meter 1.0.0, or <span class="dotori">Dotori</span> Snore &amp; Sleep Recorder 1.0.0) · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a></td>
+            <td>Every ad-supported app, including <a href="#privacy-receipt"><span class="dotori">Dotori</span> Receipt Scanner</a>, <a href="#privacy-namecard"><span class="dotori">Dotori</span> Business Card Scanner</a>, <a href="#privacy-idphoto"><span class="dotori">Dotori</span> ID Photo Maker</a> and <a href="#privacy-hangul"><span class="dotori">Dotori</span> Learn Hangul</a> · <a href="#privacy-hannum"><span class="dotori">Dotori</span> Learn Korean Numbers</a> · <a href="#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a> (not <span class="dotori">Dotori</span> YouTube Downloader, <span class="dotori">Dotori</span> Sheet Music Scanner 1.0.0, <span class="dotori">Dotori</span> GPS Speedometer HUD 1.0.0, <span class="dotori">Dotori</span> Compass 1.0.0, <span class="dotori">Dotori</span> Vibration Meter 1.0.0, <span class="dotori">Dotori</span> Snore &amp; Sleep Recorder 1.0.0, or <span class="dotori">Dotori</span> Find My Car 1.0.0) · <a href="#privacy-koreametro"><span class="dotori">Dotori</span> Korea Metro</a> · <a href="#privacy-alarm"><span class="dotori">Dotori</span> Alarm Clock</a> · <a href="#privacy-pedometer"><span class="dotori">Dotori</span> Pedometer</a> · <a href="#privacy-tuner"><span class="dotori">Dotori</span> Tuner &amp; Metronome</a> · <a href="#privacy-musicalnote"><span class="dotori">Dotori</span> Music Notes</a> · <a href="#privacy-bike"><span class="dotori">Dotori</span> Korea Bike</a> · <a href="#privacy-magnifier"><span class="dotori">Dotori</span> Magnifier</a> · <a href="#privacy-textscanner"><span class="dotori">Dotori</span> Text Scanner</a></td>
             <td>Ad delivery and measurement by the Google Mobile Ads SDK
               (<code>com.google.android.gms.permission.AD_ID</code>). The SDK declares this itself through
               manifest merging, so it is present in the installed app even where an app's own manifest does
@@ -1282,7 +1296,7 @@
           </tr>
           <tr>
             <td><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td>
-            <td>All ad-supported apps (not YouTube Downloader, Dotori Sheet Music Scanner 1.0.0, Dotori GPS Speedometer HUD 1.0.0, Dotori Compass 1.0.0, <span class="dotori">Dotori</span> Vibration Meter 1.0.0, or <span class="dotori">Dotori</span> Snore &amp; Sleep Recorder 1.0.0)</td>
+            <td>All ad-supported apps (not YouTube Downloader, Dotori Sheet Music Scanner 1.0.0, Dotori GPS Speedometer HUD 1.0.0, Dotori Compass 1.0.0, <span class="dotori">Dotori</span> Vibration Meter 1.0.0, <span class="dotori">Dotori</span> Snore &amp; Sleep Recorder 1.0.0, or <span class="dotori">Dotori</span> Find My Car 1.0.0)</td>
             <td>Advertising-related declarations merged from Google Mobile Ads. They do not give the developer access to app content.</td>
           </tr>
           <tr>
@@ -1388,6 +1402,7 @@
       <li id="privacy-light"><a href="/privacy/#privacy-light"><span class="dotori">Dotori</span> Flashlight Camera</a></li>
       <li id="privacy-seoulmetro"><a href="/privacy/#privacy-seoulmetro"><span class="dotori">Dotori</span> Seoul Metro</a></li>
       <li id="privacy-remote"><a href="/privacy/#privacy-remote"><span class="dotori">Dotori</span> PC Video Remote</a></li>
+      <li id="privacy-mycar"><a href="/privacy/#privacy-mycar"><span class="dotori">Dotori</span> Find My Car</a></li>
     </ul>
 
 <div class="policy" id="privacy-daejeonmetro">
