@@ -619,6 +619,25 @@
   </url>
 
   <url>
+    <loc>https://droidactor.github.io/blog/products/find-saved-documents-app/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/find-saved-documents-app/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/find-saved-documents-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/find-saved-documents-app/"/>
+  </url>
+  <url>
+    <loc>https://droidactor.github.io/ko/blog/products/find-saved-documents-app/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/find-saved-documents-app/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/find-saved-documents-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/find-saved-documents-app/"/>
+  </url>
+
+  <url>
     <loc>https://droidactor.github.io/blog/products/magnifier-small-print-app/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -2711,8 +2730,8 @@
   </url>
 <url><loc>https://droidactor.github.io/apps/phonehealth/</loc><lastmod>2026-12-15</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/phonehealth/"/><xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/phonehealth/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/phonehealth/"/></url>
 <url><loc>https://droidactor.github.io/ko/apps/phonehealth/</loc><lastmod>2026-12-15</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/phonehealth/"/><xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/phonehealth/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/phonehealth/"/></url>
-<url><loc>https://droidactor.github.io/apps/finder/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://droidactor.github.io/ko/apps/finder/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://droidactor.github.io/apps/finder/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://droidactor.github.io/ko/apps/finder/</loc><lastmod>2026-12-16</lastmod></url>
   <url>
     <loc>https://droidactor.github.io/apps/mycar/</loc>
     <lastmod>2026-12-16</lastmod>

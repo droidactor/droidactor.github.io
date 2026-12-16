@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 48 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 49 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -43,6 +43,7 @@
 - [Dotori WiFi Scanner](https://droidactor.github.io/apps/wifi-scout/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.wifi_scout), `com.droidactor.wifi_scout`: Sweeps the private subnet of your current Wi-Fi and lists every device that answers as IP, kind and note. No location permission, nothing uploaded.
 
 ## Everyday Utilities & Privacy
+- [Dotori File Finder](https://droidactor.github.io/apps/finder/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.finder), `com.droidactor.finder`: Dotori File Finder is an on-device file search app for documents and files saved on your phone. Find a file by part of its name or a word inside a PDF or TXT, even when you cannot remember its folder or full filename. See matching text snippets and the saved location together.
 - [Dotori File Vault](https://droidactor.github.io/apps/vault/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vault), `com.droidactor.vault`: Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.
 - [Dotori LG TV Remote](https://droidactor.github.io/apps/lgtv/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lgtv), `com.droidactor.lgtv`: A phone remote for LG webOS TVs that works over your home Wi-Fi instead of infrared. Trackpad, number pad, volume and channel rockers, and power on by Wake-on-LAN.
 - [Dotori Tally Counter](https://droidactor.github.io/apps/counter/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.counter), `com.droidactor.counter`: Tap anywhere to count. Two fingers add 5 and four add 10, and you can change the amount for each finger count.
@@ -84,7 +85,6 @@
 
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori Tone & Spectrum](https://droidactor.github.io/apps/sound/) (`com.droidactor.sound`): Generate a pure sine tone at a chosen frequency and inspect microphone frequency components in a relative spectrum. Audio stays on the device.
-- [Dotori File Finder](https://droidactor.github.io/apps/finder/) (`com.droidactor.finder`): Dotori File Finder is an on-device file search app for documents and files saved on your phone. Find a file by part of its name or a word inside a PDF or TXT, even when you cannot remember its folder or full filename. See matching text snippets and the saved location together.
 - [Dotori Find My Car](https://droidactor.github.io/apps/mycar/) (`com.droidactor.mycar`): Save where you parked or bookmark favorite restaurants and places in one tap. View a clean straight-line direction arrow and remaining distance on Google Maps, attach floor notes and private spot photos, and hand off coordinates to installed navigation apps. No account or subscription.
 - [Dotori Phone Health](https://droidactor.github.io/apps/phonehealth/): Battery, RAM, internal storage, thermal status and uptime at a glance. Save manual snapshots and compare numeric differences, without dangerous permissions or a background service.
 - [Dotori Stylish Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog (8 faces), digital (5 faces) and hybrid desk clock, ambient & scheduled night dimming, and native home screen clock widgets. Zero dangerous permissions, no login.
