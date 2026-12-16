@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>내차 찾기, 주차 위치와 맛집 기록하고 직선 화살표로 찾기</title>
+      <link>https://droidactor.github.io/ko/blog/products/find-parked-car-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/find-parked-car-app/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>도토리 내차 찾기로 주차 위치와 다시 가고 싶은 음식점·명소를 층수 칩·현장 사진과 함께 원탭 기록하고, Google 지도 위 직선 방향 화살표와 남은 거리 또는 설치된 내비 앱으로 찾아갑니다.</description>
+    </item>
+    <item>
       <title>파일 찾기, 이름 몰라도 PDF 속 단어로 검색하기</title>
       <link>https://droidactor.github.io/ko/blog/products/find-saved-documents-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/find-saved-documents-app/</guid>

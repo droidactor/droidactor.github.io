@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 49 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 50 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -51,6 +51,7 @@
 
 ## Outdoors, GPS & Fitness
 - [Dotori Compass](https://droidactor.github.io/apps/compass/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.compass), `com.droidactor.compass`: Clean digital compass with True/Magnetic North switch, target bearing lock, magnetic interference check, 2-axis bubble level & inclinometer, live GNSS satellite signal strength, offline EGM96 sea-level altitude, GPS speed and coordinates.
+- [Dotori Find My Car](https://droidactor.github.io/apps/mycar/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.mycar), `com.droidactor.mycar`: Save where you parked or bookmark favorite restaurants and places in one tap. View a clean straight-line direction arrow and remaining distance on Google Maps, attach floor notes and private spot photos, and hand off coordinates to installed navigation apps. No account or subscription.
 - [Dotori GPS Speedometer HUD](https://droidactor.github.io/apps/hud/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.hud), `com.droidactor.hud`: High-contrast GPS speedometer with automotive analog cluster, 64-segment sport arc, oversized digital cockpit and pure-black OLED windshield HUD mirror. Ad-free driving views, no account.
 - [Dotori GPS Tracker](https://droidactor.github.io/apps/gps/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.gps), `com.droidactor.gps`: Trail maps and recipient map choices. Trip step recording is coming in an upcoming update.
 - [Dotori Korea Bike](https://droidactor.github.io/apps/bike/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.bike), `com.droidactor.bike`: Ride Korea's 13 national cross-country bike paths with path following, certification centers and facilities, a large-font cycle computer, screen-off recording and personal section progress. No account or subscription.
@@ -85,7 +86,6 @@
 
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori Tone & Spectrum](https://droidactor.github.io/apps/sound/) (`com.droidactor.sound`): Generate a pure sine tone at a chosen frequency and inspect microphone frequency components in a relative spectrum. Audio stays on the device.
-- [Dotori Find My Car](https://droidactor.github.io/apps/mycar/) (`com.droidactor.mycar`): Save where you parked or bookmark favorite restaurants and places in one tap. View a clean straight-line direction arrow and remaining distance on Google Maps, attach floor notes and private spot photos, and hand off coordinates to installed navigation apps. No account or subscription.
 - [Dotori Phone Health](https://droidactor.github.io/apps/phonehealth/): Battery, RAM, internal storage, thermal status and uptime at a glance. Save manual snapshots and compare numeric differences, without dangerous permissions or a background service.
 - [Dotori Stylish Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog (8 faces), digital (5 faces) and hybrid desk clock, ambient & scheduled night dimming, and native home screen clock widgets. Zero dangerous permissions, no login.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.

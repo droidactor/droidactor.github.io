@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Save parking spots and find your car</title>
+      <link>https://droidactor.github.io/blog/products/find-parked-car-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/find-parked-car-app/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Use Dotori Find My Car to save where you parked or bookmark favorite restaurants and places with floor notes and private photos, then head back using a straight-line direction arrow on Google Maps or your installed navigation app.</description>
+    </item>
+    <item>
       <title>Find saved documents by name or PDF text</title>
       <link>https://droidactor.github.io/blog/products/find-saved-documents-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/find-saved-documents-app/</guid>
