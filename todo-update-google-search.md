@@ -1,6 +1,6 @@
 # Google Search Console 운영 문서 — droidactor.github.io
 
-마지막 갱신 2026-12-16 07:02 KST 파일 찾기·폰 상태 한영 제품 페이지 4건 접수(`5ef7c3c` · sitemap 299개 · 원장 294 · 대기 0·보류 1). 사용자 지시 "제출 : 이번만 예외로 지금 시도 해 봐"에 따라 이번 회차만 KST 09시·24시간+5분 대기 예외를 적용했다. 4건 모두 대기열 접수·닫기 후 지연 재확인 통과. 다음 정기 회차는 **12-17 09:00 KST 이후**다. 보고서는 기준일 **12-11**, 색인 **246**·미색인 **39**로 유지한다. 이번 접수 원본 `.review/gsc-20261216/0657/`, 직전 보고서 확인 `.review/gsc-20261216/0652/`, 전수 재집계 `.review/gsc-20261214/1455/`.
+마지막 갱신 2026-12-17 11:17 KST. 사용자 지시 "ego browser 로 지침 바꾸고, 시작"에 따라 제출 규칙·절차를 ego-browser로 변경했다. 신규 8건 모두 대기열 접수·닫기 후 지연 재확인 통과(`20958ab` · live sitemap 307개 · 원장 302 · 대기 0·보류 1). 로컬 clock 신규 글 2개는 아직 공개 전이라 제외했다. 다음 정기 회차는 **12-18 11:22 KST 이후**다. 보고서는 기준일 **12-11**, 색인 **246**·미색인 **39**로 유지한다. 이번 원본 `.review/gsc-20261217/1107/`, 전수 재집계 `.review/gsc-20261214/1455/`.
 
 이 문서에는 **다음 작업에 필요한 것만** 담는다. 지난 회차 기록·판독 근거·철회된 해석은 git 이력에 있다.
 
@@ -14,22 +14,22 @@
 
 ---
 
-## 1. 현재 상태 (2026-12-16)
+## 1. 현재 상태 (2026-12-17)
 
 | 항목 | 값 |
 |---|---|
 | 속성 | `https://droidactor.github.io/` (URL 접두어). 새 속성은 만들지 않는다 |
-| live sitemap | **299개**. 12-16 06:57 KST 재대조: fetch 후 HEAD = origin/main = **`5ef7c3c`**. 직전 `6e96b4f` 이후 커밋은 채널 QR·배너 4개 추가 1건뿐이며 새 `<loc>`·삭제 0개다. 앞선 `59d972d` 이후 추가된 `(ko/)apps/{finder,phonehealth}/` 4개는 이번에 모두 접수했다. live 두 파일은 HEAD blob과 바이트까지 일치한다(각 186,951바이트). 로컬 두 파일도 LF 정규화 후 서로 같으며 HEAD와의 차이는 이 4개 URL 블록의 순서뿐이다(내용 동일, 기존 미커밋 변경 유지). 4건 사전 점검·hreflang 상호 참조 재확인 4/4 통과. 다른 세션 기록 2,381개 파일 재감사에서 직전 점검 이후 추가 Google 접수·시도 기록은 없었다. 원본 `.review/gsc-20261216/0657/{sitemap-byte-check.json,preflight.json,hreflang.json,preflight-verification.json,cross-session-audit.json,cross-session-changed.json}`. |
-| Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-10 주간 재확인, §7.1). 원본 `.review/gsc-20261210/1525/sitemaps-tree.txt` |
-| Page indexing 보고서 | 기준일 **12-11**(12-14 14:48~14:50 KST 전수 재집계), 색인 **246** · 미색인 **39** (리디렉션 4 · 크롤링됨 33 · 다른 표준 2). 12-16 06:50 KST(`Aside`) 확인도 `최종 업데이트: 26. 12. 11.`로 같아 재집계하지 않았다. 확인 계정 `droidactor@gmail.com`, 이번 원본 `.review/gsc-20261216/0652/report-overview-tree.txt`, 전수 재집계 `.review/gsc-20261214/1455/`. |
-| 최근 접수 URL 검사 | **12-16 06:58~07:01 KST**(`Aside`) 파일 찾기·폰 상태 한영 제품 페이지 4건(`(ko/)apps/{finder,phonehealth}/`): 요청 직전 모두 `URL이 Google에 등록되어 있지 않음`·`아직 알려지지 않은 URL`, 4건 모두 `색인 생성 요청됨`·`우선순위 크롤링 대기열` 접수. 닫기 후 4초 이상 지난 재확인도 4/4 통과(최종 07:01:55), 할당량·오류 문구 없음. 원본 `.review/gsc-20261216/0657/requests.jsonl` |
+| live sitemap | **307개**. 12-17 11:08 KST 재대조: fetch 후 HEAD = origin/main = `20958ab`. 직전 `5ef7c3c` 이후 새 `<loc>` 8개·삭제 0개다. live 두 파일은 HEAD blob과 바이트까지 일치한다(각 190,251바이트). 로컬 두 파일은 LF 정규화 후 서로 같지만 공개 전 clock 홍보글 2개와 기존 URL 6개의 `lastmod` 변경이 있어 live와 다르다(로컬 309개). 기존 미커밋 변경은 보존했다. 신규 8건 사전 점검·hreflang 상호 참조 8/8 통과. 다른 세션 기록 2,475개 파일 재감사에서 추가 Google 접수·시도 기록은 없었다. 원본 `.review/gsc-20261217/1107/{sitemap-byte-check.json,preflight.json,hreflang.json,preflight-verification.json,cross-session-audit.json,cross-session-changed.json}`. |
+| Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-17 주간 재확인, §7.1). 원본 `.review/gsc-20261217/1107/sitemaps-tree.txt` |
+| Page indexing 보고서 | 기준일 **12-11**(12-14 전수 재집계), 색인 **246** · 미색인 **39** (리디렉션 4 · 크롤링됨 33 · 다른 표준 2). 12-17 11:07 KST(`ego-browser`)에도 `최종 업데이트: 26. 12. 11.`로 같아 재집계하지 않았다. 확인 계정 `droidactor@gmail.com`, 이번 원본 `.review/gsc-20261217/1107/report-overview-tree.txt`, 전수 재집계 `.review/gsc-20261214/1455/`. |
+| 최근 접수 URL 검사 | **12-17 11:10~11:16 KST**(`ego-browser`) finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건: 요청 직전 모두 `URL이 Google에 등록되어 있지 않음`·`아직 알려지지 않은 URL`. 8건 모두 `색인 생성 요청됨`·`우선순위 크롤링 대기열` 접수. 닫기 후 4초 이상 지난 재확인 8/8 통과, 할당량·오류 문구 없음. 원본 `.review/gsc-20261217/1107/requests.jsonl` |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
 | 네이버 서치어드바이저 | **12-16 `kw****` 계정의 `https://droidactor.github.io` 등록(26.12.10)·요약 접근 확인**. finder 신규 글 en 18:08:23·ko 18:10:10 KST 및 mycar 신규 글 en 20:10:24·ko 20:10:27 KST 수집 요청 등록을 목록에서 확인. 수집·색인 완료는 별도 확인 |
-| 접수 원장 | **294개** (§4). 12-16 파일 찾기·폰 상태 한영 제품 페이지 4건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다 |
-| 남은 요청 | 미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). 신규 제품 페이지 4건 접수 완료 |
-| 마지막 제출 시도 | **12-16 07:01:36 KST** 시도 → **07:01:50 접수**(`/ko/apps/phonehealth/`, 닫기 07:01:51·지연 재확인 07:01:55; `Aside`, 이번 회차 4건·직전 24시간 창 안 합계 8건). 사용자 지시로 이번 회차만 시각 예외 적용. 마지막 시도 + 24시간 + 여유 5분은 **12-17 07:07 KST**(분 단위 올림)이고, KST 09시 규칙을 함께 적용한 다음 정기 회차는 **12-17 09:00 KST 이후**다 |
+| 접수 원장 | **302개** (§4). 12-17 신규 8건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다. |
+| 남은 요청 | live sitemap 미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). 공개 전 clock 홍보글 2개는 배포 후 다시 대조한다. |
+| 마지막 제출 시도 | **12-17 11:16:08 KST** 시도 → **11:16:17 접수**(`/ko/apps/sound/`, 닫기 후 지연 재확인 11:16:22; `ego-browser`, 이번 회차·직전 24시간 창 안 합계 8건). 마지막 시도 + 24시간 + 여유 5분과 KST 09시 규칙을 적용한 다음 정기 회차는 **12-18 11:22 KST 이후**다. |
 
-12-07 → 12-11 보고서 재대조: 12-14에 전수 수집한 색인 246개 중 현재 live sitemap(299개) 안 **235개**, 밖 **11개**(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/` 4개와 12-11 삭제한 경제 글 7개)다. sitemap 중 이 색인 스냅샷 목록에 없는 URL은 **64개**(12-15 신규 4개·12-16 신규 4개 포함)이며 실시간 미색인 수는 아니다. 12-16에는 같은 색인 스냅샷을 새 sitemap과 대조했으며 전수 재집계하지 않았다. 직전 보고서 대비 색인 진입 **19개**·이탈 **0개**다. 진입은 `(ko/)apps/{sheetplayer,compass,hud,clock,calc}/` 10개, `(ko/)blog/products/{bluetooth-macro-pad-app,digital-compass-level-gps-app,gps-speedometer-hud-app,expression-voice-photo-calculator-app}/` 8개, `/ko/blog/techs/wezterm-shortcut-menu/` 1개다. 마지막 기술 글은 `크롤링됨`에서 `12-10` 크롤 후 색인으로 옮겨졌다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **33개**(최신 크롤 12-10), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)다. 크롤링됨 진입 0·이탈 1이며 다른 두 사유는 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다. 삭제된 경제 글은 과거 보고서에 남아 있는 값이며 현재 live 상태와 합산하지 않는다.
+12-07 → 12-11 보고서 재대조: 12-14에 전수 수집한 색인 246개 중 현재 live sitemap(307개) 안 **235개**, 밖 **11개**(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/` 4개와 12-11 삭제한 경제 글 7개)다. sitemap 중 이 색인 스냅샷 목록에 없는 URL은 **72개**(직전 64개 + 이번 신규 8개)이며 실시간 미색인 수는 아니다. 12-17에는 같은 색인 스냅샷을 새 sitemap과 대조했으며 전수 재집계하지 않았다. 직전 보고서 대비 색인 진입 **19개**·이탈 **0개**다. 진입은 `(ko/)apps/{sheetplayer,compass,hud,clock,calc}/` 10개, `(ko/)blog/products/{bluetooth-macro-pad-app,digital-compass-level-gps-app,gps-speedometer-hud-app,expression-voice-photo-calculator-app}/` 8개, `/ko/blog/techs/wezterm-shortcut-menu/` 1개다. 마지막 기술 글은 `크롤링됨`에서 `12-10` 크롤 후 색인으로 옮겨졌다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **33개**(최신 크롤 12-10), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)다. 크롤링됨 진입 0·이탈 1이며 다른 두 사유는 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다. 삭제된 경제 글은 과거 보고서에 남아 있는 값이며 현재 live 상태와 합산하지 않는다.
 
 그 사이 12-08~11 색인 요청 20건(채보 글 2·`sheetplayer` 2·`macropad` 2·`compass` 4·`hud` 4·`clock`/`calc`/계산기 글 6)과 새 앱·홍보글, AI 검색 메타, RSS·채널별 QR·배너 배포가 함께 진행됐다. 이후 묶음 가이드 2건(12-12)·진동 측정기 4건(12-14) 요청과 홈·허브 개편·경제 글 삭제·snore 배포도 있었다. 개별 조치의 효과로 단정하지 않는다. 색인 표는 100행씩 3쪽(100/100/46), 크롤링됨 표는 100행 1쪽(33), 리디렉션 4행·다른 표준 2행을 전수 수집했다. 셀의 아이콘 글꼴 문자(U+E000~F8FF)를 제거하고 중복·사유 간 겹침 0을 검사했다. 원본·전수 목록·차이는 `.review/gsc-20261214/1455/`에 있다. §2.3의 과거 관찰 기록보다 이 재집계가 최신이며, 기존 URL은 자동 재요청하지 않는다.
 
@@ -47,19 +47,14 @@
 
 ## 2. 할 일
 
-### 2.1 남은 요청 — finder·mycar 새 글 4건·보류 1건
+### 2.1 남은 요청 — 대기 0건·공개 전 2건·보류 1건
 
-| 순서 | URL |
+| 구분 | URL·다음 작업 |
 |---|---|
-| finder 신규 | `/blog/products/find-saved-documents-app/` — 12-16 `743cacd` 배포·공개 본문 확인. 다음 정기 회차 12-17 09:00 KST 이후, §2.2 사전 대조 후 요청 |
-| finder 신규 | `/ko/blog/products/find-saved-documents-app/` — 위와 같은 배포·공개 확인·요청 조건 |
-| mycar 신규 | `/blog/products/find-parked-car-app/` — 12-16 `fb4cb15` 배포·공개 본문 확인. 다음 정기 회차 12-17 09:00 KST 이후, §2.2 사전 대조 후 요청 |
-| mycar 신규 | `/ko/blog/products/find-parked-car-app/` — 위와 같은 배포·공개 확인·요청 조건 |
+| 공개 전 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 로컬 sitemap에만 있는 2개. 공개 배포 후 §2.2 사전 대조를 거쳐 새 후보로 합친다. 다음 정기 회차는 **12-18 11:22 KST 이후**다 |
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **사용자 결정 없이 재요청하지 않는다** |
 
-finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:24·ko 20:10:27 KST)는 네이버 서치어드바이저 수집 요청 등록을 목록에서 확인했다. Google 요청 후보는 위 네 개(+ 다음 회차 sitemap 대조에서 합칠 신규 제품 페이지)이며 네이버 요청 사실을 Google 접수로 세지 않는다.
-
-12-16 파일 찾기·폰 상태 한영 제품 페이지 4건을 모두 접수했다. 사용자 지시 "제출 : 이번만 예외로 지금 시도 해 봐"를 이번 회차의 KST 09시·24시간+5분 대기 예외 승인으로 반영했다. 제출 전 직전 24시간 시도는 전날 홍보글 4건, 이번 4건 접수 후 합계 8건이다. 사전 점검·hreflang 상호 참조를 재확인했고 요청 직전에는 모두 미색인이었다. `색인 생성 요청됨`·`우선순위 크롤링 대기열` 문구와 닫기 후 지연 재확인까지 4/4 통과했으며 할당량 초과·일반 제출 오류는 없었다. 원본 `.review/gsc-20261216/0657/{preflight.json,hreflang.json,requests.jsonl,round-summary.json,ledger-check.json}`. 다음 정기 회차는 **12-17 09:00 KST 이후**다. 오후 finder 홍보글 2건과 저녁 mycar 홍보글 2건이 새 후보로 추가됐으며 각 배포 직후 IndexNow 5 URL(제품 2·신규 글 2·llms.txt)을 HTTP 200으로 전송했다. 다른 세션의 새 배포 후보(`(ko/)apps/mycar/`·`(ko/)apps/sound/` 등)는 다음 회차 sitemap 대조에서 합친다. 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
+12-17 finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건을 ego-browser로 접수했다. 사전 점검·hreflang 상호 참조, 대기열 접수와 닫기 후 지연 재확인까지 8/8 통과했다. 할당량·일반 제출 오류는 없었다. 원본 `.review/gsc-20261217/1107/{preflight.json,hreflang.json,requests.jsonl,round-summary.json,ledger-check.json}`. 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
 
 ### 2.2 회차 절차 (daily 재대조 포함)
 
@@ -68,7 +63,7 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 3. **다른 세션 기록 확인** — 사이트 `README.md`, `F:/Git/kwak/mobile/**/todo-google-search.md`, `**/apps/*/play/README.md`에서 접수 기록을 찾아 §4에 옮긴다.
 4. **사전 점검** — 후보마다 HTTP 200 · 최종 URL 동일 · self canonical · `noindex`/`X-Robots-Tag` 없음 · live sitemap 포함 · hreflang 상호 참조. 출시 전(`Coming soon`) 페이지도 대상이다(yt-downloader·pedometer 선례). 11-14 스크립트 `.review/gsc-20261114/preflight.mjs`를 고쳐 쓴다(커밋 제외 파일이라 없으면 같은 항목으로 다시 짠다).
 5. **시작 시각** — **KST 09:00 이후**, 그리고 §1의 마지막 제출 시도(거절 포함, 두 계정 합산) + 24시간 + 여유 5분 뒤. **00:00 daily 재대조는 대조와 목록 갱신만 하고 제출하지 않는다.**
-6. **제출** — §3 절차로 Aside에서만 한다. 접수 즉시 기록하고, 원본은 회차 중에도 저장소 `.review/gsc-YYYYMMDD/`로 복사한다.
+6. **제출** — §3 절차로 ego-browser(`ego lite`)에서 한다. 접수 즉시 기록하고, 원본은 회차 중에도 저장소 `.review/gsc-YYYYMMDD/`에 저장한다.
 7. **문서 갱신** — §1·§2.1·§4.
 8. **보고서 재집계** — 기준일이 §1의 기준일을 넘었을 때만 한다(§2.4).
 
@@ -116,7 +111,7 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 
 ### 3.1 규칙
 
-- **Aside(실제 브라우저)로만 제출한다.** headless CDP로 낸 요청은 코드 7·일반 제출 오류로 거절된다(11-12 확정). Aside를 쓸 수 없으면 미루고 사용자에게 알린다.
+- **ego-browser(`ego lite`, 실제 브라우저)로 제출한다.** 12-17 사용자 지시 "ego browser 로 지침 바꾸고, 시작"으로 변경했다. headless CDP로 낸 요청은 코드 7·일반 제출 오류로 거절된 이력이 있다(11-12). ego-browser를 쓸 수 없으면 미루고 사용자에게 알린다.
 - **같은 URL은 다시 요청하지 않는다.** 판정은 §4 원장으로만, 언어 접두사까지 포함한 전체 URL로 한다. `/blog/techs/`와 `/ko/blog/techs/`는 슬러그가 같으니 슬러그로 찾지 않는다. 재요청은 효과도 없다(GSC가 대기열 순위가 바뀌지 않는다고 명시).
 - **KST 09:00 이후에만 제출한다.** 이 제한의 해제는 그 회차에 한해 사용자 승인으로만 한다.
 - **할당량** — 속성 단위로 보이고(추정), 24시간이 굴러가는 창이다. 날짜가 바뀌어도 초기화되지 않는다. 24시간 안 시도 11~12건 뒤 다음 건이 `할당량 초과`로 거절된 사례가 여러 번 있다.
@@ -127,18 +122,19 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 - 옛 URL(§5.1)에는 요청하지 않는다.
 - **성공 판정은 두 단계다.** ① `색인 생성 요청됨` + `우선순위 크롤링 대기열` 문구 ② 그 대화상자를 닫은 뒤 `할당량` 문구가 뒤따르지 않음. 결과 카드의 `✓ 색인 생성 요청됨`은 거절돼도 남으므로 근거가 아니다.
 
-### 3.2 Aside 절차
+### 3.2 ego-browser 절차
 
-- 시작은 전역 지침대로 `session-desktop.ps1 aside`를 쓰고, 조작은 `mcp__aside__repl`(세션 유지)로 한다. MCP가 없으면 대화형 `aside repl`(PTY)로 한다. 1회용 호출은 상태와 탭 소유가 끊긴다.
-- **계정** — `/u/0/` = `droidactor@gmail.com`. 매 회차 snapshot 트리에 이 주소가 있는지 확인한다. 두 번째 소유자 계정의 이메일은 공개 저장소라 적지 않는다.
+- 시작 전에 `ego-browser` 스킬과 `ego-browser skill` 출력을 읽는다. 보이는 `ego` 창이 없으면 전역 지침대로 `session-desktop.ps1 launch`로 띄운다. 조작은 `ego-browser nodejs`로 하며 PowerShell에서는 UTF-8 `.mjs` 파일을 실행한다.
+- 회차마다 `createTaskSpace(이름)`으로 격리 공간을 만들고 `p1`을 재사용한다. 다음 호출은 같은 이름의 `useTaskSpace(이름)`으로 이어 간다. JavaScript 변수는 호출마다 초기화되므로 공통 코드는 현재 회차 파일에 두고 다시 불러온다.
+- **계정** — `/u/0/` = `droidactor@gmail.com`. 매 회차 `page.snapshot({scope: "full_page"})` 트리에 이 주소가 있는지 확인한다. 두 번째 소유자 계정의 이메일은 공개 저장소라 적지 않는다.
 - 개요 URL: `https://search.google.com/u/0/search-console/index?resource_id=https%3A%2F%2Fdroidactor.github.io%2F&hl=ko`
-- 함수를 `globalThis`에 정의해 재사용한다. 호출 제한이 120초라 **한 호출에 한 건**씩 낸다(11-14 실측, 간격 대기 포함 건당 약 50초).
+- **한 호출에 한 건**씩 낸다. 원본과 시도·접수 시각은 저장소 `.review/`에 즉시 저장하고, 결과가 확인되지 않은 요청은 다시 실행하지 않는다.
 
 | 단계 | 하는 일 | 실패 시 |
 |---|---|---|
 | 0 | 개요로 `goto`. 계정 확인. 검사창이 안 보이면 banner의 `검색` 버튼 ref를 눌러 펼친다 | 중단 |
-| 1 | 검사창 `click` → `fill(url)` → `inputValue()`가 url과 같은지 확인 | 입력 게이트 실패 — 누르지 않는다 |
-| 2 | `press('Enter')` → snapshot에 `- text: "<url>"`이 뜰 때까지 3초 간격 폴링 | 착지 게이트 실패 — 누르지 않는다 |
+| 1 | 검사창 `page.click(selector)` → `page.fill(selector, url)` → `page.evaluate()`로 읽은 입력값이 url과 같은지 확인 | 입력 게이트 실패 — 누르지 않는다 |
+| 2 | `page.press(selector, 'Enter')` → snapshot에 `text "<url>"`과 URL 검사 결과가 뜰 때까지 확인 | 착지 게이트 실패 — 누르지 않는다 |
 | 3 | 요청 전 상태를 기록. 이미 색인이면 건너뛴다 | — |
 | 4 | 같은 트리에서 요청 버튼 ref를 정규식으로 뽑아 클릭. 시도 기록을 먼저 저장 | 버튼 없음 → 중단 |
 | 5 | `우선순위 크롤링 대기열`이 뜰 때까지 3초 × 50회(150초). `할당량`이 보이면 그날 끝 | 끝까지 결과 문구가 없으면 접수 불명으로 기록하고 그날 끝. 재요청하지 않는다(`/hi/blog/` 선례) |
@@ -146,23 +142,24 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 | 7 | `닫기` ref 클릭 → 4초 → 다시 snapshot해 `할당량`·`문제가 발생했습니다`가 없는지 확인 | 그날 끝 |
 
 ```
-검사창   : input[role="combobox"][aria-label*="모든 URL 검사"]
-요청 버튼: /- button "색인 생성 요청[^"]*" \[ref=(e\d+)\]/
-닫기 버튼: /- button "닫기" \[ref=(e\d+)\]/
+검사창   : loc=css:input[aria-label*="모든 URL 검사"]
+요청 버튼: /button "색인 생성 요청[^"]*" \[ref=(\d+)/
+닫기 버튼: /button "닫기" \[ref=(\d+)/ 또는 button ref 바로 아래의 text "닫기"
+클릭     : page.click(`@${ref}`)
 ```
 
 **함정**
 
 - 요청을 마치면 GSC가 검사창을 접는다. 매 건 개요로 `goto`해서 시작한다.
 - 버튼은 텍스트 selector로 잡히지 않는다. ref는 snapshot마다 바뀌므로 착지한 그 트리에서 뽑아 바로 쓴다.
-- 판정은 `snapshot(page)`의 `.tree`로 한다. `textContent()`에는 직전 화면의 잔재가 섞인다. `tree.slice()`·`split()`으로 자르지 말고 정규식으로 찾는다.
-- `isVisible()`은 요소가 없으면 예외를 던진다. `count()`를 먼저 본다. `goBack()`은 SPA라 timeout이 나니 `goto`를 쓴다.
+- 판정은 `page.snapshot({scope: "full_page"})` 트리로 한다. `textContent()`에는 직전 화면의 잔재가 섞인다. 트리를 잘라 판정하지 말고 전체에서 정규식으로 찾는다.
+- Playwright의 `locator()`·`isVisible()`·`count()`를 사용하지 않는다. 요소 확인과 입력값 읽기는 `page.evaluate()`로 하고, 이동은 `page.goto()`로 한다.
 - 착지 게이트에 `사용자 선언 표준 URL`을 쓰지 않는다(신규 URL은 `해당사항 없음`이다). `데이터 가져오는 중` 모달은 무시한다.
 - 대기열 문구까지 1~2분 걸릴 수 있다(최대 150초 관측). 버튼을 다시 누르지 않는다.
 - `실제 URL 테스트` 버튼을 먼저 누르지 않는다(모달이 5분 넘게 멈춘다). 요청 버튼이 테스트를 자동으로 한다.
 - 버튼에 보이는 라벨(`색인 생성 요청`/`다시 요청`)로 요청 이력을 판정하지 않는다.
-- **Aside가 재시작되면 REPL 함수와 탭이 사라지고, 세션 폴더(`~/.aside/u/0/sessions/<id>/artifacts`)도 지워질 수 있다**(11-14 실측). 오래 기다린 뒤에는 `typeof globalThis.<함수>`부터 확인하고, 원본은 바로바로 저장소 `.review/`로 복사한다.
-- 탭이 `closeTab` 뒤에도 남는 경우가 있다(11-13 대화형 CLI, `session-desktop.ps1 aside`로 연 탭). 끝에 `listBrowserTabs()`로 확인하고, 남으면 보고한다.
+- 브라우저 재시작·연결 오류 뒤에는 공간과 저장한 `requests.jsonl`부터 확인한다. 접수 불명 요청을 다시 누르지 않는다.
+- 회차를 마치면 별도 호출에서 같은 공간을 열어 `await task.finish({keep: []})`로 작업 탭을 정리한다. 로그인·CAPTCHA 등 사용자 조작이 필요하면 `task.handOff()` 후 알린다.
 
 ### 3.3 읽기 작업 (보고서·Sitemaps)
 
@@ -175,9 +172,9 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 
 ## 4. 요청 원장 — 재요청 금지 판정의 유일한 근거
 
-**고유 URL 294개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
+**고유 URL 302개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
 거절·실패·접수 불명(`/hi/blog/`)은 원장에 넣지 않는다. 중복 요청 3건(08-24 2건, 09-14 1건)은 합계에서 뺐다.
-12-16 07:02 KST 접수 후 재검산(근거 `.review/gsc-20261216/0657/ledger-check.json`): 행 합계 294 = 고유 294. 283개는 live sitemap(299개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 16개는 보류 1(`/hi/blog/`) · 요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 다른 세션의 `Mobile light/docs/todo-google-search.md`에 기록된 손전등 홍보글 한·영 2건은 이미 합산돼 있다. 영문은 첫 시도 결과를 못 받은 뒤 버튼 라벨로 미접수라고 보고 재시도한 기록이 있으나, §3.2대로 라벨은 접수 판정 근거가 아니다. 성공 기록은 고유 URL당 한 번만 센다.
+12-17 접수 후 재검산(근거 `.review/gsc-20261217/1107/ledger-check.json`): 행 합계 302 = 고유 302. 291개는 live sitemap(307개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 16개는 보류 1(`/hi/blog/`) · 요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 성공 기록은 고유 URL당 한 번만 센다.
 
 | 날짜 (KST) | 접수 | URL |
 |---|---|---|
@@ -232,6 +229,7 @@ finder 신규 2개(en 18:08:23·ko 18:10:10 KST)와 mycar 신규 2개(en 20:10:2
 | 12-14 15:04~15:08 | 4 | `(ko/)blog/products/snore-sleep-recorder/` · `(ko/)apps/snore/` — `Aside`, 사용자 지시로 이번 추가 회차 시각 예외 적용. 4/4 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261214/1500/`) |
 | 12-15 14:47~14:51 | 4 | `(ko/)blog/products/{magnifier-small-print-app,scan-sheet-music-app}/` — `Aside`, 사용자 지시로 이번 회차 시각 예외 적용. 4/4 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261215/1443/`) |
 | 12-16 06:58~07:01 | 4 | `(ko/)apps/{finder,phonehealth}/` — `Aside`, 사용자 지시로 이번 회차 KST 09시·24시간+5분 대기 예외 적용. 4/4 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261216/0657/`) |
+| 12-17 11:10~11:16 | 8 | `(ko/)blog/products/{find-saved-documents-app,find-parked-car-app}/` · `(ko/)apps/{mycar,sound}/` — `ego-browser`, 8/8 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261217/1107/`) |
 
 ---
 
