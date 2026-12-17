@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 50 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 51 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -77,6 +77,7 @@
 - [Dotori Alarm Clock](https://droidactor.github.io/apps/alarm/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.alarm), `com.droidactor.alarm`: Tap a 5, 10, 15, 30 or 60-minute quick nap preset. Customize each alarm’s snooze schedule and preview upcoming rings. Timers and a stopwatch are included.
 - [Dotori Date & Lunar Calculator](https://droidactor.github.io/apps/lunar/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lunar), `com.droidactor.lunar`: Convert Korean lunar dates, compare three ages and calculate Korean business days on your phone.
 - [Dotori Lunar Calendar](https://droidactor.github.io/apps/calendar/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.DrCalendar), `com.droidactor.DrCalendar`: Korean lunar calendar with the 24 solar terms, Sambok, Son-free days and Ganji. Register a lunar birthday or ancestral rite once and it lands on the right solar date every year through 2100.
+- [Dotori Stylish Clock](https://droidactor.github.io/apps/clock/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.clock), `com.droidactor.clock`: Calm, distraction-free analog (8 faces), digital (5 faces) and hybrid desk clock, ambient & scheduled night dimming, and native home screen clock widgets. Zero dangerous permissions, no login.
 
 ## Language & Learning
 - [Dotori Learn Hangul](https://droidactor.github.io/apps/hangul/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.hangul), `com.droidactor.hangul`: Learn the Korean alphabet from its 1446 design: letter shapes, sounds and real words.
@@ -87,7 +88,6 @@
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori Tone & Spectrum](https://droidactor.github.io/apps/sound/) (`com.droidactor.sound`): Generate a pure sine tone at a chosen frequency and inspect microphone frequency components in a relative spectrum. Audio stays on the device.
 - [Dotori Phone Health](https://droidactor.github.io/apps/phonehealth/): Battery, RAM, internal storage, thermal status and uptime at a glance. Save manual snapshots and compare numeric differences, without dangerous permissions or a background service.
-- [Dotori Stylish Clock](https://droidactor.github.io/apps/clock/) (`com.droidactor.clock`): Calm, distraction-free analog (8 faces), digital (5 faces) and hybrid desk clock, ambient & scheduled night dimming, and native home screen clock widgets. Zero dangerous permissions, no login.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact

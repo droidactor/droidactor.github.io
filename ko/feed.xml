@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>시계 위젯과 탁상 시계를 취향대로 꾸미기</title>
+      <link>https://droidactor.github.io/ko/blog/products/customizable-desk-clock-widgets/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/customizable-desk-clock-widgets/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>도토리 감성 시계로 아날로그·디지털 탁상 시계를 꾸미고, 홈 화면 위젯의 색상과 투명도를 따로 설정하는 방법을 소개합니다.</description>
+    </item>
     <item>
       <title>내차 찾기, 주차 위치와 맛집 기록하고 직선 화살표로 찾기</title>
       <link>https://droidactor.github.io/ko/blog/products/find-parked-car-app/</link>
