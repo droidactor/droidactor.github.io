@@ -14,6 +14,8 @@
 
 ---
 
+2026-12-17 clock 후속: 사이트 `cb85ce1` 배포 성공 뒤 신규 한영 홍보글 `(ko/)blog/products/customizable-desk-clock-widgets/`의 HTTP 200·본문·QR을 확인했다. live sitemap은 309개다. Google 접수 원장에는 아직 넣지 않았으며, 새 2건만 **12-18 11:22 KST 이후** §2.2 사전 대조를 거쳐 요청한다. 네이버는 영어 **12:35:25**, 한국어 **12:35:46 KST** 수집 요청이 목록에 등록된 것을 확인했다. 수집·색인 완료와는 구분한다. 근거: mobile 공용 `_media/work/clock-post-release-20261217/naver-index-requests.json`.
+
 ## 1. 현재 상태 (2026-12-17)
 
 | 항목 | 값 |
@@ -26,7 +28,7 @@
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
 | 네이버 서치어드바이저 | **12-16 `kw****` 계정의 `https://droidactor.github.io` 등록(26.12.10)·요약 접근 확인**. finder 신규 글 en 18:08:23·ko 18:10:10 KST 및 mycar 신규 글 en 20:10:24·ko 20:10:27 KST 수집 요청 등록을 목록에서 확인. 수집·색인 완료는 별도 확인 |
 | 접수 원장 | **302개** (§4). 12-17 신규 8건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다. |
-| 남은 요청 | live sitemap 미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). 공개 전 clock 홍보글 2개는 배포 후 다시 대조한다. |
+| 남은 요청 | live sitemap 미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). clock 홍보글 2개가 배포되어 신규 요청 후보가 됐다(위 clock 후속). |
 | 마지막 제출 시도 | **12-17 11:16:08 KST** 시도 → **11:16:17 접수**(`/ko/apps/sound/`, 닫기 후 지연 재확인 11:16:22; `ego-browser`, 이번 회차·직전 24시간 창 안 합계 8건). 마지막 시도 + 24시간 + 여유 5분과 KST 09시 규칙을 적용한 다음 정기 회차는 **12-18 11:22 KST 이후**다. |
 
 12-07 → 12-11 보고서 재대조: 12-14에 전수 수집한 색인 246개 중 현재 live sitemap(307개) 안 **235개**, 밖 **11개**(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/` 4개와 12-11 삭제한 경제 글 7개)다. sitemap 중 이 색인 스냅샷 목록에 없는 URL은 **72개**(직전 64개 + 이번 신규 8개)이며 실시간 미색인 수는 아니다. 12-17에는 같은 색인 스냅샷을 새 sitemap과 대조했으며 전수 재집계하지 않았다. 직전 보고서 대비 색인 진입 **19개**·이탈 **0개**다. 진입은 `(ko/)apps/{sheetplayer,compass,hud,clock,calc}/` 10개, `(ko/)blog/products/{bluetooth-macro-pad-app,digital-compass-level-gps-app,gps-speedometer-hud-app,expression-voice-photo-calculator-app}/` 8개, `/ko/blog/techs/wezterm-shortcut-menu/` 1개다. 마지막 기술 글은 `크롤링됨`에서 `12-10` 크롤 후 색인으로 옮겨졌다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **33개**(최신 크롤 12-10), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)다. 크롤링됨 진입 0·이탈 1이며 다른 두 사유는 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다. 삭제된 경제 글은 과거 보고서에 남아 있는 값이며 현재 live 상태와 합산하지 않는다.
@@ -51,7 +53,7 @@
 
 | 구분 | URL·다음 작업 |
 |---|---|
-| 공개 전 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 로컬 sitemap에만 있는 2개. 공개 배포 후 §2.2 사전 대조를 거쳐 새 후보로 합친다. 다음 정기 회차는 **12-18 11:22 KST 이후**다 |
+| 배포 완료·Google 미접수 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 공개 HTTP 200·live sitemap 309개 확인. §2.2 사전 대조 뒤 새 후보 2개만 요청한다. 다음 정기 회차는 **12-18 11:22 KST 이후**다 |
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **사용자 결정 없이 재요청하지 않는다** |
 
 12-17 finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건을 ego-browser로 접수했다. 사전 점검·hreflang 상호 참조, 대기열 접수와 닫기 후 지연 재확인까지 8/8 통과했다. 할당량·일반 제출 오류는 없었다. 원본 `.review/gsc-20261217/1107/{preflight.json,hreflang.json,requests.jsonl,round-summary.json,ledger-check.json}`. 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
