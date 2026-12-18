@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2027 Korean Lunar Calendar: Lunar Months, Seollal, Chuseok and Solar Terms</title>
+      <link>https://droidactor.github.io/blog/products/lunar-calendar-2027/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/lunar-calendar-2027/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>When each Korean lunar month of 2027 begins, plus Seollal (7 Feb), Chuseok (15 Sep), the 24 solar terms and public holidays, checked against KASI data.</description>
+    </item>
     <item>
       <title>Customize your Android clock and widgets</title>
       <link>https://droidactor.github.io/blog/products/customizable-desk-clock-widgets/</link>
@@ -168,12 +176,12 @@
       <description>Why File Explorer search and the Windows index are slow and heavy, and how Everything, which indexes only file names, finds files as you type.</description>
     </item>
     <item>
-      <title>Your Phone as a YouTube Remote for PC</title>
+      <title>Control YouTube on Your PC from Your Phone — No PC Software</title>
       <link>https://droidactor.github.io/blog/products/pc-youtube-remote/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/pc-youtube-remote/</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0900</pubDate>
       <category>Apps</category>
-      <description>How Dotori PC Video Remote lets an Android phone control YouTube in a PC or laptop web browser, from play and speed to captions, what each tab does, and the limits to know first.</description>
+      <description>Pair an Android phone with your PC or laptop over Bluetooth and control YouTube in the browser: play, speed, captions, fullscreen and the next video, with nothing installed on the PC.</description>
     </item>
     <item>
       <title>QR Code Scanner That Shows Links First</title>

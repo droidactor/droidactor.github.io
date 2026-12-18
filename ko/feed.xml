@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2027년 음력 달력 — 양력·음력 대조표와 24절기, 설날·추석</title>
+      <link>https://droidactor.github.io/ko/blog/products/lunar-calendar-2027/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/lunar-calendar-2027/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>2027년 음력 1일이 양력 며칠인지 달마다 정리했습니다. 설날 2월 7일, 추석 9월 15일, 윤달 없음, 24절기 날짜와 시각, 삼복·한식과 공휴일까지 한국천문연구원 자료로 확인했습니다.</description>
+    </item>
     <item>
       <title>시계 위젯과 탁상 시계를 취향대로 꾸미기</title>
       <link>https://droidactor.github.io/ko/blog/products/customizable-desk-clock-widgets/</link>
@@ -168,12 +176,12 @@
       <description>탐색기 검색과 윈도우 색인이 느리고 무거운 이유, 그리고 파일 이름만 색인해 치는 즉시 찾아 주는 에브리띵의 설치와 검색어 문법을 정리했습니다.</description>
     </item>
     <item>
-      <title>블루투스 리모컨 대신 폰으로 PC 유튜브 조작하는 법</title>
+      <title>폰으로 PC 유튜브 조작하는 법 — PC에 설치 없이 블루투스로</title>
       <link>https://droidactor.github.io/ko/blog/products/pc-youtube-remote/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/pc-youtube-remote/</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0900</pubDate>
       <category>앱</category>
-      <description>PC·노트북 웹 브라우저의 유튜브를 폰으로 재생·배속·자막까지 조작하는 도토리 PC 영상 리모컨의 연결 방식, 탭별 기능, 한계를 정리합니다.</description>
+      <description>PC에 아무것도 설치하지 않고 안드로이드 폰을 블루투스로 PC·노트북에 연결해, 웹 브라우저의 유튜브를 재생·배속·자막·전체화면·다음 영상까지 폰으로 조작합니다.</description>
     </item>
     <item>
       <title>QR 코드 인식 앱으로 전면 광고 없이 링크 주소를 먼저 확인하는 법</title>
