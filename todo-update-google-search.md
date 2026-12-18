@@ -1,6 +1,6 @@
 # Google Search Console 운영 문서 — droidactor.github.io
 
-마지막 갱신 2026-12-17 11:17 KST. 사용자 지시 "ego browser 로 지침 바꾸고, 시작"에 따라 제출 규칙·절차를 ego-browser로 변경했다. 신규 8건 모두 대기열 접수·닫기 후 지연 재확인 통과(`20958ab` · live sitemap 307개 · 원장 302 · 대기 0·보류 1). 로컬 clock 신규 글 2개는 아직 공개 전이라 제외했다. 다음 정기 회차는 **12-18 11:22 KST 이후**다. 보고서는 기준일 **12-11**, 색인 **246**·미색인 **39**로 유지한다. 이번 원본 `.review/gsc-20261217/1107/`, 전수 재집계 `.review/gsc-20261214/1455/`.
+마지막 갱신 2026-12-18 06:40 KST. 배포·다른 세션 기록을 대조하고 보고서를 전수 재집계했다(`4b70c17` · live sitemap 309개 · 원장 302 · 대기 2·보류 1). clock 신규 홍보글 한영 2건은 사전 점검을 통과했지만 제출 가능 시각 전이라 **이번 제출 시도는 0건**이다. 다음 정기 회차는 **12-18 11:22 KST 이후**다. 보고서 기준일은 **12-14**, 색인 **252**·미색인 **46**이다. 이번 원본·전수 재집계 `.review/gsc-20261218/0639/`.
 
 이 문서에는 **다음 작업에 필요한 것만** 담는다. 지난 회차 기록·판독 근거·철회된 해석은 git 이력에 있다.
 
@@ -16,24 +16,24 @@
 
 2026-12-17 clock 후속: 사이트 `cb85ce1` 배포 성공 뒤 신규 한영 홍보글 `(ko/)blog/products/customizable-desk-clock-widgets/`의 HTTP 200·본문·QR을 확인했다. live sitemap은 309개다. Google 접수 원장에는 아직 넣지 않았으며, 새 2건만 **12-18 11:22 KST 이후** §2.2 사전 대조를 거쳐 요청한다. 네이버는 영어 **12:35:25**, 한국어 **12:35:46 KST** 수집 요청이 목록에 등록된 것을 확인했다. 수집·색인 완료와는 구분한다. 근거: mobile 공용 `_media/work/clock-post-release-20261217/naver-index-requests.json`.
 
-## 1. 현재 상태 (2026-12-17)
+## 1. 현재 상태 (2026-12-18)
 
 | 항목 | 값 |
 |---|---|
 | 속성 | `https://droidactor.github.io/` (URL 접두어). 새 속성은 만들지 않는다 |
-| live sitemap | **307개**. 12-17 11:08 KST 재대조: fetch 후 HEAD = origin/main = `20958ab`. 직전 `5ef7c3c` 이후 새 `<loc>` 8개·삭제 0개다. live 두 파일은 HEAD blob과 바이트까지 일치한다(각 190,251바이트). 로컬 두 파일은 LF 정규화 후 서로 같지만 공개 전 clock 홍보글 2개와 기존 URL 6개의 `lastmod` 변경이 있어 live와 다르다(로컬 309개). 기존 미커밋 변경은 보존했다. 신규 8건 사전 점검·hreflang 상호 참조 8/8 통과. 다른 세션 기록 2,475개 파일 재감사에서 추가 Google 접수·시도 기록은 없었다. 원본 `.review/gsc-20261217/1107/{sitemap-byte-check.json,preflight.json,hreflang.json,preflight-verification.json,cross-session-audit.json,cross-session-changed.json}`. |
+| live sitemap | **309개**. 12-18 06:36 KST 재대조: fetch 후 HEAD = origin/main = `4b70c17`. 직전 `20958ab` 이후 새 `<loc>` 2개·삭제 0개다. live 두 파일은 HEAD blob과 바이트까지 일치한다(각 191,477바이트). 로컬 두 파일도 LF 정규화 후 HEAD·live와 일치한다. 기존 미커밋 변경 4개는 보존했다. clock 신규 글 2건 사전 점검·hreflang 상호 참조 2/2 통과. 다른 세션 기록 2,475개 파일 재감사에서 추가 Google 접수·시도 기록은 없었다. 원본 `.review/gsc-20261218/0639/{sitemap-byte-check.json,preflight.json,hreflang.json,cross-session-audit.json,cross-session-changed.json}`. |
 | Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-17 주간 재확인, §7.1). 원본 `.review/gsc-20261217/1107/sitemaps-tree.txt` |
-| Page indexing 보고서 | 기준일 **12-11**(12-14 전수 재집계), 색인 **246** · 미색인 **39** (리디렉션 4 · 크롤링됨 33 · 다른 표준 2). 12-17 11:07 KST(`ego-browser`)에도 `최종 업데이트: 26. 12. 11.`로 같아 재집계하지 않았다. 확인 계정 `droidactor@gmail.com`, 이번 원본 `.review/gsc-20261217/1107/report-overview-tree.txt`, 전수 재집계 `.review/gsc-20261214/1455/`. |
+| Page indexing 보고서 | 기준일 **12-14**(12-18 전수 재집계), 색인 **252** · 미색인 **46** (리디렉션 4 · 크롤링됨 40 · 다른 표준 2). 12-18 06:36 KST(`ego-browser`)에 `최종 업데이트: 26. 12. 14.`를 확인해 재집계했다. 확인 계정 `droidactor@gmail.com`, 원본·전수 목록·직전 대비 차이 `.review/gsc-20261218/0639/{report-overview-tree.txt,report-summary.json,indexed-compare.json}`. |
 | 최근 접수 URL 검사 | **12-17 11:10~11:16 KST**(`ego-browser`) finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건: 요청 직전 모두 `URL이 Google에 등록되어 있지 않음`·`아직 알려지지 않은 URL`. 8건 모두 `색인 생성 요청됨`·`우선순위 크롤링 대기열` 접수. 닫기 후 4초 이상 지난 재확인 8/8 통과, 할당량·오류 문구 없음. 원본 `.review/gsc-20261217/1107/requests.jsonl` |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
-| 네이버 서치어드바이저 | **12-16 `kw****` 계정의 `https://droidactor.github.io` 등록(26.12.10)·요약 접근 확인**. finder 신규 글 en 18:08:23·ko 18:10:10 KST 및 mycar 신규 글 en 20:10:24·ko 20:10:27 KST 수집 요청 등록을 목록에서 확인. 수집·색인 완료는 별도 확인 |
+| 네이버 서치어드바이저 | **12-16 `kw****` 계정의 `https://droidactor.github.io` 등록(26.12.10)·요약 접근 확인**. finder 신규 글 en 18:08:23·ko 18:10:10 KST 및 mycar 신규 글 en 20:10:24·ko 20:10:27 KST 수집 요청 등록을 목록에서 확인. 12-17 clock 신규 글도 en 12:35:25·ko 12:35:46 KST 수집 요청 등록 확인(위 clock 후속). 수집·색인 완료는 별도 확인 |
 | 접수 원장 | **302개** (§4). 12-17 신규 8건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다. |
-| 남은 요청 | live sitemap 미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). clock 홍보글 2개가 배포되어 신규 요청 후보가 됐다(위 clock 후속). |
+| 남은 요청 | live sitemap 신규 미접수 **2개**(clock 홍보글 한영) + 보류 **1개**(`/hi/blog/`, §2.1). 2건 모두 사전 점검 통과. 12-18 06:40 KST 현재 제출 시각 제한으로 대기 중이며 이번 제출 시도는 0건이다. |
 | 마지막 제출 시도 | **12-17 11:16:08 KST** 시도 → **11:16:17 접수**(`/ko/apps/sound/`, 닫기 후 지연 재확인 11:16:22; `ego-browser`, 이번 회차·직전 24시간 창 안 합계 8건). 마지막 시도 + 24시간 + 여유 5분과 KST 09시 규칙을 적용한 다음 정기 회차는 **12-18 11:22 KST 이후**다. |
 
-12-07 → 12-11 보고서 재대조: 12-14에 전수 수집한 색인 246개 중 현재 live sitemap(307개) 안 **235개**, 밖 **11개**(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/` 4개와 12-11 삭제한 경제 글 7개)다. sitemap 중 이 색인 스냅샷 목록에 없는 URL은 **72개**(직전 64개 + 이번 신규 8개)이며 실시간 미색인 수는 아니다. 12-17에는 같은 색인 스냅샷을 새 sitemap과 대조했으며 전수 재집계하지 않았다. 직전 보고서 대비 색인 진입 **19개**·이탈 **0개**다. 진입은 `(ko/)apps/{sheetplayer,compass,hud,clock,calc}/` 10개, `(ko/)blog/products/{bluetooth-macro-pad-app,digital-compass-level-gps-app,gps-speedometer-hud-app,expression-voice-photo-calculator-app}/` 8개, `/ko/blog/techs/wezterm-shortcut-menu/` 1개다. 마지막 기술 글은 `크롤링됨`에서 `12-10` 크롤 후 색인으로 옮겨졌다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **33개**(최신 크롤 12-10), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)다. 크롤링됨 진입 0·이탈 1이며 다른 두 사유는 진입·이탈 0이다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다. 삭제된 경제 글은 과거 보고서에 남아 있는 값이며 현재 live 상태와 합산하지 않는다.
+12-11 → 12-14 보고서 재대조: 12-18에 전수 수집한 색인 252개 중 현재 live sitemap(309개) 안 **241개**, 밖 **11개**(옛 스텁 `/bt-keyboard/` · `(ko/)ssh-scout/` · `/wifi-scout/` 4개와 12-11 삭제한 경제 글 7개)다. sitemap 중 이 색인 스냅샷 목록에 없는 URL은 **68개**이며 실시간 미색인 수는 아니다. 직전 보고서 대비 색인 진입 **6개**·이탈 **0개**다. 진입은 `(ko/)apps/{snore,vibration}/` 4개와 `(ko/)blog/products/vibration-meter-app/` 2개다. 한국어 진동 글은 12-15, 나머지 5개는 12-14 크롤이다. 리디렉션은 `/bt-mouse/`·`/ko/bt-keyboard/`·`/ko/bt-mouse/`·`/ko/wifi-scout/` **4개**(최신 크롤 11-26), 크롤링됨 **40개**(최신 크롤 12-16), 다른 표준은 옛 `(ko/)lgtv/` **2개**(08-13)다. 크롤링됨 진입 **7개**·이탈 **0개**로, `(ko/)apps/finder/` 2개(12-16)·`(ko/)blog/products/{magnifier-small-print-app,scan-sheet-music-app}/` 4개·`/privacy/` 1개(나머지 5개는 12-15)다. 다른 두 사유는 진입·이탈 0이다. 드릴다운에는 보고서 기준일보다 최신 크롤 값이 포함된다. 홈 `/`은 크롤링됨 유지, `/ko/apps/wifi-scout/`와 새 `(ko/)apps/lgtv/`는 색인 유지다. 삭제된 경제 글은 과거 보고서에 남아 있는 값이며 현재 live 상태와 합산하지 않는다.
 
-그 사이 12-08~11 색인 요청 20건(채보 글 2·`sheetplayer` 2·`macropad` 2·`compass` 4·`hud` 4·`clock`/`calc`/계산기 글 6)과 새 앱·홍보글, AI 검색 메타, RSS·채널별 QR·배너 배포가 함께 진행됐다. 이후 묶음 가이드 2건(12-12)·진동 측정기 4건(12-14) 요청과 홈·허브 개편·경제 글 삭제·snore 배포도 있었다. 개별 조치의 효과로 단정하지 않는다. 색인 표는 100행씩 3쪽(100/100/46), 크롤링됨 표는 100행 1쪽(33), 리디렉션 4행·다른 표준 2행을 전수 수집했다. 셀의 아이콘 글꼴 문자(U+E000~F8FF)를 제거하고 중복·사유 간 겹침 0을 검사했다. 원본·전수 목록·차이는 `.review/gsc-20261214/1455/`에 있다. §2.3의 과거 관찰 기록보다 이 재집계가 최신이며, 기존 URL은 자동 재요청하지 않는다.
+그 사이 묶음 가이드 2건(12-12)·진동 측정기 4건과 snore 4건(12-14)·돋보기/채보 글 4건(12-15)·finder/phonehealth 제품 4건(12-16)·finder/mycar 글과 mycar/sound 제품 8건(12-17)의 색인 요청이 있었다. 홈·허브 개편, 경제 글 삭제, 새 앱·홍보글, AI 검색 메타·RSS·QR·배너 배포도 함께 진행됐다. clock 글 2건은 배포만 됐고 Google 요청은 아직이다. 기준일 이후 요청까지 보고서 변화의 원인으로 섞거나 개별 조치의 효과로 단정하지 않는다. 색인 표는 100행씩 3쪽(100/100/52), 크롤링됨 표는 100행 설정 1쪽(40), 리디렉션 4행·다른 표준 2행을 전수 수집했다. 셀의 아이콘 글꼴 문자(U+E000~F8FF)를 제거하고 중복·사유 간 겹침 0을 검사했다. 원본·전수 목록·차이는 `.review/gsc-20261218/0639/`에 있다. §2.3의 과거 관찰 기록보다 이 재집계가 최신이며, 기존 URL은 자동 재요청하지 않는다.
 
 실적 비교(각 28일, **페이지 표 전수 합**): 옛·새 URL은 §5.1의 7개 제품 한·영 쌍만 센다. 첫 구간은 9-17 기록과 이번 재조회 결과가 일치한다.
 
@@ -49,14 +49,14 @@
 
 ## 2. 할 일
 
-### 2.1 남은 요청 — 대기 0건·공개 전 2건·보류 1건
+### 2.1 남은 요청 — 대기 2건·보류 1건
 
 | 구분 | URL·다음 작업 |
 |---|---|
-| 배포 완료·Google 미접수 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 공개 HTTP 200·live sitemap 309개 확인. §2.2 사전 대조 뒤 새 후보 2개만 요청한다. 다음 정기 회차는 **12-18 11:22 KST 이후**다 |
+| 배포 완료·Google 미접수 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 12-18 06:36 KST 사전 점검 2/2 통과(HTTP 200·최종 URL·self canonical·noindex/X-Robots-Tag 없음·live sitemap 포함·hreflang 상호 참조). 다른 세션 Google 추가 접수·시도 없음. 다음 정기 회차 **12-18 11:22 KST 이후**에 §2.2 재대조 후 새 후보 2개만 검사·요청한다. 이번 제출 시도는 0건이다 |
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **사용자 결정 없이 재요청하지 않는다** |
 
-12-17 finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건을 ego-browser로 접수했다. 사전 점검·hreflang 상호 참조, 대기열 접수와 닫기 후 지연 재확인까지 8/8 통과했다. 할당량·일반 제출 오류는 없었다. 원본 `.review/gsc-20261217/1107/{preflight.json,hreflang.json,requests.jsonl,round-summary.json,ledger-check.json}`. 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
+12-17 finder·mycar 홍보글 한영 4건과 mycar·sound 제품 페이지 한영 4건은 접수·닫기 후 지연 재확인까지 8/8 통과했다(`.review/gsc-20261217/1107/requests.jsonl`). 12-18에는 clock 글 2건의 사전 점검과 보고서 전수 재집계만 했으며 제출하지 않았다. 이번 원본 `.review/gsc-20261218/0639/{preflight.json,hreflang.json,report-summary.json,indexed-compare.json,round-summary.json}`. 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
 
 ### 2.2 회차 절차 (daily 재대조 포함)
 
@@ -176,7 +176,7 @@
 
 **고유 URL 302개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
 거절·실패·접수 불명(`/hi/blog/`)은 원장에 넣지 않는다. 중복 요청 3건(08-24 2건, 09-14 1건)은 합계에서 뺐다.
-12-17 접수 후 재검산(근거 `.review/gsc-20261217/1107/ledger-check.json`): 행 합계 302 = 고유 302. 291개는 live sitemap(307개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 16개는 보류 1(`/hi/blog/`) · 요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 성공 기록은 고유 URL당 한 번만 센다.
+12-18 재검산(근거 `.review/gsc-20261218/0639/ledger-check.json`): 행 합계 302 = 고유 302. 291개는 live sitemap(309개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 18개는 신규 미접수 clock 글 2개 · 보류 1(`/hi/blog/`) · 요청 전에 이미 색인돼 있던 15개(`/`, `/ko/tech-notes/`, 초기 블로그 글 6쌍, `/apps/tokyometro/`)다. 이번 제출 시도는 0건으로 새 성공 행을 추가하지 않았다. 성공 기록은 고유 URL당 한 번만 센다.
 
 | 날짜 (KST) | 접수 | URL |
 |---|---|---|
@@ -253,7 +253,7 @@
 - **Sitemaps 행 삭제·재제출은 사용자가 지시할 때만 한다.** 버릴 때는 GSC 행 삭제 → 파일 삭제 순서다.
 - **소유권 확인 파일 3개를 지우지 않는다** — `googlec8773d84a9d25688.html`, `google6e10b6b19ade6d42.html`(각각 다른 소유자), `naver291cd179e909bd205a8a0bf7179d3588.html`.
 - Play Console `스토어 설정 > 웹사이트`의 루트 URL을 `/apps/<app>/`로 바꾸지 않는다.
-- 개인정보 처리방침 주소 `/#privacy-*`·`/ko/#privacy-*`는 바꾸지 않고 sitemap에 넣지 않는다(홈 안의 `id`다).
+- 처리방침 정본은 `/privacy/`·`/ko/privacy/`이며 앱별 주소는 그 아래 `#privacy-*`다. 옛 `/#privacy-*`·`/ko/#privacy-*`와 `#data-deletion`은 홈의 자동 이동 코드로 호환한다. 홈에는 푸터의 정본 링크만 둔다(2026-12-18 홈 사본·안내 블록 제거). 앵커 URL은 sitemap에 넣지 않으며, 처리방침 페이지 자체의 sitemap 추가는 아직 보류다.
 - `noindex` 일률 금지는 아니다. 시험용·임시 페이지에는 넣어도 된다.
 
 ---

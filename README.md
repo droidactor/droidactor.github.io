@@ -116,7 +116,7 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 
 | 파일 | 역할 |
 |---|---|
-| `index.html` · `ko/index.html` | 홈(2026-12-13 개편). 히어로·대표 앱(`#featured`)·분류별 앱 카드(`#apps` 의 `<div class="cat">`)·가이드·지원. 옛 처리방침 주소(`/#privacy-<key>`)를 `/privacy/` 로 보내는 스크립트와 앱별 `<li id="privacy-<key>">` 를 둔다(아래 "등록하는 URL") |
+| `index.html` · `ko/index.html` | 홈(2026-12-13 개편). 히어로·대표 앱(`#featured`)·분류별 앱 카드(`#apps` 의 `<div class="cat">`)·가이드·지원. 처리방침은 푸터에서 연결하고 옛 주소(`/#privacy-<key>`)는 스크립트가 `/privacy/` 로 보낸다(아래 "등록하는 URL") |
 | `privacy/index.html` · `ko/privacy/index.html` | **개인정보 처리방침 전문**. 처리방침 앵커의 정본이다(2026-12-11 홈에서 옮김) |
 | `apps/index.html` · `ko/apps/index.html` | 제품 목록 허브. 홈과 같은 8개 분류(`<div class="cat">`, 2026-12-13)로 카드를 묶는다. 제품 상세와 매뉴얼·기술 노트로 연결하고, 출시 앱 카드에는 스크린샷 2장을 싣는다(각 장이 그 앱의 Play 스토어 링크) |
 | `apps/<앱>/index.html` · `ko/apps/<앱>/index.html` | 제품 상세. 기능·요구사항·개인정보 요약을 담고, 처리방침 **전문은 앵커로 링크**한다(중복 금지). 링크는 `/privacy/#privacy-<key>`(한국어 페이지는 `/ko/privacy/#privacy-<key>`)다. 옛 홈 앵커(`/#privacy-<key>`)는 2026-12-11 모두 새 주소로 바꿨고, 밖에 남은 옛 링크는 홈 스크립트가 옮겨 준다 |
@@ -149,19 +149,20 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 | 앱별 처리방침 | `/privacy/#privacy-<app key>` (국문 `/ko/privacy/#privacy-<app key>`) — `keyboard` · `ppt` · `mouse` · `numpad` · `wifi` · `ssh` · `ytdl` · `lgtv` · `roman` · `currency` · `gas` · `apartment` · `calendar` · `unitconverter` · `unit` · `receipt` · `namecard` · `idphoto` · `hangul` · `morse` · `hannum` · `seoulmetro` · `busanmetro` · `daegumetro` · `gwangjumetro` · `tokyometro` · `gps` · `koreametro` · `alarm` · `pedometer` · `lunar` · `mountain` · `tuner` · `musicalnote` · `bike` · `magnifier` · `trail` · `noise` · `textscanner` · `sheetplayer` · `hud` · `compass` · `clock` · `calc` (`apps.tsv` 등재 앱은 그 key 와 같다. 등재되지 않은 `gas`·`apartment`·`calendar`·`unitconverter` 는 이 표가 정본. 구 앱 `com.app.unitconverter` 는 `#privacy-unitconverter`, 새 앱 `com.droidactor.unit` 은 `#privacy-unit`) |
 | app-ads.txt 검증 | `https://droidactor.github.io/app-ads.txt` |
 
-**`#privacy-*` 앵커와 `#data-deletion` 은 이름을 바꾸지도, 앵커를 지우지도 않는다(`/privacy/` 두 페이지와 홈 모두).** 스토어 리스팅에 이미 등록된 주소다 —
+**`#privacy-*` 앵커와 `#data-deletion` 은 이름을 바꾸지도, 앵커를 지우지도 않는다(`/privacy/` 두 페이지).** 스토어 리스팅에 이미 등록된 주소다 —
 구 앱 항목이라도 지우려면 그 앱의 Play Console 처리방침 URL 을 **먼저** 총칙으로 옮겨야 하고, 게시 중인
 앱이면 그 작업이 앵커 삭제보다 크다(2026-09-15 에 구 앱 4종으로 시도했다가 되돌렸다). Play Console 의
 처리방침 URL 은 앱마다 하나다(App content). 국문 주소로 등록한 앱은 `numpad`·`roman`·`unit` 이다.
 
 **옛 주소 `/#privacy-<key>`·`/ko/#privacy-<key>`·`/#data-deletion`**: 2026-12-11 까지의 주소다. 설치된 앱 코드와
 일부 스토어 설명문·Mobile 문서가 아직 이 주소를 연다. 홈 `<head>` 의 스크립트가 같은 앵커의 `/privacy/`(`/ko/privacy/`)로
-보내고, 홈 7절의 `<li id="privacy-<key>">` 가 JS 없는 방문자에게 링크를 보인다 — **스크립트와 id 를 지우지 않는다**
-(홈 사본을 걷어낼 때도 `id="data-deletion"` 은 링크와 함께 남긴다). 새 앱은 `/privacy/` 두
-페이지에 항목을 쓰고 홈 7절 목록에 `<li>` 를 더한다(`play.sh` 게이트가 아직 홈의 `id="privacy-<key>"` 를 본다).
-Play 주소를 옮기지 못한 `daejeonmetro`·`koreametro`·`clock`·`unitconverter` 때문에 홈에는 JS 없는 클라이언트를 위한
-사본(처리방침 머리·요약, 1~6·8절, 그 네 앱의 앱별 사항)이 남아 있다. JS 를 쓰는 방문자는 이 네 앱의 옛 주소로 와도
-`/privacy/` 로 옮겨진다. 사본이 있는 동안은 `/privacy/` 와 함께 고친다(진행: Mobile `todo/privacy-split.md`).
+보낸다 — **이 이동 스크립트는 지우지 않는다**. 홈에는 처리방침 본문·앱별 앵커 목록을 두지 않고 푸터의 정본 링크만 둔다.
+JS 없는 방문자도 푸터에서 정본을 열 수 있다. 새 앱의 처리방침 항목은 `/privacy/` 두 페이지에만 추가한다.
+`play.sh` 의 로컬 등재 검증은 사이트 `privacy/index.html`, 게시본 검증은 `/privacy/` 의 앵커를 본다.
+2026-12-18 대전 지하철 승인 후 공개 앱 53개의 공식 Play 처리방침 링크가 새 주소와 일치하는 것을 확인했다
+(`numpad`·`roman`·`unit` 의 `/ko/privacy/` 포함, mismatch=0). 홈의 임시 사본(머리·요약·1~6·8절과 남은 4개 앱 본문)은
+제거했고, 같은 날 사용자 지시로 안내·앱별 링크 블록도 제거했다. `unitconverter` 는 게시 취소 상태이며 정본의 앵커만 유지한다.
+처리방침 전문은 `/privacy/` 두 페이지에서만 고친다(검증: `.review/privacy-split-20261218/`·`.review/privacy-home-remove-20261218/`, 후속: Mobile `todo/privacy-split.md`).
 
 크롤러의 출발점은 **스토어 앱 페이지의 "개발자 웹사이트" 필드**다. 그 칸이 비어 있으면 파일이 정상이어도
 검증되지 않는다.
@@ -239,13 +240,17 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
 
 ## 남은 일
 
+- [x] **홈 처리방침 사본 정리 (2026-12-18).** 대전 지하철 승인 및 공개 앱 53개의 공식 처리방침 링크 전환을 확인한 뒤
+  한·영 홈의 중복 본문과 처리방침 안내·앱별 목록 블록을 제거했다. 푸터의 처리방침 링크와 옛 주소 이동 스크립트는 유지한다.
+  전문과 앱별·삭제 안내 앵커는 `/privacy/`·`/ko/privacy/` 에 있고 출시 검증도 이 정본을 본다.
+  검증 원본 `.review/privacy-split-20261218/`·`.review/privacy-home-remove-20261218/`.
 - [x] **홈 개편 (2026-12-13).** 한·영 홈(`index.html`·`ko/index.html`)을 앱 나열에서 홈 구성으로 바꿨다 — 히어로(문구·신뢰 표시
   3개·`앱 둘러보기`·개발자 페이지로 가는 공식 Play 배지 1개·앱 아이콘 모자이크), 대표 앱 4개(`#featured`: 채보, 알람, 튜너·메트로놈,
   소음 측정기 순. 스크린샷 카드), 분류 8개(`#apps`: PC·TV 리모컨, 카메라·스캐너, 소리·음악, 아웃도어·GPS, 지하철, 생활 도구, 배우기, 네트워크 도구)의
   작은 카드(아이콘·이름·한 줄 설명·`Google Play` 글자 링크·자세히. 패키지명·개인정보 링크는 카드에서 뺐다), 가이드 띠(사용 설명서·기술
-  노트·현장 노트). 홈만 헤더 메뉴를 두고 폭을 1080px 로 넓혔다(`body.home`, `assets/site.css` 끝 블록). 처리방침 사본·`<head>` 이동
-  스크립트·`#privacy-*` 53개·`#data-deletion` 은 글자 그대로 맨 아래에 둔다(`<section id="privacy" class="legal">`). 사본의
-  글자 크기·색은 줄이지 않는다 — 옛 주소로 등록된 4개 앱을 JS 없이 여는 검토자에게 처리방침이 덜 보이면 안 된다.
+  노트·현장 노트). 홈만 헤더 메뉴를 두고 폭을 1080px 로 넓혔다(`body.home`, `assets/site.css` 끝 블록). 당시에는 처리방침 사본·`<head>` 이동
+  스크립트·`#privacy-*` 53개·`#data-deletion` 을 맨 아래에 보존했다(`<section id="privacy" class="legal">`). 당시 옛 주소로 등록된
+  4개 앱의 JS 없는 검토를 위해 사본의 글자 크기·색도 유지했다. 사본은 위 12-18 작업에서 제거했다.
   JSON-LD `ItemList` 에 빠져 있던 GPS 기록기(1번)를 홈과 허브 4곳에 넣었고, 아이콘 7개를 채워 홈 카드 전부가 PNG 아이콘이다. 두
   홈의 CSS 링크에 `?v=20261213-home` 를 달았다. 한 줄 설명은 기존 홈 카드 문구를 줄인 것이다. 히어로 제목은 처리방침(앱이
   이 사이트에서 공지 JSON 을 받는다)과 어긋나지 않게 "계정도 구독도 없는" 으로 두고, 서버 이야기는 "데이터가 지나가는 자체 서버를
@@ -568,10 +573,9 @@ Google Search Console 과 **별개 경로**다. 한국어 검색 유입의 상�
      앱 허브 2곳(`apps/index.html`, `ko/apps/index.html`)도 같은 분류 `<div class="cat">` 의 `<div class="cards shots">`
      안에 `<article class="card">` 를 넣는다 — 분류를 새로 만들면 홈과 허브 4곳에 같은 id 로 만든다
   2. 처리방침 앱별 항목 2개 — `privacy/index.html`, `ko/privacy/index.html` 의 `<div class="policy" id="privacy-…">`.
-     홈 두 파일 7절의 `<ul class="privacy-moved">` 에도 `<li id="privacy-…">` 를 하나씩 더한다
   3. 제품 페이지 2개 — `apps/<앱>/index.html`, `ko/apps/<앱>/index.html`
   4. `sitemap.xml` 에 URL 2개 (hreflang 3줄씩)
-  5. 새 권한이 생기면 처리방침(`/privacy/` 두 페이지, 홈 사본이 남아 있으면 그것도) §4 권한 표에 행 추가 (두 언어 모두). 기존 권한을 쓰는 앱이라도
+  5. 새 권한이 생기면 처리방침(`/privacy/` 두 페이지) §4 권한 표에 행 추가 (두 언어 모두). 기존 권한을 쓰는 앱이라도
      그 행의 "해당 앱" 칸에 이름을 더한다
   6. JSON-LD `ItemList` 에 `ListItem` 4개 — 홈 `index.html` · `ko/index.html` 과 허브 `apps/index.html` ·
      `ko/apps/index.html`. 홈과 허브의 목록 순서는 서로 다르므로 position 은 **각 목록의 마지막 번호 다음**으로

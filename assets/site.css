@@ -452,12 +452,12 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 
 /* ---- home page (body.home) ------------------------------------------------ */
 /* Only / and /ko/ carry body.home. The home is the one page laid out wider than the
-   880px reading column, so the apps grid gets three columns; the long-form support and
-   privacy text below it is held back to the reading width so its lines stay readable. */
+   880px reading column, so the apps grid gets three columns; the support text below it
+   is held back to the reading width so its lines stay readable. */
 .home .wrap { max-width: 1080px; }
 /* Korean wraps between words, not mid-word ("튜너·메트 / 로놈"); no effect on English. */
 .home { word-break: keep-all; overflow-wrap: break-word; }
-.home #support > *, .home .legal > * { max-width: 840px; }
+.home #support > * { max-width: 840px; }
 
 /* Header menu — home only. Hidden on phones, where the hero button and the footer
    links cover the same ground. */
@@ -594,13 +594,6 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 .guide strong { display: block; margin-bottom: 4px; color: var(--fg); font-size: 17px; }
 .guide strong::after { content: " →"; color: var(--accent); }
 .guide:hover { border-color: var(--accent-dim); }
-
-/* Privacy policy copy kept for clients without JS (see the comment at the top of
-   index.html). Wording, size and colour stay as on /privacy/: apps whose Play listing still
-   points at /#privacy-<key> are reviewed against this copy, so it must not be de-emphasised.
-   Only the per-app link list is set in columns. */
-.privacy-moved { columns: 3 220px; column-gap: 28px; }
-.privacy-moved li { break-inside: avoid; margin-bottom: 4px; }
 
 @media (max-width: 760px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 40px 0 36px; }
