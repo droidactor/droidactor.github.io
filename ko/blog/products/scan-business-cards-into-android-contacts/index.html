@@ -3,36 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Android에서 명함을 스캔해 연락처로 넘기는 법 — droidactor</title>
-<meta name="description" content="한국어·영어 명함을 폰 안에서 읽고 칸마다 직접 확인한 뒤 연락처 앱의 새 연락처 화면이나 vCard로 넘깁니다. 명함의 QR과 인쇄 내용이 다를 때 검토 화면에서 무엇을 보고 고르는지, v1의 제약까지 정리했습니다.">
+<title>명함 스캔 방법 — 안드로이드 폰으로 찍어 연락처에 저장하기 — droidactor</title>
+<meta name="description" content="명함을 폰으로 찍으면 이름·회사·전화번호·이메일이 칸별로 채워지고, 확인한 뒤 연락처 앱의 새 연락처 화면으로 넘겨 저장합니다. 갤럭시 등 안드로이드 폰에서 쓰는 순서와 주의할 점을 정리했습니다.">
 <link rel="canonical" href="https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/">
 <link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/scan-business-cards-into-android-contacts/">
 <link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/">
 <link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/scan-business-cards-into-android-contacts/">
+<link rel="alternate" type="application/rss+xml" title="droidactor 현장 노트" href="https://droidactor.github.io/ko/feed.xml">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="droidactor">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/">
-<meta property="og:title" content="Android에서 명함을 스캔해 연락처로 넘기는 법">
-<meta property="og:description" content="한국어·영어 명함을 폰 안에서 읽고 칸마다 직접 확인한 뒤 연락처 앱의 새 연락처 화면이나 vCard로 넘깁니다. 명함의 QR과 인쇄 내용이 다를 때 검토 화면에서 무엇을 보고 고르는지, v1의 제약까지 정리했습니다.">
+<meta property="og:title" content="명함 스캔 방법 — 안드로이드 폰으로 찍어 연락처에 저장하기">
+<meta property="og:description" content="명함을 폰으로 찍으면 이름·회사·전화번호·이메일이 칸별로 채워지고, 확인한 뒤 연락처 앱의 새 연락처 화면으로 넘겨 저장합니다. 갤럭시 등 안드로이드 폰에서 쓰는 순서와 주의할 점을 정리했습니다.">
 <meta property="og:image" content="https://droidactor.github.io/blog/scan-business-cards-into-android-contacts/assets/icon.png">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../../../assets/site.css?v=20260817-blog-play-link">
+<link rel="stylesheet" href="../../../../assets/site.css?v=20261029-multilingual-posts">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Android에서 명함을 스캔해 연락처로 넘기는 법",
-      "description": "한국어·영어 명함을 폰 안에서 읽고 칸마다 직접 확인한 뒤 연락처 앱의 새 연락처 화면이나 vCard로 넘깁니다. 명함의 QR과 인쇄 내용이 다를 때 검토 화면에서 무엇을 보고 고르는지, v1의 제약까지 정리했습니다.",
+      "headline": "명함 스캔 방법 — 안드로이드 폰으로 찍어 연락처에 저장하기",
+      "description": "명함을 폰으로 찍으면 이름·회사·전화번호·이메일이 칸별로 채워지고, 확인한 뒤 연락처 앱의 새 연락처 화면으로 넘겨 저장합니다. 갤럭시 등 안드로이드 폰에서 쓰는 순서와 주의할 점을 정리했습니다.",
       "url": "https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/",
       "mainEntityOfPage": "https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/",
       "image": "https://droidactor.github.io/blog/scan-business-cards-into-android-contacts/assets/icon.png",
       "datePublished": "2026-09-23",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-18",
       "inLanguage": "ko",
       "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
       "about": {
@@ -50,7 +51,7 @@
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "droidactor", "item": "https://droidactor.github.io/ko/" },
         { "@type": "ListItem", "position": 2, "name": "현장 노트", "item": "https://droidactor.github.io/ko/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "명함을 연락처로", "item": "https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/" }
+        { "@type": "ListItem", "position": 3, "name": "명함 스캔 방법", "item": "https://droidactor.github.io/ko/blog/products/scan-business-cards-into-android-contacts/" }
       ]
     }
   ]
@@ -62,21 +63,23 @@
   <div class="brand"><a href="/ko/">droid<span>actor</span></a></div>
   <nav class="langs" aria-label="언어">
     <a class="lang-btn" href="/blog/products/scan-business-cards-into-android-contacts/" hreflang="en" lang="en">EN</a>
-    <a class="lang-btn" href="/ko/blog/products/scan-business-cards-into-android-contacts/" aria-current="page" hreflang="ko">한국어</a>
+    <a class="lang-btn" href="/ko/blog/products/scan-business-cards-into-android-contacts/" aria-current="page" hreflang="ko" lang="ko">한국어</a>
   </nav>
 </div></header>
 
 <div class="wrap">
-  <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>명함을 연락처로</nav>
+  <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>명함 스캔 방법</nav>
   <div class="hero">
-    <h1>Android에서 명함을 스캔해 연락처로 넘기는 법</h1>
-    <p class="post-meta"><time datetime="2026-09-23">2026년 9월 23일</time></p>
+    <h1>명함 스캔 방법 — 안드로이드 폰으로 찍어 연락처에 저장하기</h1>
+    <p class="post-meta"><time datetime="2026-09-23">2026년 9월 23일</time> · 수정 <time datetime="2026-12-18">2026년 12월 18일</time></p>
   </div>
 
   <article class="post-body">
 
+
+
     <div class="note">
-      <p><strong>요약.</strong> 명함은 기기 안에서 인식하고, 인식한 값은 전부 사용자가 확인하고 고칠 추정값으로 두며, 이름이 채워져 저장한 명함을 연락처 앱의 새 연락처 화면이나 vCard 파일로 넘깁니다. 앱이 연락처에 직접 쓰지 않으므로 연락처 권한이 필요 없고, 최종 저장은 연락처 앱에서 사용자가 합니다. 연락처 QR이 인쇄 내용과 다르면 인쇄 값이 칸에 남고 QR 값은 그 옆에 후보로 나옵니다. 이미지 한 장에 한국어·영어 명함 한 면이 대상입니다.</p>
+      <p><strong>요약.</strong> 명함 스캔은 세 단계면 됩니다. ① 명함을 찍고 ② 칸별로 나뉜 이름·전화번호·이메일을 확인한 뒤 ③ 연락처 앱의 새 연락처 화면으로 넘겨 저장합니다. 인식은 폰 안에서 하고 명함 내용을 서버로 보내지 않습니다.</p>
     </div>
 
     <a class="post-app" href="https://play.google.com/store/apps/details?id=com.droidactor.namecard&amp;hl=ko&amp;referrer=utm_source%3Dsite">
@@ -89,6 +92,7 @@
     </a>
 
 
+    <p>명함은 기기 안에서 인식하고, 인식한 값은 전부 사용자가 확인하고 고칠 추정값으로 두며, 이름이 채워져 저장한 명함을 연락처 앱의 새 연락처 화면이나 vCard 파일로 넘깁니다. 앱이 연락처에 직접 쓰지 않으므로 연락처 권한이 필요 없고, 최종 저장은 연락처 앱에서 사용자가 합니다. 연락처 QR이 인쇄 내용과 다르면 인쇄 값이 칸에 남고 QR 값은 그 옆에 후보로 나옵니다. 이미지 한 장에 한국어·영어 명함 한 면이 대상입니다.</p>
 
     <h2>폰 안에서 무엇이 어떤 조건으로 돌아가는가</h2>
     <p>입력은 명함 한 면을 담은 이미지 한 장입니다. <strong>촬영</strong>은 폰의 문서 스캐너로 명함을 잘라 반듯하게 펴고, <strong>사진에서 선택</strong>은 이미 가진 이미지 한 장을 고릅니다. 같은 이미지에서 글자 인식과 연락처 QR 인식이 기기 안에서 동시에 돌아갑니다. 한국어와 영어 규칙을 함께 적용하므로 인식 언어를 먼저 고르는 설정은 없습니다.</p>

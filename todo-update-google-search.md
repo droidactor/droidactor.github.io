@@ -49,10 +49,11 @@
 
 ## 2. 할 일
 
-### 2.1 남은 요청 — 대기 2건·보류 1건
+### 2.1 남은 요청 — 대기 4건·보류 1건
 
 | 구분 | URL·다음 작업 |
 |---|---|
+| 배포 완료·Google 미접수 | `(ko/)blog/products/lunar-calendar-2027/` — 2027 음력 달력 새 글 한영. 12-18 21:39 KST 배포(`c5efcbd`), live HTTP 200·새 제목과 live sitemap = 커밋 바이트 일치만 확인했다. 사전 점검(§2.2 4번)은 아직이다. 다음 정기 회차에 clock 2건과 함께 검사·요청한다. 연도 검색어 수요가 연말에 몰리므로 미루지 않는다 |
 | 배포 완료·Google 미접수 | `(ko/)blog/products/customizable-desk-clock-widgets/` — 12-18 06:36 KST 사전 점검 2/2 통과(HTTP 200·최종 URL·self canonical·noindex/X-Robots-Tag 없음·live sitemap 포함·hreflang 상호 참조). 다른 세션 Google 추가 접수·시도 없음. 다음 정기 회차 **12-18 11:22 KST 이후**에 §2.2 재대조 후 새 후보 2개만 검사·요청한다. 이번 제출 시도는 0건이다 |
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **사용자 결정 없이 재요청하지 않는다** |
 
