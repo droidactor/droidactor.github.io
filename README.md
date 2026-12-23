@@ -81,6 +81,8 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 /blog/                  글 목록 — Field notes                        + /ko/blog/ (현장 노트)
 /blog/<slug>/           글 1편 — 먼저 발행된 8편                     + /ko/blog/<slug>/
 /blog/<갈래>/<slug>/    글 1편 — 새 글 (products · techs)            + /ko/blog/<갈래>/<slug>/
+/blog/<갈래>/           갈래 목록은 없다 — `/blog/` 로 0초 이동 + canonical. sitemap 제외 + /ko/blog/<갈래>/ → /ko/blog/
+                        (techs · products. 2026-12-23 사용자 결정. 그 전에는 404였다. 새 갈래를 만들면 같이 둔다)
 /blog/_post-template.html  글 템플릿 — noindex · sitemap 제외. 페이지가 아니다
 /hermes-secretary/      개인 비서 Hermes Secretary 의 Google OAuth 동의 화면 등록용 홈페이지 + privacy.html
                         (처리방침, 한국어는 #ko). Android 앱이 아니다 — 앱 허브·sitemap 제외, noindex
