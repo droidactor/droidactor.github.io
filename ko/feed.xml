@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>휴대폰 발열·배터리 상태, 권한 없이 확인하는 어플</title>
+      <link>https://droidactor.github.io/ko/blog/products/phone-health-check-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/phone-health-check-app/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>배터리 온도·전압·순전력, RAM·저장공간, 시스템 발열 단계를 권한 요청 없이 한 화면에서 보고, 직접 저장한 스냅샷으로 전후 수치를 비교하는 도토리 폰 상태를 소개합니다.</description>
+    </item>
+    <item>
       <title>주파수 측정기 어플, 원하는 Hz 소리 만들고 주변 소리 재기</title>
       <link>https://droidactor.github.io/ko/blog/products/tone-generator-frequency-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/tone-generator-frequency-app/</guid>

@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Phone Health Check: Battery, RAM &amp; Heat</title>
+      <link>https://droidactor.github.io/blog/products/phone-health-check-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/phone-health-check-app/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Phone Health shows battery temperature, voltage and net power, RAM, storage and Android's thermal status on one screen without asking for any dangerous permission, and compares snapshots you save before and after a change.</description>
+    </item>
+    <item>
       <title>Tone Generator &amp; Frequency Analyzer App</title>
       <link>https://droidactor.github.io/blog/products/tone-generator-frequency-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/tone-generator-frequency-app/</guid>

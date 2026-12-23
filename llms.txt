@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 52 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 53 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -45,8 +45,9 @@
 
 ## Everyday Utilities & Privacy
 - [Dotori File Finder](https://droidactor.github.io/apps/finder/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.finder), `com.droidactor.finder`: Dotori File Finder is an on-device file search app for documents and files saved on your phone. Find a file by part of its name or a word inside a PDF or TXT, even when you cannot remember its folder or full filename. See matching text snippets and the saved location together.
-- [Dotori Photo & File Vault](https://droidactor.github.io/apps/vault/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vault), `com.droidactor.vault`: Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.
 - [Dotori LG TV Remote](https://droidactor.github.io/apps/lgtv/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.lgtv), `com.droidactor.lgtv`: A phone remote for LG webOS TVs that works over your home Wi-Fi instead of infrared. Trackpad, number pad, volume and channel rockers, and power on by Wake-on-LAN.
+- [Dotori Phone Health](https://droidactor.github.io/apps/phonehealth/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.phonehealth), `com.droidactor.phonehealth`: Battery, RAM, internal storage, thermal status and uptime at a glance. Save manual snapshots and compare numeric differences, without dangerous permissions or a background service.
+- [Dotori Photo & File Vault](https://droidactor.github.io/apps/vault/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vault), `com.droidactor.vault`: Encrypt photos, videos and documents on your phone. View files in the vault and make encrypted backups.
 - [Dotori Tally Counter](https://droidactor.github.io/apps/counter/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.counter), `com.droidactor.counter`: Tap anywhere to count. Two fingers add 5 and four add 10, and you can change the amount for each finger count.
 - [Dotori Vibration Meter](https://droidactor.github.io/apps/vibration/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vibration), `com.droidactor.vibration`: Free vibration meter and analyzer that uses your phone's accelerometer: live vibration level (RMS), 1-second peak, three axes, velocity RMS and main frequency in Hz and RPM, with records and CSV/PNG export. No account.
 
@@ -87,7 +88,6 @@
 - [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
 
 ## Coming Soon (Not Yet on Google Play)
-- [Dotori Phone Health](https://droidactor.github.io/apps/phonehealth/): Battery, RAM, internal storage, thermal status and uptime at a glance. Save manual snapshots and compare numeric differences, without dangerous permissions or a background service.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact
