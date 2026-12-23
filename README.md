@@ -100,6 +100,8 @@ Git으로 관리하며 기존 버전의 바이트를 덮어쓰지 않는다. Mob
 /assets/shots/<앱>/<로케일>/  앱 허브·제품 페이지 공용 800px WebP 축소본. 발행 자산이 아니라 파생물이다
 /404.html               없는 주소 → 양 언어 홈으로 안내 (GitHub Pages 가 도메인 전역에 사용)
 /robots.txt  /sitemap.xml  /llms.txt
+/sitemap.txt            Search Console 형식 실험용(고정 5줄) — 페이지를 추가해도 고치지 않는다. `robots.txt` 에도 넣지 않는다
+                        (`todo-update-google-search.md` §7.1)
 /3d5c18f183364e0c214f24b0f7625971.txt  IndexNow 소유권 확인 키 파일 — **지우면 IndexNow 핑이 실패한다**
 /app-ads.txt            AdMob 판매자 선언 (반드시 도메인 루트)
 /.nojekyll              Jekyll 빌드 우회
