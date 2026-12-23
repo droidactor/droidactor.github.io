@@ -847,6 +847,9 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 `apps/vocal/`·`ko/apps/vocal/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/vocal/` — 원본 `_media/screenshot/vocal/` 의 `01-backing`·`02-key-speed`·`03-loop`·`04-start-early`·`06-save-share`), 처리방침 `#privacy-vocal`(한·영, 권한 표 `FOREGROUND_SERVICE_MEDIA_PLAYBACK` 행 신설, `FOREGROUND_SERVICE`·`INTERNET`/`ACCESS_NETWORK_STATE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 54번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 실제 가수·곡명·앨범 그림을 쓰지 않고, 권리가 있는 음원만 쓰라는 안내를 FAQ 에 둔다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
 
+
+**2026-12-24 출시 반영.** 로그아웃 Play 한·영 `200`(1.0.0)과 Console 프로덕션 활성(178개 국가/지역)을 확인하고 홈 2·제품 페이지 2(배지·상태 행·상표 고지·JSON-LD)·허브 2(샷 2장)의 출시 예정 표시를 바꿨다. 공용 QR·한영 배너·하우스 광고 목록(판 13, `vocal`·`kalimba`·`voicelog` 추가)·`llms.txt`·sitemap 을 함께 갱신했다. 매뉴얼과 이 앱을 CTA 로 두는 블로그 글은 없다.
+
 ## 도토리 칼림바 악보 만들기 출시 준비 (2026-12-24)
 
 `apps/kalimba/`·`ko/apps/kalimba/` 제품 페이지(출시 예정 상태, 샷 4장은 2026-12-24 추가), 처리방침 `#privacy-kalimba`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 55번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "정확한 변환"·"어떤 악보든"·최신 가요 제공은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
