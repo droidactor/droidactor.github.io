@@ -849,4 +849,4 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 ## 도토리 칼림바 악보 만들기 출시 준비 (2026-12-24)
 
-`apps/kalimba/`·`ko/apps/kalimba/` 제품 페이지(출시 예정 상태, 샷은 아직 없다 — 스토어 스크린샷을 찍으면 넣는다), 처리방침 `#privacy-kalimba`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 55번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "정확한 변환"·"어떤 악보든"·최신 가요 제공은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+`apps/kalimba/`·`ko/apps/kalimba/` 제품 페이지(출시 예정 상태, 샷 4장은 2026-12-24 추가), 처리방침 `#privacy-kalimba`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 55번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "정확한 변환"·"어떤 악보든"·최신 가요 제공은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
