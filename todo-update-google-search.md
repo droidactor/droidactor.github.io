@@ -22,7 +22,7 @@
 |---|---|
 | 속성 | `https://droidactor.github.io/` (URL 접두어). 새 속성은 만들지 않는다 |
 | live sitemap | **315개**. 12-23 18:59 KST 재대조: fetch 후 HEAD = origin/main = `1d1baf7`. HEAD와 live의 두 파일이 바이트까지 일치한다(각 194,962바이트). 11:04 재대조(`20f27d1`, 311개) 이후 새 `<loc>`는 phonehealth·sound 홍보글 한·영 4개뿐이고 모두 접수했다. 삭제 0개다. 로컬 작업 사본은 `core.autocrlf` 때문에 줄바꿈만 CRLF라 해시가 다를 수 있으니 `git show HEAD:sitemap.xml`로 비교한다. 다른 세션 문서에서 원장에 없는 새 접수 기록은 찾지 못했다(`.review/gsc-20261223/1900/`). |
-| Sitemaps 보고서 | 두 행 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음` (12-23 19:00 주간 재확인, 변화 없음, §7.1). 원본 `.review/gsc-20261223/1900/sitemaps-tree.txt` |
+| Sitemaps 보고서 | **3행**(`/sitemap.xml`·`/sitemap-all.xml`·12-23 제출한 `/sitemap.txt`) 모두 `가져올 수 없음` · 발견 0 · 마지막 읽은 날짜 없음 · 유형 `알 수 없음`. 기존 두 행은 12-23 주간 재확인에서 변화가 없고, 새 행은 제출 직후라 판별력이 없다(§7.1). 다음 주간 확인 12-30. 원본 `.review/gsc-20261223/1900/{sitemaps-tree.txt,sitemap-submit-rows.json}` |
 | Page indexing 보고서 | 기준일 **12-18**(12-21 전수 재집계), 색인 **259** · 미색인 **48** (리디렉션 4 · 크롤링됨 42 · 다른 표준 2). 12-21 20:25 KST(`ego-browser`)에 `최종 업데이트: 26. 12. 18.`을 확인해 재집계했다. 12-23 11:09와 19:00에도 기준일·수치가 같았다(`.review/gsc-20261223/1900/report-overview-tree.txt`). 확인 계정 `droidactor@gmail.com`, 원본·전수 목록·직전 대비 차이 `.review/gsc-20261221/2025/{report-overview-tree.txt,report-summary.json,indexed-compare.json}`. |
 | 최근 접수 URL 검사 | **12-23 19:00~19:01 KST**(`ego-browser`, 읽기 전용, 요청 없음) 최근 요청분 20건 검사: **색인 12** · 미색인 8(모두 `아직 알려지지 않은 URL`, 크롤 기록 없음). 목록은 §2.3, 원본 `.review/gsc-20261223/1900/{inspect-readonly.json,inspect_*.txt}`. 접수 당시 원본은 §4의 각 행에 적은 폴더에 있다 |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
@@ -103,7 +103,7 @@
 |---|---|---|
 | 1 | `/hi/blog/` 재요청 | 보류 (§2.1) |
 | 2 | 오래 미발견인 URL 18개(§2.3, 8-31 tech-notes 8개 포함) 재요청 | 재요청하지 않음 |
-| 3 | 형식이 다른 최소 sitemap(예: `sitemap.txt`)을 새 행으로 제출하는 실험 | 미실행 (§7.1) |
+| 3 | 형식이 다른 최소 sitemap(예: `sitemap.txt`)을 새 행으로 제출하는 실험 | **12-23 결정(권장안): 실행.** 같은 날 배포·제출했고 결과를 기다린다 (§7.1) |
 | 4 | `/blog/techs/`·`/ko/blog/techs/`가 live 404 | **12-23 결정: `meta refresh`로 `/blog/`·`/ko/blog/`**(0초 이동 + canonical, sitemap 제외). 같은 이유로 404이던 `/blog/products/`·`/ko/blog/products/`도 같은 날 권장안으로 같이 처리했다. 색인 요청 대상이 아니다 |
 | 5 | `(ko/)manual/roman/`에 `manual-meta`(앱 버전 점검 문구) 추가 | **12-23 결정(권장안): 그대로 둔다.** 점검하지 않은 버전을 적지 않는다 |
 | 6 | sitemap 이미지 확장(`image:image`) | 넣지 않는다. sitemap 처리부터 성공해야 의미가 있다 |
@@ -291,7 +291,8 @@
 
 - 08-06 이후 네 번 제출했는데(`/sitemap.xml` 09-12 재제출, 복사본 `/sitemap-all.xml` 09-20 제출) 모두 `가져올 수 없음` · 발견 0이다. 제출하는 순간 한 번 시도하고 그 뒤 재시도가 없다.
 - 사이트 쪽 결함은 없다(10-27 재확인: 200 · `application/xml` · 리디렉션 0 · XML·namespace·hreflang 정상 · `robots.txt` 정상). 크롤링 통계상 일반 크롤러는 08-31에 `/sitemap.xml`을 200으로 받아 갔다.
-- 복사본 실험으로 **경로·제출 행은 원인이 아님**이 정해졌다. 내용·형식 변수는 아직 가르지 못했다 → 사용자 결정 3번(§2.5).
+- 복사본 실험으로 **경로·제출 행은 원인이 아님**이 정해졌다. 남은 변수는 내용·형식이다.
+- **형식 실험(12-23 시작)** — 고정 URL 5개만 담은 텍스트 sitemap `/sitemap.txt`를 `6d0c90b`로 배포하고(live 200 · `text/plain` · HEAD와 바이트 일치) **12-23 19:12:45 KST에 한 번 제출**해 `사이트맵이 제출됨`을 받았다. `robots.txt`와 기존 두 행은 건드리지 않았다. 실험 중에는 이 파일을 고치거나 다시 제출하지 않는다. 주간 확인만 하고, 복사본 실험과 같은 37일째인 **2027-01-29에 판정**한다. 처리되면 원인은 XML의 내용·형식 쪽이고, 그때까지 그대로면 형식도 원인이 아니다. 원본 `.review/gsc-20261223/1900/{sitemap-submit.jsonl,sitemap-submit-*.txt}`.
 - 가장 유력한 설명은 Google이 밝힌 "크롤 수요가 낮으면 sitemap을 건너뛸 수 있다"이지만, 이 사이트에 적용됐다는 증거는 없다. 단정하지 않는다.
 - **판별점** — `lastDownloaded`(읽은 날짜)가 생기거나, `isPending: false`와 `type`·`contents`가 나타나면 진전이다. 제출 직후의 `가져올 수 없음`은 판별력이 없다.
 - 복사본 `sitemap-all.xml`만 처리되면 버리지 않고 `robots.txt`의 `Sitemap:` 줄을 그쪽으로 옮겨 정본으로 삼는다. Search Central 커뮤니티 문의는 작성·승인 전이다.
