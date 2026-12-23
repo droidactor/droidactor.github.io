@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 54 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 55 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -13,6 +13,7 @@
 - [Sitemap](https://droidactor.github.io/sitemap.xml): Full bilingual URL index
 
 ## Audio & Music
+- [Dotori Kalimba Tabs Maker](https://droidactor.github.io/apps/kalimba/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.kalimba), `com.droidactor.kalimba`: A free app that reads a sheet music photo or PDF on your phone and turns it into kalimba tabs in numbers. Fit the key to your instrument, listen, fix wrong notes and save a PDF or image. No account.
 - [Dotori Music Notes](https://droidactor.github.io/apps/musicalnote/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.musicalnote), `com.droidactor.musicalnote`: Turn unaccompanied melody audio or recordings into editable sheet music drafts on your phone, compare with the original audio, and export MIDI, MusicXML or PDF.
 - [Dotori Sheet Music Scanner](https://droidactor.github.io/apps/sheetplayer/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.sheetplayer), `com.droidactor.sheetplayer`: Read a printed single-line melody (treble or bass clef) from photos or a PDF on your phone, play it back right away, tap wrong notes to fix them, and export MIDI, MusicXML or PDF.
 - [Dotori Snore & Sleep Recorder](https://droidactor.github.io/apps/snore/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.snore), `com.droidactor.snore`: Free snore recorder and sleep talk recorder: it listens all night, saves a clip only when a sound is louder than the background noise, labels possible snoring and talking on the device, and lets you play and save every clip as m4a. No account.
@@ -90,7 +91,6 @@
 
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori All-Day Voice Recorder](https://droidactor.github.io/apps/voicelog/) (`com.droidactor.voicelog`): Voice-activated recorder for meetings and desk talks: start it once, it skips silence and saves only speech as m4a clips, groups them into conversations and transcribes Korean or English on supported phones. No account.
-- [Dotori Kalimba Tabs Maker](https://droidactor.github.io/apps/kalimba/) (`com.droidactor.kalimba`): A free app that reads a sheet music photo or PDF on your phone and turns it into kalimba tabs in numbers. Fit the key to your instrument, listen, fix wrong notes and save a PDF or image. No account.
 - [Dotori Piano to MIDI](https://droidactor.github.io/apps/pianomidi/) (`com.droidactor.pianomidi`): Free piano to MIDI converter for Android: record a piano or open an audio or video file, convert it on your phone with no limit on the number of songs, compare the MIDI with the original, then save or share the .mid file. No account.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
