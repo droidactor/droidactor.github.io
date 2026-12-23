@@ -27,9 +27,9 @@
 | 최근 접수 URL 검사 | **12-23 11:05~11:08 KST**(`ego-browser`) 초기 블로그 글 5건 `/blog/{find-and-connect-to-ssh-hosts-from-android,find-ls-plc-ip-address,identify-industrial-devices-by-port}/` · `(ko/)blog/type-korean-over-bluetooth-hid/`: 요청 직전 모두 `URL이 Google에 등록되어 있지 않음`, 최근 크롤링 08-10~08-11. 5/5 `우선순위 크롤링 대기열` 접수, 닫기 후 4초 재확인에서 할당량·오류 문구 없음. 원본 `.review/gsc-20261223/1103/requests.jsonl`(사전 점검·hreflang 5/5 통과, 같은 폴더 `preflight-output.json`). 직전 회차: **12-21 06:55~07:04 KST** 홈 `/` 1건과 `(ko/)blog/products/{lunar-calendar-2027,customizable-desk-clock-widgets}/` 4건, 5/5 접수·재확인 통과(`.review/gsc-20261221/{0645,0705}/requests.jsonl`) |
 | Google 실적 | 11-16 재판독 완료. 최근 28일 `10-18~11-14`, 페이지 표 136행 합계 **77클릭·2,582노출**. 헤드라인은 76클릭·약 2.53천 노출로 기준을 섞지 않는다 |
 | 네이버 서치어드바이저 | **12-16 `kw****` 계정의 `https://droidactor.github.io` 등록(26.12.10)·요약 접근 확인**. finder 신규 글 en 18:08:23·ko 18:10:10 KST 및 mycar 신규 글 en 20:10:24·ko 20:10:27 KST 수집 요청 등록을 목록에서 확인. 12-17 clock 신규 글도 en 12:35:25·ko 12:35:46 KST 수집 요청 등록 확인(위 clock 후속). 수집·색인 완료는 별도 확인 |
-| 접수 원장 | **314개** (§4). 12-23 초기 블로그 글 5건과 phonehealth 홍보글 2건 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다. |
-| 남은 요청 | 배포 완료·미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). live sitemap 311개 중 원장 밖 10개는 보류 1과 요청 전에 이미 색인돼 있던 9개다(12-18 보고서에서 9개 모두 색인). 12-23 추가된 4개 중 `(ko/)blog/products/phone-health-check-app/`은 접수했고, `(ko/)blog/products/tone-generator-frequency-app/` 2개는 이 기록 시점에 미접수다. |
-| 마지막 제출 시도 | **12-23 11:47:56 KST** 시도 → **11:48:05 접수**(`/ko/blog/products/phone-health-check-app/`, 닫기 후 지연 재확인 11:48:09; `ego-browser`, 직전 24시간 창 안 합계 7건). 마지막 시도 + 24시간 + 여유 5분을 적용한 다음 정기 회차는 **12-24 11:53 KST 이후**다. |
+| 접수 원장 | **316개** (§4). 12-23 초기 블로그 글 5건과 phonehealth·sound 홍보글 2건씩 접수 반영. 12-11 삭제된 경제 글 11편은 sitemap 밖·live 404지만 요청 이력이라 원장에 남긴다. |
+| 남은 요청 | 배포 완료·미접수 **0개** + 보류 **1개**(`/hi/blog/`, §2.1). live sitemap 311개 중 원장 밖 10개는 보류 1과 요청 전에 이미 색인돼 있던 9개다(12-18 보고서에서 9개 모두 색인). 12-23 추가된 4개 중 `(ko/)blog/products/phone-health-check-app/`과 `(ko/)blog/products/tone-generator-frequency-app/` 모두 접수했다. |
+| 마지막 제출 시도 | **12-23 11:50:52 KST** 시도 → **11:51:14 접수**(`/ko/blog/products/tone-generator-frequency-app/`, 닫기 후 지연 재확인 11:51:19; `ego-browser`, 직전 24시간 창 안 합계 9건). 마지막 시도 + 24시간 + 여유 5분을 적용한 다음 정기 회차는 **12-24 11:56 KST 이후**다. |
 
 12-14 → 12-18 보고서 재대조(12-21 20:26 KST 전수 수집):
 
@@ -183,9 +183,9 @@
 
 ## 4. 요청 원장 — 재요청 금지 판정의 유일한 근거
 
-**고유 URL 314개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
+**고유 URL 316개.** 표기: `(ko/)x/` = `/x/`와 `/ko/x/`, `{a,b}` = 각각. 시각은 KST.
 거절·실패·접수 불명(`/hi/blog/`)은 원장에 넣지 않는다. 중복 요청 3건(08-24 2건, 09-14 1건)은 합계에서 뺐다.
-12-23 재검산(근거 `.review/gsc-20261223/1103/ledger-check-before.json`은 12-23 행 반영 전 307): 12-23 초기 블로그 글 5건을 더해 행 합계 312 = 고유 312다. 301개는 live sitemap(311개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 10개는 보류 1(`/hi/blog/`)과 요청 전에 이미 색인돼 있던 9개다: `/ko/tech-notes/`, `/apps/tokyometro/`, `(ko/)blog/{control-lg-webos-tv-over-wifi,find-devices-on-wifi-from-android}/`, `/ko/blog/{find-and-connect-to-ssh-hosts-from-android,find-ls-plc-ip-address,identify-industrial-devices-by-port}/`. 성공 기록은 고유 URL당 한 번만 센다. 그 뒤 11:46~11:48에 홍보글 2건을 더해 314다.
+12-23 재검산(근거 `.review/gsc-20261223/1103/ledger-check-before.json`은 12-23 행 반영 전 307): 12-23 초기 블로그 글 5건을 더해 행 합계 312 = 고유 312다. 301개는 live sitemap(311개) 안에 있고, 밖 11개는 12-11 삭제된 경제 글(`/ko/blog/trending/economy/*`, live 404)이다. 삭제된 URL도 요청 이력이라 원장에서 빼지 않는다. sitemap에서 원장 밖인 10개는 보류 1(`/hi/blog/`)과 요청 전에 이미 색인돼 있던 9개다: `/ko/tech-notes/`, `/apps/tokyometro/`, `(ko/)blog/{control-lg-webos-tv-over-wifi,find-devices-on-wifi-from-android}/`, `/ko/blog/{find-and-connect-to-ssh-hosts-from-android,find-ls-plc-ip-address,identify-industrial-devices-by-port}/`. 성공 기록은 고유 URL당 한 번만 센다. 그 뒤 11:46~11:48과 11:49~11:51에 홍보글 2건씩을 더해 316이다.
 
 | 날짜 (KST) | 접수 | URL |
 |---|---|---|
@@ -245,6 +245,7 @@
 | 12-21 07:01~07:04 | 4 | `(ko/)blog/products/{lunar-calendar-2027,customizable-desk-clock-widgets}/` — `ego-browser`, 사용자 예외 승인(KST 09시·24시간+5분 대기). 4/4 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261221/0705/`) |
 | 12-23 11:05~11:08 | 5 | `/blog/{find-and-connect-to-ssh-hosts-from-android,find-ls-plc-ip-address,identify-industrial-devices-by-port}/` · `(ko/)blog/type-korean-over-bluetooth-hid/` — `ego-browser`, 사용자 결정(12-21 질문 권장안). 요청 직전 모두 미색인(최근 크롤링 08-10~08-11). 5/5 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261223/1103/`) |
 | 12-23 11:46~11:48 | 2 | `(ko/)blog/products/phone-health-check-app/` — `ego-browser`, 출시 홍보글 배포 뒤 요청. 요청 직전 모두 미색인. 2/2 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261223/1146-phonehealth/`) |
+| 12-23 11:49~11:51 | 2 | `(ko/)blog/products/tone-generator-frequency-app/` — `ego-browser`, 출시 홍보글 배포 뒤 요청. 요청 직전 모두 미색인. 2/2 대기열 접수·닫기 후 지연 재확인 완료(`.review/gsc-20261223/sound/`) |
 
 ---
 
