@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>보컬 리무버 어플, 폰에 있는 노래로 연습용 반주 만들기</title>
+      <link>https://droidactor.github.io/ko/blog/products/vocal-remover-practice-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/vocal-remover-practice-app/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>폰에 있는 노래 파일에서 목소리를 줄여 연습용 반주를 만들고, 키·속도 조절과 구간 반복으로 연습한 뒤 M4A·WAV로 저장하는 도토리 노래 반주 만들기를 소개합니다.</description>
+    </item>
     <item>
       <title>휴대폰 발열·배터리 상태, 권한 없이 확인하는 어플</title>
       <link>https://droidactor.github.io/ko/blog/products/phone-health-check-app/</link>

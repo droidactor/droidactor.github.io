@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Offline Vocal Remover App for Practice</title>
+      <link>https://droidactor.github.io/blog/products/vocal-remover-practice-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/vocal-remover-practice-app/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Vocal Remover &amp; Karaoke lowers the voice in song files on your phone, then lets you change the key and speed, loop the hard part, and save a practice track as M4A or WAV.</description>
+    </item>
     <item>
       <title>Phone Health Check: Battery, RAM &amp; Heat</title>
       <link>https://droidactor.github.io/blog/products/phone-health-check-app/</link>
