@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>주파수 측정기 어플, 원하는 Hz 소리 만들고 주변 소리 재기</title>
+      <link>https://droidactor.github.io/ko/blog/products/tone-generator-frequency-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/tone-generator-frequency-app/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>20~20,000 Hz 순음을 0.1 Hz 단위로 만들어 듣고, 마이크로 들은 소리에서 가장 강한 주파수와 스펙트럼을 확인하는 도토리 주파수 생성·측정기를 소개합니다.</description>
+    </item>
     <item>
       <title>2027년 음력 달력 — 양력·음력 대조표와 24절기, 설날·추석</title>
       <link>https://droidactor.github.io/ko/blog/products/lunar-calendar-2027/</link>
