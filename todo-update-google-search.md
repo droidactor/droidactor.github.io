@@ -55,11 +55,11 @@
 
 ## 2. 할 일
 
-### 2.1 남은 요청 — 대기 8건·보류 1건
+### 2.1 남은 요청 — 대기 14건·보류 1건
 
 | 구분 | URL·다음 작업 |
 |---|---|
-| 대기 (12-24 sitemap 대조) | `(ko/)apps/{kalimba,pianomidi,voicelog}/` · `(ko/)blog/products/{sheet-music-to-kalimba-tabs,piano-recording-to-midi-app}/` — 12-23 저녁 이후 새 `<loc>` 14개 중 아직 접수 기록이 없는 10개다(`piano-recording-to-midi-app` 한·영은 12-24 14:13 게재, IndexNow 전송). 요청 전에 다른 세션의 접수 기록과 출시 여부를 다시 확인한다 |
+| 대기 (12-24 sitemap 대조) | `(ko/)apps/{kalimba,pianomidi,voicelog,denoise}/` · `(ko/)blog/products/{sheet-music-to-kalimba-tabs,piano-recording-to-midi-app,voice-recording-noise-remover-app}/` — 12-23 저녁 이후 새 `<loc>` 18개 중 아직 접수 기록이 없는 14개다(`piano-recording-to-midi-app` 한·영은 12-24 14:13 게재, IndexNow 전송. `denoise` 제품 페이지·`voice-recording-noise-remover-app` 한·영은 12-24 14:36 배포, 14:46 IndexNow 전송). 요청 전에 다른 세션의 접수 기록과 출시 여부를 다시 확인한다 |
 | 보류 | `/hi/blog/` — 11-04 제출 오류 뒤 접수 여부를 확인하지 못했다. 11-18 19:05 KST에도 `아직 알려지지 않은 URL`. **12-21 사용자 결정: 보류 유지.** 사용자가 다시 지시할 때까지 요청하지 않고, 회차마다 다시 묻지도 않는다 |
 
 12-23 11:05~11:08 KST 초기 블로그 글 5건(`/blog/{find-and-connect-to-ssh-hosts-from-android,find-ls-plc-ip-address,identify-industrial-devices-by-port}/` · `(ko/)blog/type-korean-over-bluetooth-hid/`)을 접수했다. 사전 점검·hreflang 5/5 통과, 접수·닫기 후 지연 재확인 5/5 통과다(`.review/gsc-20261223/1103/{preflight-output.json,requests.jsonl}`). 원장에 없던 URL의 첫 요청이며, 사용자가 12-21 질문의 권장안을 받아들였다(12-23 답). 기존 접수 URL과 `/hi/blog/`는 재요청하지 않는다. `/privacy/`·`/ko/privacy/`는 sitemap 밖이라 후보가 아니다.
