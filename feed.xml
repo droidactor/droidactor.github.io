@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Turn Sheet Music Into Kalimba Tabs</title>
+      <link>https://droidactor.github.io/blog/products/sheet-music-to-kalimba-tabs/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/sheet-music-to-kalimba-tabs/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Kalimba Tabs Maker reads a photo or PDF of printed sheet music on your phone, writes it as kalimba tabs in numbers, moves it to a key your instrument can play, and saves a PDF or image.</description>
+    </item>
+    <item>
       <title>Offline Vocal Remover App for Practice</title>
       <link>https://droidactor.github.io/blog/products/vocal-remover-practice-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/vocal-remover-practice-app/</guid>
