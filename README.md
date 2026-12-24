@@ -856,4 +856,4 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 `apps/kalimba/`·`ko/apps/kalimba/` 제품 페이지(출시 예정 상태, 샷 4장은 2026-12-24 추가), 처리방침 `#privacy-kalimba`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 55번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "정확한 변환"·"어떤 악보든"·최신 가요 제공은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
 
-**2026-12-24 출시 반영.** 로그아웃 Play 한·영 `200`(1.0.0)과 Console 프로덕션 활성(178개 국가/지역)을 확인하고 홈 2·제품 페이지 2(배지·상태 행·상표 고지·JSON-LD)·허브 2(샷 2장)의 출시 예정 표시를 바꿨다. 공용 QR·한영 배너·`llms.txt` 를 함께 갱신했다. 하우스 광고 목록은 판 13에 이미 들어 있다. 매뉴얼과 이 앱을 CTA 로 두는 블로그 글은 없다.
+**2026-12-24 출시 반영.** 로그아웃 Play 한·영 `200`(1.0.0)과 Console 프로덕션 활성(178개 국가/지역)을 확인하고 홈 2·제품 페이지 2(배지·상태 행·상표 고지·JSON-LD)·허브 2(샷 2장)의 출시 예정 표시를 바꿨다. 공용 QR·한영 배너·`llms.txt` 를 함께 갱신했다. 하우스 광고 목록은 판 13에 이미 들어 있다. 매뉴얼은 없다. 홍보글 `sheet-music-to-kalimba-tabs` 한·영을 같은 날 사이트·네이버·Blogger·Medium 에 발행했다(주소는 `blogger` 저장소 `publish-ledger.json`).
