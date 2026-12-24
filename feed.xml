@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Piano to MIDI Converter App for Android</title>
+      <link>https://droidactor.github.io/blog/products/piano-recording-to-midi-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/piano-recording-to-midi-app/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori Piano to MIDI turns a solo piano recording, audio file or video into a MIDI file on your phone, then lets you compare it with the original sound before you open it in notation or DAW software.</description>
+    </item>
+    <item>
       <title>Turn Sheet Music Into Kalimba Tabs</title>
       <link>https://droidactor.github.io/blog/products/sheet-music-to-kalimba-tabs/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/sheet-music-to-kalimba-tabs/</guid>
