@@ -841,7 +841,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 ## 도토리 종일 녹음·받아쓰기, 피아노 MIDI 변환 출시 준비 (2026-12-23)
 
-`apps/voicelog/`·`apps/pianomidi/`(한·영, 출시 예정 상태), 홈·허브 소리·음악 카드, JSON-LD 52·53번, 역방향 링크, `llms.txt`, sitemap 을 함께 추가했다. 출시된 형제 앱의 배너가 `apps/<키>/` 를 여는데 `voicelog` 주소가 404 였고, `pianomidi` 도 다음 형제 앱 출시부터 같은 문제가 생기기 때문이다. `voicelog` 처리방침은 12-20 에 이미 있었고 샷 4장은 `_media/screenshot/voicelog/` 에서 뽑았다. `pianomidi` 는 처리방침 `#privacy-pianomidi` 를 새로 넣고(권한 표 행에 이름 추가) 샷은 아직 없다 — 스토어 스크린샷을 찍으면 넣는다. 두 앱 모두 1.0.0 은 하우스 배너만 쓴다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+`apps/voicelog/`·`apps/pianomidi/`(한·영, 출시 예정 상태), 홈·허브 소리·음악 카드, JSON-LD 52·53번, 역방향 링크, `llms.txt`, sitemap 을 함께 추가했다. 출시된 형제 앱의 배너가 `apps/<키>/` 를 여는데 `voicelog` 주소가 404 였고, `pianomidi` 도 다음 형제 앱 출시부터 같은 문제가 생기기 때문이다. `voicelog` 처리방침은 12-20 에 이미 있었고 샷 4장은 `_media/screenshot/voicelog/` 에서 뽑았다. `pianomidi` 는 처리방침 `#privacy-pianomidi` 를 새로 넣고(권한 표 행에 이름 추가) 샷 5장과 오프라인 변환 문답은 2026-12-24 에 추가했다. 두 앱 모두 1.0.0 은 하우스 배너만 쓴다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
 
 ## 도토리 노래 반주 만들기 출시 준비 (2026-12-23)
 
