@@ -2988,4 +2988,18 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/denoise/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/denoise/"/>
   </url>
+  <url>
+    <loc>https://droidactor.github.io/apps/vocalpitch/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/vocalpitch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/vocalpitch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/vocalpitch/"/>
+  </url>
+  <url>
+    <loc>https://droidactor.github.io/ko/apps/vocalpitch/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://droidactor.github.io/apps/vocalpitch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/apps/vocalpitch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/apps/vocalpitch/"/>
+  </url>
 </urlset>

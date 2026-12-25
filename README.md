@@ -863,3 +863,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 `apps/denoise/`·`ko/apps/denoise/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/denoise/` — 원본 `_media/screenshot/denoise/` 의 `01-compare`·`02-before-after`·`03-strength`·`04-video-save`·`05-home`), 처리방침 `#privacy-denoise`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 56번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 받아쓰기 향상, 음악·노래용, "완벽한 제거"는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
 
 **2026-12-24 출시 반영.** 로그아웃 Play 한·영 `200`(1.0.0)을 확인하고 홈 2·제품 페이지 2(배지·상태 행·상표 고지)·허브 2(샷 2장)의 출시 예정 표시를 바꿨다. 공용 QR·YouTube 용 QR·한영 배너·`llms.txt` 를 함께 갱신하고, 하우스 광고 목록을 판 15(57개)로 올려 이 앱을 넣었다. 매뉴얼은 없다. 홍보글 `voice-recording-noise-remover-app` 한·영을 사이트에 함께 싣는다.
+
+## 도토리 음정·음역대 측정기 출시 준비 (2026-12-26)
+
+`apps/vocalpitch/`·`ko/apps/vocalpitch/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/vocalpitch/` — 원본 `_media/screenshot/vocalpitch/` 의 `01-live`·`02-compare`·`03-range`·`04-target`·`05-saved` 에서 아래 제스처 막대 63px 을 뺐다), 처리방침 `#privacy-vocalpitch`(한·영, `RECORD_AUDIO`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 57번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "가장 정확한", 점수·발성 교정, 가수와의 비교는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
