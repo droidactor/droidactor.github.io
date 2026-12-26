@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>음성 녹음 어플, 켜 두면 말소리만 골라 저장하기</title>
+      <link>https://droidactor.github.io/ko/blog/products/voice-activated-recorder-transcription-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/voice-activated-recorder-transcription-app/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>아침에 한 번 켜 두면 조용한 시간은 건너뛰고 말소리만 m4a로 저장해 대화별로 묶고, 지원하는 폰에서는 폰 안에서 글로 바꿔 주는 도토리 종일 녹음·받아쓰기를 소개합니다.</description>
+    </item>
     <item>
       <title>채보 밑그림부터, 피아노 녹음을 MIDI로 바꾸는 어플</title>
       <link>https://droidactor.github.io/ko/blog/products/piano-recording-to-midi-app/</link>

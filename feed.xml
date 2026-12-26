@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Voice Activated Recorder for Workdays</title>
+      <link>https://droidactor.github.io/blog/products/voice-activated-recorder-transcription-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/voice-activated-recorder-transcription-app/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Dotori All-Day Voice Recorder is started once in the morning, skips silence, saves only speech as M4A clips grouped by conversation, and turns them into text on supported phones.</description>
+    </item>
     <item>
       <title>Piano to MIDI Converter App for Android</title>
       <link>https://droidactor.github.io/blog/products/piano-recording-to-midi-app/</link>
