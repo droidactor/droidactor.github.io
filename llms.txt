@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 58 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 59 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -23,6 +23,7 @@
 - [Dotori Sound Meter & Spectrum](https://droidactor.github.io/apps/noise/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.noise), `com.droidactor.noise`: Free decibel meter (dBA, dBC, dBZ, Fast/Slow), 60-second history graph, 3-band and 28-band audio spectrum analyzer, 0.1 dB calibration and free CSV/image export. No raw audio saved.
 - [Dotori Tone & Spectrum](https://droidactor.github.io/apps/sound/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.sound), `com.droidactor.sound`: Generate a pure tone at your chosen Hz and view microphone frequency spectra.
 - [Dotori Tuner & Metronome](https://droidactor.github.io/apps/tuner/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.tuner), `com.droidactor.tuner`: Tune your instrument and practice with a steady metronome. A chromatic and instrument tuner for guitar, ukulele, bass, violin, viola and cello, with every feature free.
+- [Dotori Vocal Range & Pitch](https://droidactor.github.io/apps/vocalpitch/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vocalpitch), `com.droidactor.vocalpitch`: Free vocal pitch and vocal range app for Android: see the pitch of your voice as a line while you sing, record up to 15 minutes, compare with an earlier take, and find your lowest and highest notes. No account.
 - [Dotori Vocal Remover & Karaoke](https://droidactor.github.io/apps/vocal/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.vocal), `com.droidactor.vocal`: Free offline vocal remover for Android: lower the voice in song files on your phone to make a backing track, change key and speed, loop the hard part, then save as M4A or WAV. No account.
 
 ## Bluetooth HID & PC/TV Remotes
@@ -95,7 +96,6 @@
 ## Coming Soon (Not Yet on Google Play)
 - [Dotori Dog Bark Recorder](https://droidactor.github.io/apps/dogbark/) (`com.droidactor.dogbark`): Free dog barking app for Android. Leave one phone at home and it saves only barking, howling and whining, then shows how often, how long and when your dog made noise. Hear every clip. No account.
 - [Dotori Kelvin & Flicker Meter](https://droidactor.github.io/apps/flicker/) (`com.droidactor.flicker`): Free color temperature (Kelvin) and light flicker meter for Android: point the camera at white paper lit by a lamp, read the K number and the flicker in Hz, and get shutter speeds with little banding. No account.
-- [Dotori Vocal Range & Pitch](https://droidactor.github.io/apps/vocalpitch/) (`com.droidactor.vocalpitch`): Free vocal pitch and vocal range app for Android: see the pitch of your voice as a line while you sing, record up to 15 minutes, compare with an earlier take, and find your lowest and highest notes. No account.
 - [Dotori Voice Teleprompter](https://droidactor.github.io/apps/prompter/) (`com.droidactor.prompter`): Free teleprompter app for Android: read your script right below the camera lens and record without a watermark. On supported phones the script follows your voice in Korean or English. No account.
 - [Dotori Watch Timegrapher](https://droidactor.github.io/apps/timegrapher/) (`com.droidactor.timegrapher`): Free timegrapher app for Android: hold an automatic or hand-wound watch to your phone's microphone for 30 seconds to see its rate in seconds a day, beat error and beats per hour, then compare six positions. No account.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
