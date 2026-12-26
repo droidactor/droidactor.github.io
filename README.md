@@ -879,3 +879,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 강아지 짖음 녹음 출시 준비 (2026-12-26)
 
 `apps/dogbark/`·`ko/apps/dogbark/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/dogbark/` — 원본 `_media/screenshot/dogbark/` 의 `02-clips`·`01-result`·`03-timeline`·`05-stopped`·`04-precheck` 에서 아래 내비게이션 막대 120px 을 뺐다), 처리방침 `#privacy-dogbark`(한·영, `RECORD_AUDIO`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`POST_NOTIFICATIONS`·`FOREGROUND_SERVICE_MICROPHONE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 60번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 짖음 100% 구분, 우리 강아지만 구분, 분리불안 진단·치료, 실시간 원격 알림, 법적 증거는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 음성 프롬프터 출시 준비 (2026-12-26)
+
+`apps/prompter/`·`ko/apps/prompter/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/prompter/` — 원본 `_media/screenshot/prompter/` 의 `01-follow`·`02-result`·`03-mirror`·`04-modes`·`06-edit` 에서 `02`·`06` 은 아래 내비게이션 막대 120px, 전체 화면인 나머지는 위 120px 을 뺐다), 처리방침 `#privacy-prompter`(한·영, `CAMERA`·`RECORD_AUDIO`·`WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 카메라·스캔 카드·JSON-LD 61번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 유일한 무료, 완벽하게 따라감, 모든 폰의 음성 인식, 녹화 길이 무제한, 완전 오프라인, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
