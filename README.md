@@ -885,3 +885,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 음성 프롬프터 출시 준비 (2026-12-26)
 
 `apps/prompter/`·`ko/apps/prompter/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/prompter/` — 원본 `_media/screenshot/prompter/` 의 `01-follow`·`02-result`·`03-mirror`·`04-modes`·`06-edit` 에서 `02`·`06` 은 아래 내비게이션 막대 120px, 전체 화면인 나머지는 위 120px 을 뺐다), 처리방침 `#privacy-prompter`(한·영, `CAMERA`·`RECORD_AUDIO`·`WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 카메라·스캔 카드·JSON-LD 61번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 유일한 무료, 완벽하게 따라감, 모든 폰의 음성 인식, 녹화 길이 무제한, 완전 오프라인, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 노래 코드 따기 출시 준비 (2026-12-26)
+
+`apps/chord/`·`ko/apps/chord/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/chord/` — 원본 `_media/screenshot/chord/` 의 `01-flow`·`02-fix`·`03-loop`·`04-capo`·`06-save`), 처리방침 `#privacy-chord`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`FOREGROUND_SERVICE_MEDIA_PLAYBACK` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 62번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 정확도 숫자, 완벽한 악보, 모든 노래, 유일, 다른 앱과의 비교, 7화음·타브·가사, 유튜브·스트리밍 지원, 완전 오프라인, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
