@@ -93,6 +93,11 @@
 - [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
 
 ## Coming Soon (Not Yet on Google Play)
+- [Dotori Dog Bark Recorder](https://droidactor.github.io/apps/dogbark/) (`com.droidactor.dogbark`): Free dog barking app for Android. Leave one phone at home and it saves only barking, howling and whining, then shows how often, how long and when your dog made noise. Hear every clip. No account.
+- [Dotori Kelvin & Flicker Meter](https://droidactor.github.io/apps/flicker/) (`com.droidactor.flicker`): Free color temperature (Kelvin) and light flicker meter for Android: point the camera at white paper lit by a lamp, read the K number and the flicker in Hz, and get shutter speeds with little banding. No account.
+- [Dotori Vocal Range & Pitch](https://droidactor.github.io/apps/vocalpitch/) (`com.droidactor.vocalpitch`): Free vocal pitch and vocal range app for Android: see the pitch of your voice as a line while you sing, record up to 15 minutes, compare with an earlier take, and find your lowest and highest notes. No account.
+- [Dotori Voice Teleprompter](https://droidactor.github.io/apps/prompter/) (`com.droidactor.prompter`): Free teleprompter app for Android: read your script right below the camera lens and record without a watermark. On supported phones the script follows your voice in Korean or English. No account.
+- [Dotori Watch Timegrapher](https://droidactor.github.io/apps/timegrapher/) (`com.droidactor.timegrapher`): Free timegrapher app for Android: hold an automatic or hand-wound watch to your phone's microphone for 30 seconds to see its rate in seconds a day, beat error and beats per hour, then compare six positions. No account.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact
