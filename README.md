@@ -867,3 +867,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 음정·음역대 측정기 출시 준비 (2026-12-26)
 
 `apps/vocalpitch/`·`ko/apps/vocalpitch/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/vocalpitch/` — 원본 `_media/screenshot/vocalpitch/` 의 `01-live`·`02-compare`·`03-range`·`04-target`·`05-saved` 에서 아래 제스처 막대 63px 을 뺐다), 처리방침 `#privacy-vocalpitch`(한·영, `RECORD_AUDIO`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 57번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. "가장 정확한", 점수·발성 교정, 가수와의 비교는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 시계 오차 측정기 출시 준비 (2026-12-26)
+
+`apps/timegrapher/`·`ko/apps/timegrapher/` 제품 페이지(출시 예정 상태, 샷 7장 `assets/shots/timegrapher/` — 원본 `_media/screenshot/timegrapher/`), 처리방침 `#privacy-timegrapher`(한·영, `RECORD_AUDIO`·`VIBRATE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 일상 도구 카드·JSON-LD 58번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 전용 측정기 대체, 쿼츠·스마트워치 지원, 진폭 측정, 조건 없는 정확도 수치는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
