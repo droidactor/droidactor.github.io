@@ -8,20 +8,20 @@
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Vocal Range Test on Android</title>
-      <link>https://droidactor.github.io/blog/products/vocal-range-pitch-test/</link>
-      <guid isPermaLink="true">https://droidactor.github.io/blog/products/vocal-range-pitch-test/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-      <category>Apps</category>
-      <description>Find the lowest and highest notes you can hold, and compare two takes of the same line on an Android pitch graph.</description>
-    </item>
-    <item>
       <title>Record Dog Barking While You're Out</title>
       <link>https://droidactor.github.io/blog/products/record-dog-barking-while-away/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/record-dog-barking-while-away/</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
       <category>Apps</category>
       <description>Leave one Android phone at home, then listen to short clips and see when the barking happened while you were away.</description>
+    </item>
+    <item>
+      <title>Vocal Range Test on Android</title>
+      <link>https://droidactor.github.io/blog/products/vocal-range-pitch-test/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/vocal-range-pitch-test/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Find the lowest and highest notes you can hold, and compare two takes of the same line on an Android pitch graph.</description>
     </item>
     <item>
       <title>Voice Activated Recorder for Workdays</title>
