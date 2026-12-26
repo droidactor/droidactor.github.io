@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>음역대 테스트, 내 최저음과 최고음 찾기</title>
+      <link>https://droidactor.github.io/ko/blog/products/vocal-range-pitch-test/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/vocal-range-pitch-test/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>폰으로 부르는 음을 보면서 같은 소절을 두 번 녹음해 비교하고, 편하게 이어 낼 수 있는 최저음과 최고음을 찾는 방법입니다.</description>
+    </item>
+    <item>
       <title>음성 녹음 어플, 켜 두면 말소리만 골라 저장하기</title>
       <link>https://droidactor.github.io/ko/blog/products/voice-activated-recorder-transcription-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/voice-activated-recorder-transcription-app/</guid>
