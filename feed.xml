@@ -5,7 +5,7 @@
     <link>https://droidactor.github.io/blog/</link>
     <description>Field notes, app guides, and technical notes from droidactor — free Android utility apps with no accounts or subscriptions.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Record Dog Barking While You're Out</title>
@@ -109,7 +109,7 @@
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/find-saved-documents-app/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
       <category>Apps</category>
-      <description>Use Dotori File Finder to find documents saved on your Android phone by part of a filename or words inside PDF and TXT files, with matching text and the saved location.</description>
+      <description>Use Dotori Text &amp; File Finder to find documents saved on your Android phone by part of a filename or words inside PDF and TXT files, with matching text and the saved location.</description>
     </item>
     <item>
       <title>Magnifier App: Skip the Photo Cleanup</title>
