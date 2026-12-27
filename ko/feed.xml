@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>오토매틱 시계 오차, 폰 마이크로 재는 법</title>
+      <link>https://droidactor.github.io/ko/blog/products/check-mechanical-watch-accuracy-phone/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/check-mechanical-watch-accuracy-phone/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>안드로이드 폰 마이크에 기계식 시계를 대고 하루에 몇 초 틀리는지 재는 법과, 중고 시계를 거래할 때 그 숫자를 어디까지 참고할지 정리했습니다.</description>
+    </item>
+    <item>
       <title>기타 코드 악보가 없는 노래, 폰에서 코드 따기</title>
       <link>https://droidactor.github.io/ko/blog/products/song-to-chords-app/</link>
       <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/song-to-chords-app/</guid>
