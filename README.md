@@ -889,3 +889,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 노래 코드 따기 출시 준비 (2026-12-26)
 
 `apps/chord/`·`ko/apps/chord/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/chord/` — 원본 `_media/screenshot/chord/` 의 `01-flow`·`02-fix`·`03-loop`·`04-capo`·`06-save`), 처리방침 `#privacy-chord`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`FOREGROUND_SERVICE_MEDIA_PLAYBACK` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 62번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 정확도 숫자, 완벽한 악보, 모든 노래, 유일, 다른 앱과의 비교, 7화음·타브·가사, 유튜브·스트리밍 지원, 완전 오프라인, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 사다리타기·돌림판 뽑기 출시 준비 (2026-12-27)
+
+`apps/randompicker/`·`ko/apps/randompicker/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/randompicker/` — 원본 `_media/screenshot/randompicker/` 의 `01-archery`~`05-slips`), 처리방침 `#privacy-randompicker`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`VIBRATE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 생활 도구 카드·JSON-LD 63번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 유일·최초, 카지노·베팅·돈내기 연상, 실제 활쏘기 훈련 효과, 결과 조작 기능, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
