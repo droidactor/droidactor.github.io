@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Make a Chord Sheet From a Song File</title>
+      <link>https://droidactor.github.io/blog/products/song-to-chords-app/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/blog/products/song-to-chords-app/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+      <category>Apps</category>
+      <description>Draft the chords from a song file on your Android phone, listen for the wrong ones, fix them and save your own chord sheet.</description>
+    </item>
+    <item>
       <title>Record Dog Barking While You're Out</title>
       <link>https://droidactor.github.io/blog/products/record-dog-barking-while-away/</link>
       <guid isPermaLink="true">https://droidactor.github.io/blog/products/record-dog-barking-while-away/</guid>
