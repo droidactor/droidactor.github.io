@@ -100,8 +100,8 @@
     <p>The key part is <code>cygpath -aw</code>, which converts a Git Bash path into a Windows path. PowerShell does not understand <code>/tmp/a.txt</code>. Check what actually ended up on the clipboard and you see this.</p>
     <pre><code>$ fcp a.txt b.txt
 $ # what went on the clipboard
-C:\Users\dualk\AppData\Local\Temp\src\a.txt
-C:\Users\dualk\AppData\Local\Temp\src\b.txt</code></pre>
+C:\Users\me\AppData\Local\Temp\src\a.txt
+C:\Users\me\AppData\Local\Temp\src\b.txt</code></pre>
     <p>Now the earlier example is one line. <code>fcp $(ls -t *.log | head -5)</code> puts the five most recent logs on the clipboard. You paste them in the mail window.</p>
 
     <h2>Crossing from Explorer to the terminal</h2>

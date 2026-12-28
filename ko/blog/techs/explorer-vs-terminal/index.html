@@ -100,8 +100,8 @@
     <p><code>cygpath -aw</code> 가 Git Bash 경로를 윈도우 경로로 바꿔주는 부분이 핵심입니다. PowerShell 은 <code>/tmp/a.txt</code> 를 알아듣지 못합니다. 실제로 무엇이 올라갔는지 확인해 보면 이렇습니다.</p>
     <pre><code>$ fcp a.txt b.txt
 $ # 클립보드에 들어간 것
-C:\Users\dualk\AppData\Local\Temp\src\a.txt
-C:\Users\dualk\AppData\Local\Temp\src\b.txt</code></pre>
+C:\Users\me\AppData\Local\Temp\src\a.txt
+C:\Users\me\AppData\Local\Temp\src\b.txt</code></pre>
     <p>이제 앞의 예시가 한 줄이 됩니다. <code>fcp $(ls -t *.log | head -5)</code> 로 최근 로그 다섯 개를 올리고 메일 창에서 붙여넣으면 끝입니다.</p>
 
     <h2>탐색기에서 터미널로 건너오기</h2>
