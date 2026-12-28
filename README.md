@@ -876,7 +876,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 ## 도토리 색온도·플리커 측정기 출시 준비 (2026-12-26)
 
-`apps/flicker/`·`ko/apps/flicker/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/flicker/` — 원본 `_media/screenshot/flicker/` 의 `01-measure`·`02-bulb`·`03-shutter`·`04-compare`·`07-calibrate`), 처리방침 `#privacy-flicker`(한·영, `CAMERA`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 카메라·스캔 카드·JSON-LD 59번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 시력 보호·두통 예방, "플리커 프리" 인증, 전문 측정기 대체, 최초·유일은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+`apps/flicker/`·`ko/apps/flicker/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/flicker/` — 원본 `_media/screenshot/flicker/` 의 `01-measure`·`02-bulb`·`03-shutter`·`04-compare`·`07-calibrate`), 처리방침 `#privacy-flicker`(한·영, `CAMERA`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 카메라·스캔 카드·JSON-LD 59번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 시력 보호·두통 예방, "플리커 프리" 인증, 전문 측정기 대체, 최초·유일은 쓰지 않는다. 2026-12-28 에 로그아웃 Play `200`(한·영)을 확인하고 홈 2·허브 2·제품 2 의 `badge soon` 을 Play 링크로 바꿨다. `llms.txt`·JSON-LD 설치 주소·공용 QR·블로그 배너·하우스 광고 목록·한·영 소개글(`blog/products/check-light-color-temperature-flicker/`)도 함께 반영했다.
 
 ## 도토리 강아지 짖음 녹음 출시 준비 (2026-12-26)
 

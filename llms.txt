@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 63 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 64 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -40,6 +40,7 @@
 ## Camera & Vision
 - [Dotori Flashlight Camera](https://droidactor.github.io/apps/light/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.light), `com.droidactor.light`: Keep the flashlight on while you take photos. LED brightness on supported devices, an auto-off timer with notification controls and a quick settings tile.
 - [Dotori ID Photo Maker](https://droidactor.github.io/apps/idphoto/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.idphoto), `com.droidactor.idphoto`: Crop a portrait to Korean passport, driver’s license and ID card photo sizes on your device, then save a gallery file or a 4×6 print sheet. No account or photo server.
+- [Dotori Kelvin & Flicker Meter](https://droidactor.github.io/apps/flicker/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.flicker), `com.droidactor.flicker`: Free color temperature (Kelvin) and light flicker meter for Android: point the camera at white paper lit by a lamp, read the K number and the flicker in Hz, and get shutter speeds with little banding. No account.
 - [Dotori Magnifier](https://droidactor.github.io/apps/magnifier/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.magnifier), `com.droidactor.magnifier`: Large-button magnifier with rear LED light, color filters, freeze zoom, on-device text recognition, large-text reader and offline read-aloud. No account or subscription.
 
 ## Scanners & OCR
@@ -98,7 +99,6 @@
 - [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
 
 ## Coming Soon (Not Yet on Google Play)
-- [Dotori Kelvin & Flicker Meter](https://droidactor.github.io/apps/flicker/) (`com.droidactor.flicker`): Free color temperature (Kelvin) and light flicker meter for Android: point the camera at white paper lit by a lamp, read the K number and the flicker in Hz, and get shutter speeds with little banding. No account.
 - [Dotori Voice Teleprompter](https://droidactor.github.io/apps/prompter/) (`com.droidactor.prompter`): Free teleprompter app for Android: read your script right below the camera lens and record without a watermark. On supported phones the script follows your voice in Korean or English. No account.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
