@@ -33,7 +33,7 @@
       "mainEntityOfPage": "https://droidactor.github.io/blog/products/expression-voice-photo-calculator-app/",
       "image": "https://droidactor.github.io/blog/expression-voice-photo-calculator-app/assets/icon.png",
       "datePublished": "2026-12-10",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-30",
       "inLanguage": "en",
       "isPartOf": { "@id": "https://droidactor.github.io/blog/#blog" },
       "about": {
@@ -71,7 +71,7 @@
   <nav class="crumb" aria-label="Breadcrumb"><a href="/">droidactor</a><span>/</span><a href="/blog/">Field notes</a><span>/</span>Expression Calculator</nav>
   <div class="hero">
     <h1>Expression Calculator: Voice &amp; Photo</h1>
-    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time> · Updated <time datetime="2026-12-20">20 December 2026</time></p>
+    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time> · Updated <time datetime="2026-12-30">30 December 2026</time></p>
   </div>
 
   <article class="post-body">
@@ -82,7 +82,7 @@
     <p><a href="https://play.google.com/store/apps/details?id=com.droidactor.calc&amp;referrer=utm_source%3Dsite">https://play.google.com/store/apps/details?id=com.droidactor.calc</a></p>
 
     <div class="note">
-      <p><strong>In short.</strong> You finish typing a long grocery or invoice formula, spot a single mistyped digit near the start, and end up retyping the whole line from scratch. Dotori Voice Calculator is a free expression calculator built to let you tap anywhere inside a bracketed expression, fix one number, and calculate the entire line accurately at once. I built this free calculator with no account sign-in, no subscriptions, and no full-screen interstitial ads interrupting your math. Only a single slim top banner introducing other Dotori apps appears on non-camera screens.</p>
+      <p><strong>In short.</strong> You finish typing a long grocery or invoice formula, spot a single mistyped digit near the start, and end up retyping the whole line from scratch. Dotori Voice Calculator is a free expression calculator built to let you tap anywhere inside a bracketed expression, fix one number, and calculate the entire line accurately at once. I built this free calculator with no account sign-in, no subscriptions, and no full-screen interstitial ads interrupting your math. Only a single slim top banner with Google ads or other Dotori apps appears on non-camera screens.</p>
     </div>
 
     <a class="post-app" href="https://play.google.com/store/apps/details?id=com.droidactor.calc&amp;hl=en&amp;referrer=utm_source%3Dsite">
@@ -99,7 +99,7 @@
 
     <h2>Built for multi-step editing without full-screen interruptions</h2>
     <p>Common complaints across popular calculator apps repeat the same patterns. Interstitial video ads pop up right in the middle of budgeting or quote checks. Basic stock calculators make it awkward to paste numbers into the middle of a formula or fix an early parenthesis without clearing the line. Homework solver apps, on the other hand, push accounts, subscriptions, and cloud servers that feel heavy for everyday arithmetic.</p>
-    <p>Dotori Voice Calculator funnels keypad entry, voice input, and photo scans into the same editable formula bar. Whatever input method you start with, you can review the expression, adjust any digit or operator directly, and evaluate it in one pass. Basic keypad math and history require zero permissions. Camera permission is requested only if you open live photo scanning, and microphone permission is requested only when you tap voice input on Android 12 or later. Version 1.0.0 bundles no third-party ad network SDK.</p>
+    <p>Dotori Voice Calculator funnels keypad entry, voice input, and photo scans into the same editable formula bar. Whatever input method you start with, you can review the expression, adjust any digit or operator directly, and evaluate it in one pass. Basic keypad math and history require zero permissions. Camera permission is requested only if you open live photo scanning, and microphone permission is requested only when you tap voice input on Android 12 or later. The only ad is the top banner, and there are no full-screen ads.</p>
 
     <h2>Color-coded brackets, free cursor editing, and BigDecimal precision</h2>
     <p>Nested parentheses get hard to read fast when every bracket looks identical. As a dedicated bracket calculator and formula calculator, Dotori Voice Calculator highlights matching parenthesis pairs in distinct colors so you see expression depth at a glance. Tap anywhere inside the line to move the cursor and insert or delete digits, operators, or brackets. Long-pressing <code>(</code> or <code>)</code> wraps your entire current formula inside a new pair of parentheses.</p>
@@ -154,7 +154,7 @@
     <ol>
       <li><strong>Voice and AI device requirements</strong>: On-device voice input requires Android 12 (API 31) or later; devices running Android 8 through 11 hide the voice button while keeping full keypad, history, and photo OCR support. Voice response uses the offline text-to-speech voices installed on the device. Natural-sentence voice parsing and multimodal AI photo refinement are available only on devices supported by Google AICore and Gemini Nano.</li>
       <li><strong>Photo scan scope</strong>: Scanning targets cleanly printed single-line arithmetic expressions with parentheses. Handwritten equations, multi-line 2D fractions, algebra equation solving, calculus, and all-in-one scientific or financial calculators are outside scope.</li>
-      <li><strong>Privacy and network behavior</strong>: Expressions, calculation history, memos, and optional voice transcripts stay in app-private local storage and are excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). Photos are processed in memory and not saved to your gallery. Version 1.0.0 includes no third-party ad network SDK; network access may be used for ML Kit on-device model downloads and SDK technical diagnostics/analytics (encrypted in transit over HTTPS, not shared with third parties), signed static app lists and service notices from droidactor.github.io, and Google Play update checks.</li>
+      <li><strong>Privacy and network behavior</strong>: Expressions, calculation history, memos, and optional voice transcripts stay in app-private local storage and are excluded from Android auto backup and device-to-device transfer (<code>allowBackup=false</code>). Photos are processed in memory and not saved to your gallery. Network access may be used for the top banner ads, ML Kit on-device model downloads and SDK technical diagnostics/analytics (encrypted in transit over HTTPS, not shared with third parties), signed static app lists and service notices from droidactor.github.io, and Google Play update checks.</li>
     </ol>
 
     <h2>Wrap-up</h2>

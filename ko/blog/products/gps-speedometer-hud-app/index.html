@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/gps-speedometer-hud-app/">
 <link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/gps-speedometer-hud-app/">
 <link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/gps-speedometer-hud-app/">
+<link rel="alternate" type="application/rss+xml" title="droidactor 현장 노트" href="https://droidactor.github.io/ko/feed.xml">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="droidactor">
@@ -32,7 +33,7 @@
       "mainEntityOfPage": "https://droidactor.github.io/ko/blog/products/gps-speedometer-hud-app/",
       "image": "https://droidactor.github.io/blog/gps-speedometer-hud-app/assets/icon.png",
       "datePublished": "2026-12-10",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-30",
       "inLanguage": "ko",
       "isPartOf": { "@id": "https://droidactor.github.io/ko/blog/#blog" },
       "about": {
@@ -70,7 +71,7 @@
   <nav class="crumb" aria-label="탐색 경로"><a href="/ko/">droidactor</a><span>/</span><a href="/ko/blog/">현장 노트</a><span>/</span>GPS 속도계 어플, 운전 중 전면 광고 없는 앞유리 반전 HUD</nav>
   <div class="hero">
     <h1>GPS 속도계 어플, 운전 중 전면 광고 없는 앞유리 반전 HUD</h1>
-    <p class="post-meta"><time datetime="2026-12-10">2026년 12월 10일</time></p>
+    <p class="post-meta"><time datetime="2026-12-10">2026년 12월 10일</time> · 수정 <time datetime="2026-12-30">2026년 12월 30일</time></p>
   </div>
 
   <article class="post-body">
@@ -98,7 +99,7 @@
 
     <h2>주행 화면을 가리는 전면 광고와 구독 잠금을 뺐습니다</h2>
     <p>기존 속도계 어플의 리뷰를 살펴보면 주행 중 전면 광고가 갑자기 뜬다는 불만이 가장 많습니다. 기본 숫자만 무료로 두고 HUD 반전이나 계기판 색상을 구독으로 묶어 둔다는 불만도 자주 보입니다. 여기에 거치대 방향을 뒤집으면 화면이 따라 돌지 않는 단방향 회전 제약이나, 주차장에 멈춰 있는데 속도가 5~8 km/h로 들썩이는 문제도 자주 언급됩니다.</p>
-    <p>도토리 HUD 속도계는 운전이나 라이딩 중에 눈이 가는 계기판과 HUD 화면에서 광고를 완전히 뺐습니다. 1.0.0 버전 기준으로 외부 광고 네트워크 SDK도 들어 있지 않으며, 설정과 도움말 화면 맨 위에만 다른 도토리 앱을 안내하는 배너가 붙습니다. 4종 계기판과 5종 색상(에메랄드·시안·앰버·레드·화이트), 360도 전방향 화면 회전, 화면 켜짐 유지까지 모두 첫 실행부터 바로 켜서 씁니다.</p>
+    <p>도토리 HUD 속도계는 운전이나 라이딩 중에 눈이 가는 계기판과 HUD 화면에서 광고를 완전히 뺐습니다. 설정과 도움말 화면 맨 위에만 Google 광고나 다른 도토리 앱을 안내하는 배너가 붙습니다. 4종 계기판과 5종 색상(에메랄드·시안·앰버·레드·화이트), 360도 전방향 화면 회전, 화면 켜짐 유지까지 모두 첫 실행부터 바로 켜서 씁니다.</p>
 
     <h2>자동차 계기판부터 앞유리 반전 HUD까지 4종 모드를 한 번에 바꿉니다</h2>
     <p>상단 탭 한 번으로 주행 환경에 맞는 계기판을 고릅니다. 각 모드의 특징을 표로 정리하면 아래와 같습니다.</p>
@@ -156,7 +157,7 @@
       <li><strong>메모리 세션 트립과 앞유리 반사</strong>: 트립 통계는 앱 실행 중 메모리에만 유지되며 앱을 닫으면 지워집니다. 앞유리 반사 시인성은 차종별 유리 코팅과 주변 밝기에 따라 달라지며, 낮 시간에는 반사가 흐릴 수 있습니다.</li>
     </ul>
     <p>개인정보 처리도 단순합니다. 위치 권한(<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>)은 앱이 화면에 열려 있을 때만 씁니다. 속도·방위·고도·세션 트립은 모두 기기 안에서 계산하며, 위치 정보를 개발자 서버나 외부로 보내지 않습니다.</p>
-    <p>백그라운드 위치, 포그라운드 서비스, 카메라, 저장소, 광고 ID 권한도 요청하지 않습니다. GPS 속도 계산은 오프라인에서 처리됩니다. 1.0.0 버전은 외부 광고 SDK가 없으며, 설정·도움말 자사 앱 배너와 운영 공지·Play 업데이트 확인에만 네트워크를 쓸 수 있습니다.</p>
+    <p>백그라운드 위치, 포그라운드 서비스, 카메라, 저장소 권한도 요청하지 않습니다. GPS 속도 계산은 오프라인에서 처리됩니다. 설정·도움말 화면의 배너 광고와 운영 공지·Play 업데이트 확인에는 네트워크를 쓸 수 있습니다.</p>
 
     <h2>정리</h2>
     <p>도토리 HUD 속도계는 운전 중 전면 광고와 구독 잠금 없이 자동차 클러스터·스포츠 아크·대형 디지털·앞유리 반전 HUD 4종 계기판을 모두 무료로 쓰는 GPS 속도계입니다. 이동 수단에 맞춘 눈금(60~360 km/h), 5색 프리셋, 360도 회전, 정지 잡음 억제와 과속 알림까지 가볍게 담았습니다.</p>

@@ -33,7 +33,7 @@
       "mainEntityOfPage": "https://droidactor.github.io/blog/products/digital-compass-level-gps-app/",
       "image": "https://droidactor.github.io/blog/digital-compass-level-gps-app/assets/icon.png",
       "datePublished": "2026-12-10",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-30",
       "inLanguage": "en",
       "isPartOf": { "@id": "https://droidactor.github.io/blog/#blog" },
       "about": {
@@ -71,7 +71,7 @@
   <nav class="crumb" aria-label="Breadcrumb"><a href="/">droidactor</a><span>/</span><a href="/blog/">Field notes</a><span>/</span>Digital Compass, Level &amp; GPS Signal App</nav>
   <div class="hero">
     <h1>Digital Compass, Level &amp; GPS Signal App</h1>
-    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time> · Updated <time datetime="2026-12-12">12 December 2026</time></p>
+    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time> · Updated <time datetime="2026-12-30">30 December 2026</time></p>
   </div>
 
   <article class="post-body">
@@ -95,12 +95,12 @@
     </a>
 
 
-    <p>Dotori Compass is a free Android compass app designed to put heading, leveling, GNSS reception, altitude, and speed on one clean instrument panel. I built it with no user accounts, no subscriptions, and no in-app purchases. A single slim banner sits at the top to introduce other Dotori apps, with no interstitial ads interrupting measurements.</p>
+    <p>Dotori Compass is a free Android compass app designed to put heading, leveling, GNSS reception, altitude, and speed on one clean instrument panel. I built it with no user accounts, no subscriptions, and no in-app purchases. A single slim banner sits at the top to show Google ads or introduce other Dotori apps, with no interstitial ads interrupting measurements.</p>
     <p>The interface brings four core instrument groups into a single glanceable workspace. First, a precision 2-degree chronograph bezel digital compass provides True North and Magnetic North switching, target bearing lock, and live magnetic interference diagnostics. Second, a center 2-axis bubble level inside the dial expands into a full spirit level and pitch/roll inclinometer with degrees, grade percentage, and one-tap relative zeroing. Third, a live GNSS monitor shows satellites used in fix, observed satellites, representative C/N0 strength, and a North-up satellite sky plot. Fourth, an offline EGM96 geoid altimeter, drift-filtered speed readout, and copyable coordinates keep outdoor orientation practical without map bloat. <a href="https://www.youtube.com/watch?v=rzOtEs7oK5w">Watch the app demo</a></p>
 
     <h2>Clean permissions and no full-screen interruptions</h2>
     <p>Reviews on popular compass apps point to the same frustrations over and over. Full-screen ads cover the dial right when you need a quick bearing. Basic utilities ask for camera, microphone, or photo permissions with no clear reason. Worse, when nearby magnets or steel frames distort the compass reading, many apps hide the raw magnetic field strength so you never realize the heading has drifted.</p>
-    <p>Dotori Compass asks for no camera, microphone, storage, or background location permissions. Even foreground location permission is optional. If you decline it, the Magnetic North compass and 2-axis level still work right away. Grant foreground location when you want True North declination adjustment, live GPS diagnostics, elevation, speed, and coordinates. Version 1.0.0 bundles no external ad network SDK.</p>
+    <p>Dotori Compass asks for no camera, microphone, storage, or background location permissions. Even foreground location permission is optional. If you decline it, the Magnetic North compass and 2-axis level still work right away. Grant foreground location when you want True North declination adjustment, live GPS diagnostics, elevation, speed, and coordinates. The only ad is the top banner, and there are no full-screen ads.</p>
 
     <h2>Precision chronograph bezel and target bearing lock</h2>
     <p>The main screen centers on a fine 2-degree, 10-degree, and 30-degree chronograph bezel dial paired with clear 8-point or 16-point cardinal directions. Once a fresh GPS fix arrives, the app calculates local magnetic declination so you can switch between true north and Magnetic North with a single tap in the top chip bar. Use True North when matching a topographic map, or Magnetic North when comparing against a traditional baseplate compass.</p>
@@ -156,7 +156,7 @@
       <li><strong>Magnets and indoor environments</strong>: Magnetic cases, steel structures, vehicles, and electronics can skew magnetometer readings. Watch the top µT indicator and recalibrate in a figure-8 away from metal if values jump.</li>
       <li><strong>Weak GNSS reception</strong>: Indoors, inside tunnels, or in deep canyons, satellite reception weakens, which can delay or limit True North declination, altitude, speed, and coordinate updates.</li>
     </ol>
-    <p>Privacy stays straightforward. Location and sensor values are processed strictly on device while the screen is open and are never uploaded to a server or stored as trip history. No camera, microphone, storage, or background location permissions are requested. Version 1.0.0 includes no external ad SDK; network access is used only for the top in-house Dotori app banner, signed static notices, and Google Play update checks.</p>
+    <p>Privacy stays straightforward. Location and sensor values are processed strictly on device while the screen is open and are never uploaded to a server or stored as trip history. No camera, microphone, storage, or background location permissions are requested. Network access is used for the top banner, signed static notices, and Google Play update checks.</p>
 
     <h2>Wrap-up</h2>
     <p>Dotori Compass brings a precision bezel digital compass, True and Magnetic North switching, target bearing lock, magnetic field diagnostics, a 2-axis bubble level and inclinometer, live GPS satellite signal strength, and offline EGM96 sea-level altitude together on one clutter-free Android screen.</p>

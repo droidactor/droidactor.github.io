@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://droidactor.github.io/blog/products/gps-speedometer-hud-app/">
 <link rel="alternate" hreflang="ko" href="https://droidactor.github.io/ko/blog/products/gps-speedometer-hud-app/">
 <link rel="alternate" hreflang="x-default" href="https://droidactor.github.io/blog/products/gps-speedometer-hud-app/">
+<link rel="alternate" type="application/rss+xml" title="droidactor Field Notes" href="https://droidactor.github.io/feed.xml">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="droidactor">
@@ -32,7 +33,7 @@
       "mainEntityOfPage": "https://droidactor.github.io/blog/products/gps-speedometer-hud-app/",
       "image": "https://droidactor.github.io/blog/gps-speedometer-hud-app/assets/icon.png",
       "datePublished": "2026-12-10",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-30",
       "inLanguage": "en",
       "isPartOf": { "@id": "https://droidactor.github.io/blog/#blog" },
       "about": {
@@ -70,7 +71,7 @@
   <nav class="crumb" aria-label="Breadcrumb"><a href="/">droidactor</a><span>/</span><a href="/blog/">Field notes</a><span>/</span>GPS Speedometer &amp; HUD App for Android</nav>
   <div class="hero">
     <h1>GPS Speedometer &amp; HUD App for Android</h1>
-    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time></p>
+    <p class="post-meta"><time datetime="2026-12-10">10 December 2026</time> · Updated <time datetime="2026-12-30">30 December 2026</time></p>
   </div>
 
   <article class="post-body">
@@ -105,7 +106,7 @@
 
     <h2>No full-screen driving ads and no locked HUD or colors</h2>
     <p>Low-star reviews on popular speedometer app listings repeat the same frustrations. Full-screen ads interrupt the screen while you drive. Windshield mirror mode and color themes sit behind a subscription. Fixed 280 km/h dials also leave cycling speeds cramped near zero. Many apps lock landscape to one side, fighting dashboard mounts when the cable plugs in on the left.</p>
-    <p>Dotori GPS Speedometer HUD keeps driving screens clean. Neither the live gauges nor the HUD mirror screen carries ads. Version 1.0.0 does not bundle an external ad SDK. It shows only a small in-house banner for other Dotori apps at the top of Help and Settings. Every display, color preset, scale, and rotation mode works right from launch.</p>
+    <p>Dotori GPS Speedometer HUD keeps driving screens clean. Neither the live gauges nor the HUD mirror screen carries ads. A small banner with Google ads or other Dotori apps appears only at the top of Help and Settings. Every display, color preset, scale, and rotation mode works right from launch.</p>
 
     <h2>Switch between four instrument styles with one tap</h2>
     <p>A top bar lets you switch between four cockpit layouts without digging through menus. Here is how each view fits a different ride.</p>
@@ -164,8 +165,8 @@
       <li><strong>Signal limits indoors and in tunnels</strong>: Reception weakens inside buildings, tunnels, underpasses, and dense downtown canyons. Stationary jitter clamping reduces parked drift but cannot fix lost satellites.</li>
       <li><strong>In-memory trip stats and windshield reflection</strong>: Session trip totals stay in memory only and reset when you clear or close the app. HUD reflection visibility depends on windshield tint, glass coating, and ambient light, and works best after dusk.</li>
     </ul>
-    <p>Privacy stays simple. Foreground location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) is read only while open. Speed, heading, altitude, and session stats are computed on device and never sent to any server. The app requests no background location, foreground service, camera, storage, or ad ID access.</p>
-    <p>Settings stay in app-private storage excluded from Android auto backup (<code>allowBackup=false</code>). GPS speed calculation works completely offline. Version 1.0.0 bundles no external ad SDK. Network access is used only for signed notices, the in-house Dotori catalog, and Play updates.</p>
+    <p>Privacy stays simple. Foreground location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) is read only while open. Speed, heading, altitude, and session stats are computed on device and never sent to any server. The app requests no background location, foreground service, camera, or storage access.</p>
+    <p>Settings stay in app-private storage excluded from Android auto backup (<code>allowBackup=false</code>). GPS speed calculation works completely offline. Network access is used for banner ads, signed notices, the Dotori app catalog, and Play updates.</p>
 
     <h2>Wrap-up</h2>
     <p>Dotori GPS Speedometer HUD turns an Android phone into a free four-mode cockpit. You get an automotive analog speedometer, 64-LED sport arc, digital speedometer, and windshield HUD. Driving screens carry no ads, and custom scales, five colors, and 360-degree rotation are unlocked. Stationary jitter clamping, manual speed alerts, and a lightweight trip odometer are built in too.</p>
