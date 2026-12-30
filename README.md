@@ -897,3 +897,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 동영상·사진 용량 줄이기 출시 준비 (2026-12-30)
 
 `apps/compress/`·`ko/apps/compress/` 제품 페이지(출시 예정 상태, 샷 6장 `assets/shots/compress/` — 원본 `_media/screenshot/compress/` 의 `01-target`~`06-done`), 처리방침 `#privacy-compress`(한·영, `WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`POST_NOTIFICATIONS`·`WAKE_LOCK` 행에 추가하고 `FOREGROUND_SERVICE_MEDIA_PROCESSING`/`DATA_SYNC` 행을 새로 만듦), 홈·허브 생활 도구 카드·JSON-LD 64번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 부터 Google AdMob 배너를 쓰므로 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에는 넣지 않는다. 화질 손실 없음, ZIP 압축, MP3 저장, 정확히 같은 크기, 확대·움직이는 GIF 지원을 약속하는 문구는 쓰지 않는다.
+
+## 도토리 음악 잡음 제거 출시 준비 (2026-12-30)
+
+`apps/musicdenoise/`·`ko/apps/musicdenoise/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/musicdenoise/` — 원본 `_media/screenshot/musicdenoise/`), 처리방침 `#privacy-musicdenoise`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE` 행에 앱 이름 추가), 홈·허브 소리·음악 카드·JSON-LD 65번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 이 앱은 1.0.0 부터 Google AdMob 배너를 쓰므로 `AD_ID`·`ACCESS_ADSERVICES_*` 행의 1.0.0 제외 목록에 넣지 않는다. 모델을 쓰지 않으니 AI 라고 쓰지 않고, 박수·말소리 제거, 음질 향상, 복원, 테이프 옮기기, 유일·최고는 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
