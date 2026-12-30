@@ -893,3 +893,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 ## 도토리 사다리타기·돌림판 뽑기 출시 준비 (2026-12-27)
 
 `apps/randompicker/`·`ko/apps/randompicker/` 제품 페이지(출시 예정 상태, 샷 5장 `assets/shots/randompicker/` — 원본 `_media/screenshot/randompicker/` 의 `01-archery`~`05-slips`), 처리방침 `#privacy-randompicker`(한·영, `INTERNET`/`ACCESS_NETWORK_STATE`·`VIBRATE` 행과 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에 앱 이름 추가), 홈·허브 생활 도구 카드·JSON-LD 63번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 은 하우스 배너만 쓰고 외부 광고 네트워크를 쓰지 않는다 — AdMob 을 연결하면 제품 페이지 광고 문구와 처리방침 AD_ID·ADSERVICES 제외 목록을 고친다. 유일·최초, 카지노·베팅·돈내기 연상, 실제 활쏘기 훈련 효과, 결과 조작 기능, 광고 없음은 쓰지 않는다. 스토어 URL 이 200 이 되면 `badge soon` 을 교체한다.
+
+## 도토리 동영상·사진 용량 줄이기 출시 준비 (2026-12-30)
+
+`apps/compress/`·`ko/apps/compress/` 제품 페이지(출시 예정 상태, 샷 6장 `assets/shots/compress/` — 원본 `_media/screenshot/compress/` 의 `01-target`~`06-done`), 처리방침 `#privacy-compress`(한·영, `WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`POST_NOTIFICATIONS`·`WAKE_LOCK` 행에 추가하고 `FOREGROUND_SERVICE_MEDIA_PROCESSING`/`DATA_SYNC` 행을 새로 만듦), 홈·허브 생활 도구 카드·JSON-LD 64번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 부터 Google AdMob 배너를 쓰므로 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에는 넣지 않는다. 화질 손실 없음, ZIP 압축, MP3 저장, 정확히 같은 크기, 확대·움직이는 GIF 지원을 약속하는 문구는 쓰지 않는다.
