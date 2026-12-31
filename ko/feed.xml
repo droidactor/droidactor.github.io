@@ -5,8 +5,16 @@
     <link>https://droidactor.github.io/ko/blog/</link>
     <description>droidactor(도토리) 현장 노트 — 무료 Android 유틸리티 앱 소개, 사용법, 기술 기록.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://droidactor.github.io/ko/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>동영상 용량 줄이기, 25MB 첨부 한도에 맞추는 법</title>
+      <link>https://droidactor.github.io/ko/blog/products/compress-video-photo-target-size/</link>
+      <guid isPermaLink="true">https://droidactor.github.io/ko/blog/products/compress-video-photo-target-size/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <category>앱</category>
+      <description>메일이나 신청서의 크기 제한에 걸린 동영상과 사진을 원하는 MB·KB로 줄이는 방법입니다. 얼마까지 줄어드는지 먼저 보고, 5초를 실제로 줄여 원본과 비교한 뒤 저장합니다.</description>
+    </item>
     <item>
       <title>음악 잡음 제거, 악기 녹음에 깔린 쉬익 소리 줄이기</title>
       <link>https://droidactor.github.io/ko/blog/products/reduce-hiss-hum-music-recording/</link>

@@ -1,6 +1,6 @@
 # droidactor (Dotori Android Apps)
 
-> Collection of 66 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
+> Collection of 67 free Android utility, music, camera, scanner, Bluetooth HID, network, and outdoor apps by droidactor (Dotori Collector). Every feature is free with no user account, no subscription, no in-app purchase, and no server of our own. Most apps include a single top banner ad (no interstitial or forced video ads); exact permissions, network use, ad behavior, and known limitations are documented per app.
 
 ## Core Index
 - [All Apps (English)](https://droidactor.github.io/apps/): Complete catalog of Dotori Android apps
@@ -100,8 +100,10 @@
 - [Dotori Morse](https://droidactor.github.io/apps/morse/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.morse), `com.droidactor.morse`: Read International, Korean and Japanese Morse from sound, taps or text.
 - [Dotori Roman Numerals](https://droidactor.github.io/apps/roman/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.roman), `com.droidactor.roman`: Convert Arabic and Roman numerals both ways as you type. Numbers up to 3,999,999,999 using the classical overline, non-standard forms read and corrected, and a help page that teaches the rules.
 
+## Media Tools
+- [Dotori Video Photo Compressor](https://droidactor.github.io/apps/compress/) | [Google Play](https://play.google.com/store/apps/details?id=com.droidactor.compress), `com.droidactor.compress`: Free video and photo compressor for Android: set a target in MB or KB, see the expected size, preview five seconds next to the original, and save a new file. Works on your phone. No account.
+
 ## Coming Soon (Not Yet on Google Play)
-- [Dotori Video Photo Compressor](https://droidactor.github.io/apps/compress/) (`com.droidactor.compress`): Free video and photo compressor for Android: set a target in MB or KB, see the expected size, preview five seconds next to the original, and save a new file. Works on your phone. No account.
 - [Dotori YouTube Downloader](https://droidactor.github.io/apps/yt-downloader/) (`com.droidactor.ytdownloader`): An Android downloader for videos and playlists. Requests go from your device straight to the source, and files land in the folder you pick.
 
 ## Contact

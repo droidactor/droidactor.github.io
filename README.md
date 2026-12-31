@@ -896,7 +896,7 @@ AdMob 콘솔의 app-ads.txt 상태가 "확인됨" 으로 바뀌는 데 하루 �
 
 ## 도토리 동영상·사진 용량 줄이기 출시 준비 (2026-12-30)
 
-`apps/compress/`·`ko/apps/compress/` 제품 페이지(출시 예정 상태, 샷 6장 `assets/shots/compress/` — 원본 `_media/screenshot/compress/` 의 `01-target`~`06-done`), 처리방침 `#privacy-compress`(한·영, `WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`POST_NOTIFICATIONS`·`WAKE_LOCK` 행에 추가하고 `FOREGROUND_SERVICE_MEDIA_PROCESSING`/`DATA_SYNC` 행을 새로 만듦), 홈·허브 생활 도구 카드·JSON-LD 64번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 부터 Google AdMob 배너를 쓰므로 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에는 넣지 않는다. 화질 손실 없음, ZIP 압축, MP3 저장, 정확히 같은 크기, 확대·움직이는 GIF 지원을 약속하는 문구는 쓰지 않는다.
+`apps/compress/`·`ko/apps/compress/` 제품 페이지(출시 예정 상태, 샷 6장 `assets/shots/compress/` — 원본 `_media/screenshot/compress/` 의 `01-target`~`06-done`), 처리방침 `#privacy-compress`(한·영, `WRITE_EXTERNAL_STORAGE`·`INTERNET`/`ACCESS_NETWORK_STATE`·`FOREGROUND_SERVICE`·`POST_NOTIFICATIONS`·`WAKE_LOCK` 행에 추가하고 `FOREGROUND_SERVICE_MEDIA_PROCESSING`/`DATA_SYNC` 행을 새로 만듦), 홈·허브 생활 도구 카드·JSON-LD 64번·역방향 링크·`llms.txt`·sitemap 을 함께 추가했다. 1.0.0 부터 Google AdMob 배너를 쓰므로 `AD_ID`·`ACCESS_ADSERVICES_*` 제외 목록에는 넣지 않는다. 화질 손실 없음, ZIP 압축, MP3 저장, 정확히 같은 크기, 확대·움직이는 GIF 지원을 약속하는 문구는 쓰지 않는다. 2026-12-31 에 로그아웃 Play `200`(한·영)을 확인하고 홈 2·허브 2·제품 2 의 `badge soon` 을 Play 링크로 바꿨다. `llms.txt`(`## Media Tools`)·JSON-LD 설치 주소·상표 고지·공용 QR 도 함께 갱신했다. 1.0.2 는 Android 8~11 에서 동영상·음악 줄이기가 꺼져서 1.0.3 이 공개된 뒤에 이 변경을 올린다.
 
 ## 도토리 음악 잡음 제거 출시 준비 (2026-12-30)
 
